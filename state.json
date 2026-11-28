@@ -6066,7 +6066,8 @@
    },
    "8483431:assists:100": {
     "posted": [
-     2
+     2,
+     1
     ]
    }
   },
@@ -6508,7 +6509,8 @@
    2026020370,
    2026020382,
    2026020396,
-   2026020402
+   2026020402,
+   2026020424
   ],
   "pregame_early": {
    "2026020195": {
@@ -6825,6 +6827,10 @@
     "at": "2026-11-28T01:39:10.796855+00:00",
     "game": "UTA 6, NSH 5 (2026-11-27)"
    },
+   "Logan Cooley is 1 assist away from 100 career @NHL assists #TusksUp": {
+    "at": "2026-11-28T23:33:19.168100+00:00",
+    "game": "Pregame, UTA at DAL (2026-11-28)"
+   },
    "Logan Cooley is 2 assists away from 100 career @NHL assists #TusksUp": {
     "at": "2026-11-25T23:39:34.662253+00:00",
     "game": "Pregame, UTA at MIN (2026-11-25)"
@@ -7129,7 +7135,7 @@
  },
  "meta": {
   "franchise": 40,
-  "last_check": "2026-11-28T09:29:32.609558+00:00",
+  "last_check": "2026-11-28T23:33:19.219509+00:00",
   "reconciled_at": "2026-11-28T09:29:32.510053+00:00",
   "season": 20262027,
   "seeded_at": "2026-11-28T09:29:06.597602+00:00",
