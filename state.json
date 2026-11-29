@@ -6110,8 +6110,8 @@
      "sig": "29"
     },
     "edge:goals:long": {
-     "at": "2026-11-22",
-     "sig": "11"
+     "at": "2026-11-29",
+     "sig": "12"
     },
     "pace": {
      "at": "2026-11-22",
@@ -6150,15 +6150,15 @@
      "sig": "The @utahmammoth are 9-0-2 this season when scoring first #TusksUp"
     },
     "split:lead2": {
-     "at": "2026-11-24",
-     "sig": "The @utahmammoth are 6-0-0 this season when leading after two periods #TusksUp"
+     "at": "2026-11-29",
+     "sig": "The @utahmammoth are 13-0-2 this season when leading after two periods #TusksUp"
     },
     "split:onegoal": {
      "at": "2026-11-13",
      "sig": "The @utahmammoth are 5-0-2 in one-goal games this season #TusksUp"
     }
    },
-   "last": "2026-11-26"
+   "last": "2026-11-29"
   },
   "final_seen": {
    "2026020195": "2026-10-28T04:08:52.552314+00:00",
@@ -7010,6 +7010,10 @@
     "at": "2026-11-27T19:42:53.981539+00:00",
     "game": "Live, UTA at NSH (2026-11-27)"
    },
+   "The @utahmammoth are 13-0-2 this season when leading after two periods #TusksUp": {
+    "at": "2026-11-29T21:22:22.502318+00:00",
+    "game": "Off day (2026-11-29)"
+   },
    "The @utahmammoth are 2nd in the NHL in faceoff percentage (55.4%) #TusksUp": {
     "at": "2026-11-24T21:33:30.658133+00:00",
     "game": "Off day (2026-11-24)"
@@ -7114,6 +7118,10 @@
     "at": "2026-11-22T17:43:56.898122+00:00",
     "game": "Off day (2026-11-22)"
    },
+   "The @utahmammoth have 12 goals from long range this season, the most in the NHL #TusksUp": {
+    "at": "2026-11-29T21:22:22.183556+00:00",
+    "game": "Off day (2026-11-29)"
+   },
    "The @utahmammoth have 29 goals from high-danger areas this season, the 2nd-most in the NHL #TusksUp": {
     "at": "2026-10-30T16:39:05.689627+00:00",
     "game": "Off day (2026-10-30)"
@@ -7186,7 +7194,7 @@
  },
  "meta": {
   "franchise": 40,
-  "last_check": "2026-11-29T13:13:38.970761+00:00",
+  "last_check": "2026-11-29T21:22:22.679739+00:00",
   "reconciled_at": "2026-11-29T13:13:35.936961+00:00",
   "season": 20262027,
   "seeded_at": "2026-11-29T13:13:13.489454+00:00",
