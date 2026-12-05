@@ -6141,6 +6141,11 @@
      1
     ]
    },
+   "8476389:goals:250": {
+    "posted": [
+     2
+    ]
+   },
    "8478831:goals:50": {
     "posted": [
      1
@@ -6692,6 +6697,11 @@
    },
    "2026020458": {
     "Kevin Stenlund plays his 400th career @NHL game tonight #TusksUp": "8478831",
+    "Vincent Trocheck plays his 900th career @NHL game tonight #TusksUp": "8476389"
+   },
+   "2026020474": {
+    "Kevin Stenlund plays his 400th career @NHL game tonight #TusksUp": "8478831",
+    "Vincent Trocheck is 2 goals away from 250 career @NHL goals #TusksUp": "8476389",
     "Vincent Trocheck plays his 900th career @NHL game tonight #TusksUp": "8476389"
    }
   },
@@ -7377,6 +7387,10 @@
     "at": "2026-11-07T18:59:52.938986+00:00",
     "game": "Pregame, UTA at OTT (2026-11-07)"
    },
+   "Vincent Trocheck is 2 goals away from 250 career @NHL goals #TusksUp": {
+    "at": "2026-12-05T18:43:58.290926+00:00",
+    "game": "Pregame, UTA at LAK (2026-12-05)"
+   },
    "Vincent Trocheck is 3 assists away from 400 career @NHL assists #TusksUp": {
     "at": "2026-11-01T18:50:42.435772+00:00",
     "game": "Pregame, UTA at PHI (2026-11-01)"
@@ -7401,7 +7415,7 @@
  },
  "meta": {
   "franchise": 40,
-  "last_check": "2026-12-04T18:58:03.988170+00:00",
+  "last_check": "2026-12-05T18:43:58.509081+00:00",
   "reconciled_at": "2026-12-04T18:58:01.544598+00:00",
   "season": 20262027,
   "seeded_at": "2026-12-04T18:57:42.250731+00:00",
