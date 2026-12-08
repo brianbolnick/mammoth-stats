@@ -6231,6 +6231,10 @@
   },
   "daily": {
    "fam": {
+    "edge:burstsOver20": {
+     "at": "2026-12-07",
+     "sig": "822"
+    },
     "edge:goals:high": {
      "at": "2026-10-30",
      "sig": "29"
@@ -6288,11 +6292,11 @@
      "sig": "The @utahmammoth are 14-0-2 this season when leading after two periods #TusksUp"
     },
     "split:onegoal": {
-     "at": "2026-11-13",
-     "sig": "The @utahmammoth are 5-0-2 in one-goal games this season #TusksUp"
+     "at": "2026-12-07",
+     "sig": "The @utahmammoth are 10-1-3 in one-goal games this season #TusksUp"
     }
    },
-   "last": "2026-12-06"
+   "last": "2026-12-07"
   },
   "final_seen": {
    "2026020195": "2026-10-28T04:08:52.552314+00:00",
@@ -7230,6 +7234,10 @@
     "at": "2026-12-06T17:25:53.396173+00:00",
     "game": "Off day (2026-12-06)"
    },
+   "The @utahmammoth are 10-1-3 in one-goal games this season #TusksUp": {
+    "at": "2026-12-08T05:22:15.946128+00:00",
+    "game": "Off day (2026-12-07)"
+   },
    "The @utahmammoth are 12-0-2 this season when leading after two periods #TusksUp": {
     "at": "2026-11-27T19:42:53.981539+00:00",
     "game": "Live, UTA at NSH (2026-11-27)"
@@ -7374,6 +7382,10 @@
     "at": "2026-11-02T19:43:09.675573+00:00",
     "game": "Off day (2026-11-02)"
    },
+   "The @utahmammoth have 822 skating bursts over 20 mph this season, the 3rd-most in the NHL #TusksUp": {
+    "at": "2026-12-08T05:22:15.994345+00:00",
+    "game": "Off day (2026-12-07)"
+   },
    "The @utahmammoth power play is 1st in the NHL at 34.6% #TusksUp": {
     "at": "2026-11-02T19:43:09.475388+00:00",
     "game": "Off day (2026-11-02)"
@@ -7462,7 +7474,7 @@
  },
  "meta": {
   "franchise": 40,
-  "last_check": "2026-12-06T17:25:53.994376+00:00",
+  "last_check": "2026-12-08T05:22:16.017638+00:00",
   "reconciled_at": "2026-12-06T17:25:50.297507+00:00",
   "season": 20262027,
   "seeded_at": "2026-12-06T17:25:24.972640+00:00",
