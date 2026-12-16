@@ -6366,8 +6366,8 @@
      "sig": "29"
     },
     "edge:goals:long": {
-     "at": "2026-12-11",
-     "sig": "13"
+     "at": "2026-12-16",
+     "sig": "15"
     },
     "pace": {
      "at": "2026-12-13",
@@ -6406,8 +6406,8 @@
      "sig": "The @utahmammoth are 5-1-0 this season when Clayton Keller scores #TusksUp"
     },
     "scorer:8482699": {
-     "at": "2026-12-11",
-     "sig": "The @utahmammoth are 7-0-0 this season when Dylan Guenther scores #TusksUp"
+     "at": "2026-12-16",
+     "sig": "The @utahmammoth are 9-0-0 this season when Dylan Guenther scores #TusksUp"
     },
     "split:extra": {
      "at": "2026-12-08",
@@ -6426,7 +6426,7 @@
      "sig": "The @utahmammoth are 10-1-3 in one-goal games this season #TusksUp"
     }
    },
-   "last": "2026-12-13"
+   "last": "2026-12-16"
   },
   "final_seen": {
    "2026020195": "2026-10-28T04:08:52.552314+00:00",
@@ -7518,6 +7518,10 @@
     "at": "2026-11-19T22:05:38.010693+00:00",
     "game": "Off day (2026-11-19)"
    },
+   "The @utahmammoth are 9-0-0 this season when Dylan Guenther scores #TusksUp": {
+    "at": "2026-12-16T23:13:22.625240+00:00",
+    "game": "Off day (2026-12-16)"
+   },
    "The @utahmammoth are 9-0-0 this season when leading after two periods #TusksUp": {
     "at": "2026-11-04T17:55:56.888389+00:00",
     "game": "Off day (2026-11-04)"
@@ -7569,6 +7573,10 @@
    "The @utahmammoth have 13 goals from long range this season, the most in the NHL #TusksUp": {
     "at": "2026-12-12T04:34:56.325905+00:00",
     "game": "Off day (2026-12-11)"
+   },
+   "The @utahmammoth have 15 goals from long range this season, the most in the NHL #TusksUp": {
+    "at": "2026-12-16T23:13:22.861957+00:00",
+    "game": "Off day (2026-12-16)"
    },
    "The @utahmammoth have 29 goals from high-danger areas this season, the 2nd-most in the NHL #TusksUp": {
     "at": "2026-10-30T16:39:05.689627+00:00",
@@ -7678,7 +7686,7 @@
  },
  "meta": {
   "franchise": 40,
-  "last_check": "2026-12-16T16:16:19.089050+00:00",
+  "last_check": "2026-12-16T23:13:23.094428+00:00",
   "reconciled_at": "2026-12-16T16:16:19.086728+00:00",
   "season": 20262027,
   "seeded_at": "2026-12-16T16:16:04.057806+00:00",
