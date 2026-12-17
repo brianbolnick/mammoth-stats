@@ -6297,7 +6297,8 @@
    },
    "8476389:goals:250": {
     "posted": [
-     2
+     2,
+     1
     ]
    },
    "8478831:goals:50": {
@@ -6881,6 +6882,10 @@
    "2026020507": {},
    "2026020522": {
     "Tonight Barrett Hayton is set to pass Mikhail Sergachev on the franchise games played leaderboard and will be 6th all time #TusksUp": "8480849"
+   },
+   "2026020558": {
+    "Kailer Yamamoto plays his 400th career @NHL game tonight #TusksUp": "8479977",
+    "Vincent Trocheck is 1 goal away from 250 career @NHL goals #TusksUp": "8476389"
    }
   },
   "processed": [
@@ -7173,6 +7178,10 @@
    "Kailer Yamamoto plays his 400th career @NHL game #TusksUp": {
     "at": "2026-12-16T05:16:17.392449+00:00",
     "game": "NYI 3, UTA 2 (2026-12-15)"
+   },
+   "Kailer Yamamoto plays his 400th career @NHL game tonight #TusksUp": {
+    "at": "2026-12-17T21:04:33.342691+00:00",
+    "game": "Pregame, UTA vs CAR (2026-12-17)"
    },
    "Kevin Stenlund becomes the 2582nd player in @NHL history to record 100 career points #TusksUp": {
     "at": "2026-12-03T19:27:45.521327+00:00",
@@ -7658,6 +7667,10 @@
     "at": "2026-11-07T18:59:52.938986+00:00",
     "game": "Pregame, UTA at OTT (2026-11-07)"
    },
+   "Vincent Trocheck is 1 goal away from 250 career @NHL goals #TusksUp": {
+    "at": "2026-12-17T21:04:33.141825+00:00",
+    "game": "Pregame, UTA vs CAR (2026-12-17)"
+   },
    "Vincent Trocheck is 2 goals away from 250 career @NHL goals #TusksUp": {
     "at": "2026-12-05T18:43:58.290926+00:00",
     "game": "Pregame, UTA at LAK (2026-12-05)"
@@ -7686,7 +7699,7 @@
  },
  "meta": {
   "franchise": 40,
-  "last_check": "2026-12-16T23:13:23.094428+00:00",
+  "last_check": "2026-12-17T21:04:33.526169+00:00",
   "reconciled_at": "2026-12-16T16:16:19.086728+00:00",
   "season": 20262027,
   "seeded_at": "2026-12-16T16:16:04.057806+00:00",
