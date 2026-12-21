@@ -45,7 +45,7 @@ SKATER_LADDERS = {
 }
 GOALIE_LADDERS = {"wins": "wins", "shutouts": "shutouts", "gamesPlayed": "games played"}
 RANK_LIMIT = {
-    "points": 15, "goals": 15, "assists": 15, "gamesPlayed": 10, "penaltyMinutes": 5, "ppGoals": 5,
+    "points": 10, "goals": 10, "assists": 10, "gamesPlayed": 3, "penaltyMinutes": 5, "ppGoals": 5,
     "p2": 3, "p3": 3, "g2": 3,
 }
 TIE_LIMIT = {"points": 3, "goals": 3, "assists": 3}  # ties announced only on these ladders, only at or above this rank
@@ -543,10 +543,35 @@ def pool(s, group, stat):
     return {pid: (v["name"], v["fr"].get(stat, 0)) for pid, v in src_.items()}
 
 
-def ladder_pass_facts(pre, post, movers, limit, label, tie_limit=0, pregame=False):
+def ladder_worthy(s, ladder, pid, rk, passed_ids, pregame=False):
+    """Most of the franchise's all-time players are on today's roster, so teammates leapfrog each other every few
+    days. A pass counts when it moves past a former player or lifts the player to a rank he has never held on this
+    ladder (so a teammate retaking 1st stays quiet; reaching it the first time does not). Best ranks live in the ledger; pregame previews read them without recording."""
+    best = s["ledger"].setdefault("best_rank", {})
+    key = f"{ladder}|{pid}"
+    prev = best.get(key)
+    if not pregame:
+        best[key] = min(rk, prev) if prev else rk
+    roster = {**s["players"], **s["goalies"]}
+    if any(not roster.get(q, {}).get("on_roster") for q in passed_ids):
+        return True
+    return prev is not None and rk < prev
+
+
+def seed_best_ranks(s, pools):
+    """First sight of a ladder: everyone's best rank starts at today's rank, so deploying doesn't fire a burst."""
+    best = s["ledger"].setdefault("best_rank", {})
+    for ladder, pl in pools.items():
+        vals = [v for _, v in pl.values()]
+        for pid, (_, v) in pl.items():
+            best.setdefault(f"{ladder}|{pid}", 1 + sum(1 for x in vals if x > v))
+
+
+def ladder_pass_facts(pre, post, movers, limit, label, tie_limit=0, pregame=False, s=None, ladder=None):
     """Diff a whole ladder. A pass is someone ahead (or level) before and strictly behind after.
-    pre/post: {pid: (name, value)}. movers: pids whose value rose."""
+    pre/post: {pid: (name, value)}. movers: pids whose value rose. With s and ladder, only worthy passes return."""
     facts = []
+    roster = {**s["players"], **s["goalies"]} if s else {}
     for pid in movers:
         if pid not in pre or pid not in post:
             continue
@@ -561,14 +586,20 @@ def ladder_pass_facts(pre, post, movers, limit, label, tie_limit=0, pregame=Fals
             continue
         lab = f"t-{ordinal(rk)}" if tied else ordinal(rk)
         passed = [(q, n, v) for q, n, v in others_post if pre.get(q, (None, -1))[1] >= before and v < after]
+        if s and passed and not ladder_worthy(s, ladder, pid, rk, [x[0] for x in passed], pregame):
+            continue
         if passed:
-            qid, q, _ = max(passed, key=lambda x: x[2])
+            gone = [x for x in passed if not roster.get(x[0], {}).get("on_roster")]
+            qid, q, _ = max(gone or passed, key=lambda x: x[2])  # name a former player when one was passed
             if pregame:
                 facts.append(f"Tonight {name} is set to pass {q} on the franchise {label} leaderboard and will be {lab} all time {TAG}")
             else:
                 facts.append((f"{name} passes {q} on the franchise {label} leaderboard and is now {lab} all time {TAG}", f"{label}|{'|'.join(sorted([pid, qid]))}"))
         elif tied and rk <= tie_limit:
-            q = [n for q_, n, v in others_post if v == after and pre.get(q_, (None, -1))[1] > before]
+            tq = [(q_, n) for q_, n, v in others_post if v == after and pre.get(q_, (None, -1))[1] > before]
+            if s and tq and not ladder_worthy(s, ladder, pid, rk, [q_ for q_, _ in tq], pregame):
+                continue
+            q = [n for _, n in tq]
             if q:
                 if pregame:
                     facts.append(f"Tonight {name} is set to tie {q[0]} for {ordinal(rk)} on the franchise {label} leaderboard {TAG}")
@@ -703,6 +734,7 @@ def postgame_facts(s, lines, season, live=False):
         gbefore[l["pid"]] = {"career": dict(g["career"]) if g.get("career") else None}
     pre_pools = {("skater", st): pool(s, "skater", st) for st in SKATER_LADDERS}
     pre_pools.update({("goalie", st): pool(s, "goalie", st) for st in GOALIE_LADDERS})
+    seed_best_ranks(s, {f"{g}:{st}": pl for (g, st), pl in pre_pools.items()})
     hist_before = dict(s["hist"])
     season_rec_before = {stat: prior_season_record(s, stat, season) for stat in ("points", "goals", "assists")}
     franchise_max_before = {stat: max((p["fr"].get(stat, 0) for p in s["players"].values()), default=0) for stat in FRANCHISE_FIRST_STEP}
@@ -789,9 +821,13 @@ def postgame_facts(s, lines, season, live=False):
             continue
         tier = TIER["ladder"] if stat in ("points", "goals", "assists") else TIER["ladder2"]
         for item in ladder_pass_facts(pre_pools[("skater", stat)], pool(s, "skater", stat), movers,
-                                      RANK_LIMIT[stat], label, TIE_LIMIT.get(stat, 0)):
+                                      RANK_LIMIT[stat], label, TIE_LIMIT.get(stat, 0), s=s, ladder=f"skater:{stat}"):
             if isinstance(item, tuple):
                 text, key = item
+                if stat == "gamesPlayed":  # the pregame preview already said it
+                    preview = "Tonight " + text.replace(" passes ", " is set to pass ", 1).replace(" and is now ", " and will be ", 1)
+                    if preview in s["ledger"]["surfaced"]:
+                        continue
                 last = pairs.get(key)
                 if last and (gdate - dt.date.fromisoformat(last)).days < 7:
                     continue
@@ -819,7 +855,7 @@ def postgame_facts(s, lines, season, live=False):
                         facts.append((TIER["milestone"], f"{name} records his {ordinal(n)} career @NHL {w} {TAG}"))
     for stat, label in GOALIE_LADDERS.items():
         for item in ladder_pass_facts(pre_pools[("goalie", stat)], pool(s, "goalie", stat), gmovers,
-                                      GOALIE_RANK_LIMIT[stat], label, GOALIE_TIE_LIMIT.get(stat, 0)):
+                                      GOALIE_RANK_LIMIT[stat], label, GOALIE_TIE_LIMIT.get(stat, 0), s=s, ladder=f"goalie:{stat}"):
             facts.append((TIER["goalie"], item[0] if isinstance(item, tuple) else item))
     facts += [(TIER["team"], f) for f in team_facts(s, lines, team_before)]
     facts += streak_facts(s, lines, season)
@@ -983,7 +1019,8 @@ def pregame_facts(s, pids_in_lineup):
     pre = pool(s, "skater", "gamesPlayed")
     post = {pid: (n, v + (1 if pid in skaters else 0)) for pid, (n, v) in pre.items()}
     for pid in skaters:
-        facts += [(f, pid) for f in ladder_pass_facts(pre, post, [pid], RANK_LIMIT["gamesPlayed"], "games played", 0, pregame=True)]
+        facts += [(f, pid) for f in ladder_pass_facts(pre, post, [pid], RANK_LIMIT["gamesPlayed"], "games played", 0,
+                                                      pregame=True, s=s, ladder="skater:gamesPlayed")]
     for pid in skaters:
         p = s["players"][pid]
         name, car = p["name"], p.get("career")
@@ -1447,6 +1484,24 @@ def playoff_fact(st_all, me):
     return (6, "playoff", str(gap), f"The {TEAM_HANDLE} are {gap} points clear of the playoff line in the West with {82 - me['gamesPlayed']} games left {TAG}")
 
 
+LEADER_STATS = [("goals", "goals"), ("points", "points"), ("assists", "assists"), ("gamesPlayed", "games played")]
+
+
+def leaders_facts(s, n=5):
+    """The franchise top 5 for any ladder whose order changed since its last leaders post. One a week at most
+    (see pick_daily), so the race between teammates shows up as one list instead of a pass every few days."""
+    last = s["ledger"].setdefault("leaders", {})
+    out = []
+    for stat, label in LEADER_STATS:
+        rows = sorted(((v["fr"].get(stat, 0), v["name"]) for v in s["players"].values()), key=lambda x: -x[0])[:n]
+        sig = "|".join(f"{nm}:{v}" for v, nm in rows)
+        if last.get(stat, {}).get("order") == [nm for _, nm in rows]:
+            continue
+        text = f"Franchise {label} leaders:\n" + "\n".join(f"{nm} - {v}" for v, nm in rows) + f"\n{TAG}"
+        out.append((5, f"leaders:{stat}", sig, text))
+    return out
+
+
 def daily_candidates(s, season):
     """Every off-day fact worth posting: (score, family, signature, text). Families cool down so the feed rotates."""
     out = []
@@ -1495,6 +1550,7 @@ def daily_candidates(s, season):
         f = split_fact([g for g in gs if pid in g["scorers"]], f"this season when {p['name']} scores", min_pct=0.8)
         if f:
             out.append((f[0], f"scorer:{pid}", f[1], f[1]))
+    out += leaders_facts(s)
     for fn in (lambda: player_rank_facts(s, season, me["gamesPlayed"]), lambda: window_facts(s, season), lambda: edge_facts(s)):
         try:
             out += fn()
@@ -1513,6 +1569,10 @@ def pick_daily(s, cands, today, n=1):
         group = family.split(":")[0] + (":" + family.split(":")[1] if family.startswith(("player", "goalie")) else "")
         if group in groups or len(picks) >= n:
             continue
+        if group == "leaders":
+            prev = max((v["at"] for k, v in fam.items() if k.startswith("leaders:")), default=None)
+            if prev and (dt.date.fromisoformat(today) - dt.date.fromisoformat(prev)).days < 7:
+                continue
         last = fam.get(family)
         if last:
             days = (dt.date.fromisoformat(today) - dt.date.fromisoformat(last["at"])).days
@@ -1536,6 +1596,8 @@ def daily_pass(s, rs, season, push=True):
     picks = pick_daily(s, daily_candidates(s, season), today, DAILY_POSTS)
     for family, sig, _ in picks:
         d.setdefault("fam", {})[family] = {"at": today, "sig": sig}
+        if family.startswith("leaders:"):
+            s["ledger"].setdefault("leaders", {})[family.split(":")[1]] = {"at": today, "order": [x.rsplit(":", 1)[0] for x in sig.split("|")]}
     return surface(s, [t for _, _, t in picks], f"Off day ({today})", push), True
 
 
@@ -1611,6 +1673,7 @@ def cmd_replay_season():
             print(f"Pregame ({lines['date']})")
             for i, f in enumerate(pre, 1):
                 print(f"{i}. {f}")
+                s["ledger"]["surfaced"][f] = {"at": lines["date"], "game": "replay"}
             print()
         facts = postgame_facts(s, lines, season)
         print(game_header(lines))
