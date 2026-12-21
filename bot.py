@@ -17,6 +17,7 @@ import datetime as dt
 import json
 import math
 import os
+import re
 import subprocess
 import sys
 import time
@@ -84,10 +85,37 @@ def get(url, retries=3):
     raise RuntimeError(f"GET failed {url}: {last}")
 
 
+FIRST_SEASON = 19171918
+
+
+def current_season(today=None):
+    d = today or dt.date.today()
+    y = d.year if d.month >= 7 else d.year - 1
+    return y * 10000 + y + 1
+
+
+def canon_cayenne(exp):
+    """Since Dec 18 2026 the stats API answers 400 unless the filter is in canonical form: clauses sorted by field
+    name, `<=` before `>=`, and a seasonId range (never seasonId=X, never no season at all) unless the filter is
+    by gameDate, which cannot be combined with a season."""
+    clauses = []
+    for c in (x.strip() for x in exp.split(" and ")):
+        m = re.fullmatch(r"seasonId=(\d+)", c)
+        clauses += [f"seasonId<={m[1]}", f"seasonId>={m[1]}"] if m else [c]
+    fields = {re.match(r"[A-Za-z]+", c)[0] for c in clauses}
+    if not fields & {"seasonId", "gameDate"}:
+        clauses += [f"seasonId<={current_season()}", f"seasonId>={FIRST_SEASON}"]
+
+    def key(c):
+        m = re.match(r"([A-Za-z]+)\s*(<=|>=|=)?", c)
+        return m[1], {"<=": 0, "=": 1, ">=": 2}.get(m[2], 1)
+    return " and ".join(sorted(clauses, key=key))
+
+
 def rest(path, **params):
     q = {k: v for k, v in params.items() if v is not None}
     if "cayenneExp" in q:
-        q["cayenneExp"] = q["cayenneExp"]
+        q["cayenneExp"] = canon_cayenne(q["cayenneExp"])
     return get(f"{REST}/{path}?" + urllib.parse.urlencode(q, quote_via=urllib.parse.quote))
 
 
@@ -107,7 +135,7 @@ def rest_all(path, cayenne, sort=None, aggregate=False, game=False):
     out, start, total = [], 0, None
     while total is None or start < total:
         page = rest(path, isAggregate="true" if aggregate else "false", isGame="true" if game else "false",
-                    sort=json.dumps(order), start=start, limit=PAGE, cayenneExp=cayenne)
+                    sort=json.dumps(order, separators=(",", ":")), start=start, limit=PAGE, cayenneExp=cayenne)
         rows = page["data"]
         total = page.get("total", len(rows))
         if not rows:
@@ -629,7 +657,13 @@ _CAREER_ROWS = {}
 def career_games(pid, exclude_game):
     """Every regular-season NHL game line for a player, tonight excluded (cached per run)."""
     if pid not in _CAREER_ROWS:
-        _CAREER_ROWS[pid] = rest_all("skater/summary", f"playerId={pid} and gameTypeId=2", game=True)
+        # the stats REST API no longer serves per-player game logs (GAME_OR_PLAYER_ID); api-web has them per season
+        first = get(f"{WEB}/player/{pid}/game-log/{season_of(exclude_game)}/2")
+        rows = list(first["gameLog"])
+        for ps in first.get("playerStatsSeasons", []):
+            if 2 in ps["gameTypes"] and ps["season"] != first["seasonId"]:
+                rows += get(f"{WEB}/player/{pid}/game-log/{ps['season']}/2")["gameLog"]
+        _CAREER_ROWS[pid] = rows
     return [r for r in _CAREER_ROWS[pid] if r["gameId"] != exclude_game]
 
 
@@ -1335,8 +1369,10 @@ def window_facts(s, season, n=10):
     if len(gs) < n + 5:
         return []
     since = gs[-n]["date"]
-    rows = rest("team/summary", isAggregate="true", isGame="true", limit=-1,
-                cayenneExp=f'gameDate>="{since}" and gameTypeId=2')["data"]
+    until = (dt.date.today() + dt.timedelta(days=1)).isoformat()
+    rows = rest("team/summary", isAggregate="true", isGame="true", start=0, limit=100,
+                sort='[{"property":"franchiseId","direction":"ASC"}]',
+                cayenneExp=f'gameDate<="{until} 23:59:59" and gameDate>="{since}" and gameTypeId=2')["data"]
     me = next((r for r in rows if r.get("franchiseId") == FRANCHISE), None)
     if not me:
         return []
