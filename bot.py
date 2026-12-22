@@ -785,6 +785,10 @@ def postgame_facts(s, lines, season, live=False):
                 n = (fa // step) * step
                 if n and franchise_max_before[stat] < n:
                     facts.append((TIER["record"], f"{name} becomes the first player in franchise history to reach {n} {STAT_WORD[stat]} {TAG}"))
+                elif n and not live:
+                    f = fastest_youngest_fact(s, pid, stat, n, lines)
+                    if f:
+                        facts.append((TIER["record"], f))
         if l["goals"] >= 3:
             k = hist_before["hat"] + 1
             if hist_before["maxg"] and l["goals"] > hist_before["maxg"]:
@@ -864,6 +868,66 @@ def postgame_facts(s, lines, season, live=False):
 
 
 _FR_ROWS = []
+
+
+def birth_date(s, pid):
+    """From the player's landing page, cached in state."""
+    p = s["players"].get(pid)
+    if p is not None and p.get("born"):
+        return dt.date.fromisoformat(p["born"])
+    born = get(f"{WEB}/player/{pid}/landing").get("birthDate")
+    if p is not None and born:
+        p["born"] = born
+    return dt.date.fromisoformat(born) if born else None
+
+
+def age_text(born, on):
+    years = on.year - born.year - ((on.month, on.day) < (born.month, born.day))
+    last = born.replace(year=born.year + years) if not (born.month == 2 and born.day == 29) else dt.date(born.year + years, 3, 1)
+    return f"{years} years, {(on - last).days} days", (on - born).days
+
+
+def fastest_youngest_fact(s, pid, stat, n, lines, min_others=2):
+    """Franchise milestone n reached tonight: is he the fastest (fewest franchise games) or youngest to get there?
+    Compared with every earlier player who reached n for the franchise; needs at least min_others of them."""
+    games = {}  # pid -> [(gameId, date, value)]
+    for r in franchise_rows():
+        if r["gameId"] < lines["id"]:
+            games.setdefault(str(r["playerId"]), []).append((r["gameId"], r["gameDate"][:10], r[stat]))
+    others = {}  # pid -> (games needed, date reached)
+    for q, gl in games.items():
+        if q == pid:
+            continue
+        tot = 0
+        for i, (_, d, v) in enumerate(sorted(gl), 1):
+            tot += v
+            if tot >= n:
+                others[q] = (i, d)
+                break
+    if len(others) < min_others:
+        return None
+    name, gp = s["players"][pid]["name"], s["players"][pid]["fr"]["gamesPlayed"]
+    fastest = gp < min(g for g, _ in others.values())
+    youngest, age = False, None
+    born = birth_date(s, pid)
+    if born:
+        age, days = age_text(born, dt.date.fromisoformat(lines["date"]))
+        ages = []
+        for q, (_, d) in others.items():
+            b = birth_date(s, q)
+            if b is None:
+                break
+            ages.append((dt.date.fromisoformat(d) - b).days)
+        else:
+            youngest = days < min(ages)
+    word = STAT_WORD[stat]
+    if fastest and youngest:
+        return f"{name} becomes the fastest ({gp} games) and youngest ({age}) player in franchise history to reach {n} {word} {TAG}"
+    if fastest:
+        return f"{name} reaches {n} franchise {word} in his {ordinal(gp)} game, the fastest in franchise history {TAG}"
+    if youngest:
+        return f"{name} becomes the youngest player in franchise history to reach {n} {word} ({age}) {TAG}"
+    return None
 
 
 def franchise_rows():
