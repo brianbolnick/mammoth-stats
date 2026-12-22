@@ -6225,21 +6225,21 @@
   },
   "8478872": {
    "career": {
-    "gamesPlayed": 291,
-    "shutouts": 13,
-    "wins": 123
+    "gamesPlayed": 289,
+    "shutouts": 12,
+    "wins": 122
    },
    "fr": {
-    "gamesPlayed": 151,
-    "shutouts": 8,
-    "wins": 79
+    "gamesPlayed": 149,
+    "shutouts": 7,
+    "wins": 78
    },
    "name": "Karel Vejmelka",
    "on_roster": true,
    "season": {
-    "gamesPlayed": 29,
-    "shutouts": 5,
-    "wins": 15
+    "gamesPlayed": 27,
+    "shutouts": 4,
+    "wins": 14
    },
    "seasons": [
     {
@@ -6289,7 +6289,7 @@
     },
     {
      "assists": 1,
-     "gamesPlayed": 26,
+     "gamesPlayed": 27,
      "goals": 0,
      "points": 0,
      "season": 20262027,
@@ -6346,7 +6346,7 @@
     },
     {
      "assists": 0,
-     "gamesPlayed": 14,
+     "gamesPlayed": 15,
      "goals": 0,
      "points": 0,
      "season": 20262027,
@@ -8232,14 +8232,14 @@
  },
  "meta": {
   "franchise": 40,
-  "last_check": "2026-12-22T06:58:32.044531+00:00",
-  "reconciled_at": "2026-12-21T16:08:55.922967+00:00",
+  "last_check": "2026-12-22T14:55:31.858224+00:00",
+  "reconciled_at": "2026-12-22T14:55:31.855877+00:00",
   "season": 20262027,
-  "seeded_at": "2026-12-21T16:08:27.405909+00:00",
+  "seeded_at": "2026-12-22T14:55:15.795833+00:00",
   "team": "UTA"
  },
  "nhl": {
-  "at": "2026-12-22T06:58:28.730163+00:00",
+  "at": "2026-12-22T14:55:31.815470+00:00",
   "d_lists": {
    "assists": [
     [
@@ -68119,14 +68119,14 @@
   "8475314": {
    "career": {
     "assists": 254,
-    "gamesPlayed": 964,
+    "gamesPlayed": 962,
     "goals": 315,
     "points": 569
    },
    "fr": {
     "assists": 13,
     "g2": 1,
-    "gamesPlayed": 41,
+    "gamesPlayed": 39,
     "goals": 7,
     "p2": 3,
     "p3": 0,
@@ -68139,7 +68139,7 @@
    "pos": "L",
    "season": {
     "assists": 13,
-    "gamesPlayed": 41,
+    "gamesPlayed": 39,
     "goals": 7,
     "points": 20
    },
@@ -68272,7 +68272,7 @@
     },
     {
      "assists": 13,
-     "gamesPlayed": 38,
+     "gamesPlayed": 39,
      "goals": 7,
      "points": 20,
      "season": 20262027,
@@ -68330,14 +68330,14 @@
   "8476389": {
    "career": {
     "assists": 404,
-    "gamesPlayed": 909,
+    "gamesPlayed": 907,
     "goals": 249,
     "points": 653
    },
    "fr": {
     "assists": 12,
     "g2": 1,
-    "gamesPlayed": 41,
+    "gamesPlayed": 39,
     "goals": 10,
     "p2": 3,
     "p3": 1,
@@ -68350,7 +68350,7 @@
    "pos": "C",
    "season": {
     "assists": 12,
-    "gamesPlayed": 41,
+    "gamesPlayed": 39,
     "goals": 10,
     "points": 22
    },
@@ -68483,7 +68483,7 @@
     },
     {
      "assists": 12,
-     "gamesPlayed": 38,
+     "gamesPlayed": 39,
      "goals": 10,
      "points": 22,
      "season": 20262027,
@@ -68541,14 +68541,14 @@
   "8477070": {
    "career": {
     "assists": 25,
-    "gamesPlayed": 284,
+    "gamesPlayed": 283,
     "goals": 15,
     "points": 40
    },
    "fr": {
     "assists": 3,
     "g2": 0,
-    "gamesPlayed": 85,
+    "gamesPlayed": 84,
     "goals": 4,
     "p2": 0,
     "p3": 0,
@@ -68561,7 +68561,7 @@
    "pos": "C",
    "season": {
     "assists": 0,
-    "gamesPlayed": 19,
+    "gamesPlayed": 18,
     "goals": 1,
     "points": 1
    },
@@ -68660,30 +68660,30 @@
   },
   "8477220": {
    "career": {
-    "assists": 209,
-    "gamesPlayed": 849,
+    "assists": 208,
+    "gamesPlayed": 847,
     "goals": 58,
-    "points": 267
+    "points": 266
    },
    "fr": {
-    "assists": 22,
+    "assists": 21,
     "g2": 1,
-    "gamesPlayed": 108,
+    "gamesPlayed": 106,
     "goals": 6,
     "p2": 3,
     "p3": 1,
     "penaltyMinutes": 22,
-    "points": 28,
+    "points": 27,
     "ppGoals": 0
    },
    "name": "Nate Schmidt",
    "on_roster": true,
    "pos": "D",
    "season": {
-    "assists": 5,
-    "gamesPlayed": 26,
+    "assists": 4,
+    "gamesPlayed": 24,
     "goals": 1,
-    "points": 6
+    "points": 5
    },
    "seasons": [
     {
@@ -68805,7 +68805,7 @@
     },
     {
      "assists": 4,
-     "gamesPlayed": 23,
+     "gamesPlayed": 24,
      "goals": 1,
      "points": 5,
      "season": 20262027,
@@ -68817,14 +68817,14 @@
   "8477346": {
    "career": {
     "assists": 226,
-    "gamesPlayed": 670,
+    "gamesPlayed": 668,
     "goals": 65,
     "points": 291
    },
    "fr": {
     "assists": 16,
     "g2": 0,
-    "gamesPlayed": 60,
+    "gamesPlayed": 58,
     "goals": 3,
     "p2": 2,
     "p3": 1,
@@ -68837,7 +68837,7 @@
    "pos": "D",
    "season": {
     "assists": 10,
-    "gamesPlayed": 41,
+    "gamesPlayed": 39,
     "goals": 2,
     "points": 12
    },
@@ -68943,7 +68943,7 @@
     },
     {
      "assists": 10,
-     "gamesPlayed": 38,
+     "gamesPlayed": 39,
      "goals": 2,
      "points": 12,
      "season": 20262027,
@@ -68978,18 +68978,18 @@
   "8477951": {
    "career": {
     "assists": 335,
-    "gamesPlayed": 698,
+    "gamesPlayed": 696,
     "goals": 186,
     "points": 521
    },
    "fr": {
     "assists": 97,
     "g2": 10,
-    "gamesPlayed": 192,
+    "gamesPlayed": 190,
     "goals": 64,
     "p2": 41,
     "p3": 10,
-    "penaltyMinutes": 50,
+    "penaltyMinutes": 48,
     "points": 161,
     "ppGoals": 28
    },
@@ -68998,7 +68998,7 @@
    "pos": "C",
    "season": {
     "assists": 13,
-    "gamesPlayed": 28,
+    "gamesPlayed": 26,
     "goals": 11,
     "points": 24
    },
@@ -69104,7 +69104,7 @@
     },
     {
      "assists": 13,
-     "gamesPlayed": 25,
+     "gamesPlayed": 26,
      "goals": 11,
      "points": 24,
      "season": 20262027,
@@ -69116,14 +69116,14 @@
   "8478474": {
    "career": {
     "assists": 125,
-    "gamesPlayed": 707,
+    "gamesPlayed": 705,
     "goals": 146,
     "points": 271
    },
    "fr": {
     "assists": 31,
     "g2": 5,
-    "gamesPlayed": 203,
+    "gamesPlayed": 201,
     "goals": 43,
     "p2": 12,
     "p3": 2,
@@ -69136,7 +69136,7 @@
    "pos": "L",
    "season": {
     "assists": 5,
-    "gamesPlayed": 41,
+    "gamesPlayed": 39,
     "goals": 7,
     "points": 12
    },
@@ -69233,7 +69233,7 @@
     },
     {
      "assists": 5,
-     "gamesPlayed": 38,
+     "gamesPlayed": 39,
      "goals": 7,
      "points": 12,
      "season": 20262027,
@@ -69245,19 +69245,19 @@
   "8478507": {
    "career": {
     "assists": 138,
-    "gamesPlayed": 461,
-    "goals": 29,
-    "points": 167
+    "gamesPlayed": 459,
+    "goals": 27,
+    "points": 165
    },
    "fr": {
     "assists": 49,
-    "g2": 2,
-    "gamesPlayed": 133,
-    "goals": 11,
-    "p2": 11,
+    "g2": 1,
+    "gamesPlayed": 131,
+    "goals": 9,
+    "p2": 10,
     "p3": 2,
-    "penaltyMinutes": 34,
-    "points": 60,
+    "penaltyMinutes": 32,
+    "points": 58,
     "ppGoals": 1
    },
    "name": "John Marino",
@@ -69265,9 +69265,9 @@
    "pos": "D",
    "season": {
     "assists": 4,
-    "gamesPlayed": 18,
-    "goals": 6,
-    "points": 10
+    "gamesPlayed": 16,
+    "goals": 4,
+    "points": 8
    },
    "seasons": [
     {
@@ -69334,10 +69334,10 @@
      "wins": 0
     },
     {
-     "assists": 3,
-     "gamesPlayed": 15,
+     "assists": 4,
+     "gamesPlayed": 16,
      "goals": 4,
-     "points": 7,
+     "points": 8,
      "season": 20262027,
      "shutouts": 0,
      "wins": 0
@@ -69347,14 +69347,14 @@
   "8478831": {
    "career": {
     "assists": 52,
-    "gamesPlayed": 409,
+    "gamesPlayed": 407,
     "goals": 49,
     "points": 101
    },
    "fr": {
     "assists": 36,
     "g2": 0,
-    "gamesPlayed": 203,
+    "gamesPlayed": 201,
     "goals": 21,
     "p2": 9,
     "p3": 1,
@@ -69367,7 +69367,7 @@
    "pos": "C",
    "season": {
     "assists": 8,
-    "gamesPlayed": 41,
+    "gamesPlayed": 39,
     "goals": 3,
     "points": 11
    },
@@ -69446,7 +69446,7 @@
     },
     {
      "assists": 8,
-     "gamesPlayed": 38,
+     "gamesPlayed": 39,
      "goals": 3,
      "points": 11,
      "season": 20262027,
@@ -69503,30 +69503,30 @@
   },
   "8479343": {
    "career": {
-    "assists": 406,
-    "gamesPlayed": 723,
+    "assists": 405,
+    "gamesPlayed": 721,
     "goals": 230,
-    "points": 636
+    "points": 635
    },
    "fr": {
-    "assists": 154,
+    "assists": 153,
     "g2": 11,
-    "gamesPlayed": 203,
+    "gamesPlayed": 201,
     "goals": 64,
     "p2": 61,
     "p3": 17,
     "penaltyMinutes": 92,
-    "points": 218,
+    "points": 217,
     "ppGoals": 15
    },
    "name": "Clayton Keller",
    "on_roster": true,
    "pos": "R",
    "season": {
-    "assists": 32,
-    "gamesPlayed": 40,
+    "assists": 31,
+    "gamesPlayed": 38,
     "goals": 8,
-    "points": 40
+    "points": 39
    },
    "seasons": [
     {
@@ -69621,7 +69621,7 @@
     },
     {
      "assists": 31,
-     "gamesPlayed": 37,
+     "gamesPlayed": 38,
      "goals": 8,
      "points": 39,
      "season": 20262027,
@@ -69633,14 +69633,14 @@
   "8479369": {
    "career": {
     "assists": 67,
-    "gamesPlayed": 427,
+    "gamesPlayed": 425,
     "goals": 20,
     "points": 87
    },
    "fr": {
     "assists": 8,
     "g2": 0,
-    "gamesPlayed": 41,
+    "gamesPlayed": 39,
     "goals": 4,
     "p2": 1,
     "p3": 0,
@@ -69653,7 +69653,7 @@
    "pos": "D",
    "season": {
     "assists": 8,
-    "gamesPlayed": 41,
+    "gamesPlayed": 39,
     "goals": 4,
     "points": 12
    },
@@ -69732,7 +69732,7 @@
     },
     {
      "assists": 8,
-     "gamesPlayed": 38,
+     "gamesPlayed": 39,
      "goals": 4,
      "points": 12,
      "season": 20262027,
@@ -69743,30 +69743,30 @@
   },
   "8479410": {
    "career": {
-    "assists": 317,
-    "gamesPlayed": 663,
+    "assists": 316,
+    "gamesPlayed": 661,
     "goals": 80,
-    "points": 397
+    "points": 396
    },
    "fr": {
-    "assists": 108,
+    "assists": 107,
     "g2": 1,
-    "gamesPlayed": 188,
+    "gamesPlayed": 186,
     "goals": 32,
     "p2": 28,
     "p3": 9,
     "penaltyMinutes": 112,
-    "points": 140,
+    "points": 139,
     "ppGoals": 11
    },
    "name": "Mikhail Sergachev",
    "on_roster": true,
    "pos": "D",
    "season": {
-    "assists": 21,
-    "gamesPlayed": 33,
+    "assists": 20,
+    "gamesPlayed": 31,
     "goals": 7,
-    "points": 28
+    "points": 27
    },
    "seasons": [
     {
@@ -69861,7 +69861,7 @@
     },
     {
      "assists": 20,
-     "gamesPlayed": 30,
+     "gamesPlayed": 31,
      "goals": 7,
      "points": 27,
      "season": 20262027,
@@ -69980,14 +69980,14 @@
   "8479977": {
    "career": {
     "assists": 98,
-    "gamesPlayed": 404,
+    "gamesPlayed": 402,
     "goals": 76,
     "points": 174
    },
    "fr": {
     "assists": 22,
     "g2": 2,
-    "gamesPlayed": 101,
+    "gamesPlayed": 99,
     "goals": 18,
     "p2": 6,
     "p3": 2,
@@ -70000,7 +70000,7 @@
    "pos": "R",
    "season": {
     "assists": 11,
-    "gamesPlayed": 30,
+    "gamesPlayed": 28,
     "goals": 3,
     "points": 14
    },
@@ -70088,7 +70088,7 @@
     },
     {
      "assists": 11,
-     "gamesPlayed": 27,
+     "gamesPlayed": 28,
      "goals": 3,
      "points": 14,
      "season": 20262027,
@@ -70207,14 +70207,14 @@
   "8480849": {
    "career": {
     "assists": 102,
-    "gamesPlayed": 399,
+    "gamesPlayed": 397,
     "goals": 70,
     "points": 172
    },
    "fr": {
     "assists": 53,
     "g2": 2,
-    "gamesPlayed": 190,
+    "gamesPlayed": 188,
     "goals": 35,
     "p2": 17,
     "p3": 2,
@@ -70227,7 +70227,7 @@
    "pos": "C",
    "season": {
     "assists": 12,
-    "gamesPlayed": 41,
+    "gamesPlayed": 39,
     "goals": 5,
     "points": 17
    },
@@ -70297,7 +70297,7 @@
     },
     {
      "assists": 12,
-     "gamesPlayed": 38,
+     "gamesPlayed": 39,
      "goals": 5,
      "points": 17,
      "season": 20262027,
@@ -70308,30 +70308,30 @@
   },
   "8480855": {
    "career": {
-    "assists": 74,
-    "gamesPlayed": 357,
+    "assists": 73,
+    "gamesPlayed": 355,
     "goals": 48,
-    "points": 122
+    "points": 121
    },
    "fr": {
-    "assists": 41,
+    "assists": 40,
     "g2": 0,
-    "gamesPlayed": 198,
+    "gamesPlayed": 196,
     "goals": 26,
     "p2": 11,
     "p3": 2,
     "penaltyMinutes": 199,
-    "points": 67,
+    "points": 66,
     "ppGoals": 1
    },
    "name": "Jack McBain",
    "on_roster": true,
    "pos": "C",
    "season": {
-    "assists": 11,
-    "gamesPlayed": 41,
+    "assists": 10,
+    "gamesPlayed": 39,
     "goals": 4,
-    "points": 15
+    "points": 14
    },
    "seasons": [
     {
@@ -70381,7 +70381,7 @@
     },
     {
      "assists": 10,
-     "gamesPlayed": 38,
+     "gamesPlayed": 39,
      "goals": 4,
      "points": 14,
      "season": 20262027,
@@ -70615,18 +70615,18 @@
   "8482699": {
    "career": {
     "assists": 105,
-    "gamesPlayed": 262,
+    "gamesPlayed": 260,
     "goals": 102,
     "points": 207
    },
    "fr": {
     "assists": 79,
     "g2": 13,
-    "gamesPlayed": 184,
+    "gamesPlayed": 182,
     "goals": 78,
     "p2": 39,
     "p3": 9,
-    "penaltyMinutes": 76,
+    "penaltyMinutes": 74,
     "points": 157,
     "ppGoals": 26
    },
@@ -70635,7 +70635,7 @@
    "pos": "R",
    "season": {
     "assists": 13,
-    "gamesPlayed": 35,
+    "gamesPlayed": 33,
     "goals": 11,
     "points": 24
    },
@@ -70678,9 +70678,9 @@
     },
     {
      "assists": 13,
-     "gamesPlayed": 32,
-     "goals": 10,
-     "points": 23,
+     "gamesPlayed": 33,
+     "goals": 11,
+     "points": 24,
      "season": 20262027,
      "shutouts": 0,
      "wins": 0
@@ -70690,29 +70690,29 @@
   "8483431": {
    "career": {
     "assists": 104,
-    "gamesPlayed": 246,
-    "goals": 88,
-    "points": 192
+    "gamesPlayed": 245,
+    "goals": 87,
+    "points": 191
    },
    "fr": {
     "assists": 80,
     "g2": 11,
-    "gamesPlayed": 164,
-    "goals": 68,
+    "gamesPlayed": 163,
+    "goals": 67,
     "p2": 34,
     "p3": 11,
     "penaltyMinutes": 86,
-    "points": 148,
-    "ppGoals": 20
+    "points": 147,
+    "ppGoals": 19
    },
    "name": "Logan Cooley",
    "on_roster": true,
    "pos": "C",
    "season": {
     "assists": 21,
-    "gamesPlayed": 35,
-    "goals": 19,
-    "points": 40
+    "gamesPlayed": 34,
+    "goals": 18,
+    "points": 39
    },
    "seasons": [
     {
@@ -70743,10 +70743,10 @@
      "wins": 0
     },
     {
-     "assists": 20,
-     "gamesPlayed": 33,
+     "assists": 21,
+     "gamesPlayed": 34,
      "goals": 18,
-     "points": 38,
+     "points": 39,
      "season": 20262027,
      "shutouts": 0,
      "wins": 0
@@ -70827,14 +70827,14 @@
   "8484386": {
    "career": {
     "assists": 5,
-    "gamesPlayed": 69,
+    "gamesPlayed": 67,
     "goals": 9,
     "points": 14
    },
    "fr": {
     "assists": 5,
     "g2": 2,
-    "gamesPlayed": 69,
+    "gamesPlayed": 67,
     "goals": 9,
     "p2": 2,
     "p3": 0,
@@ -70847,7 +70847,7 @@
    "pos": "D",
    "season": {
     "assists": 4,
-    "gamesPlayed": 41,
+    "gamesPlayed": 39,
     "goals": 9,
     "points": 13
    },
@@ -70863,7 +70863,7 @@
     },
     {
      "assists": 4,
-     "gamesPlayed": 38,
+     "gamesPlayed": 39,
      "goals": 9,
      "points": 13,
      "season": 20262027,
@@ -70944,14 +70944,14 @@
   "8485594": {
    "career": {
     "assists": 0,
-    "gamesPlayed": 14,
+    "gamesPlayed": 12,
     "goals": 1,
     "points": 1
    },
    "fr": {
     "assists": 0,
     "g2": 0,
-    "gamesPlayed": 14,
+    "gamesPlayed": 12,
     "goals": 1,
     "p2": 0,
     "p3": 0,
@@ -70964,14 +70964,14 @@
    "pos": "R",
    "season": {
     "assists": 0,
-    "gamesPlayed": 14,
+    "gamesPlayed": 12,
     "goals": 1,
     "points": 1
    },
    "seasons": [
     {
      "assists": 0,
-     "gamesPlayed": 11,
+     "gamesPlayed": 12,
      "goals": 1,
      "points": 1,
      "season": 20262027,
@@ -71199,11 +71199,11 @@
    "season": 20252026
   },
   {
-   "assists": 3,
+   "assists": 4,
    "goals": 4,
    "name": "John Marino",
    "pid": "8478507",
-   "points": 7,
+   "points": 8,
    "season": 20262027
   },
   {
@@ -71520,10 +71520,10 @@
   },
   {
    "assists": 13,
-   "goals": 10,
+   "goals": 11,
    "name": "Dylan Guenther",
    "pid": "8482699",
-   "points": 23,
+   "points": 24,
    "season": 20262027
   },
   {
@@ -71543,11 +71543,11 @@
    "season": 20252026
   },
   {
-   "assists": 20,
+   "assists": 21,
    "goals": 18,
    "name": "Logan Cooley",
    "pid": "8483431",
-   "points": 38,
+   "points": 39,
    "season": 20262027
   },
   {
