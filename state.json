@@ -6373,6 +6373,11 @@
      1
     ]
    },
+   "8479410:points:400": {
+    "posted": [
+     3
+    ]
+   },
    "8479977:assists:100": {
     "posted": [
      3
@@ -6895,7 +6900,8 @@
    2026020424,
    2026020435,
    2026020474,
-   2026020558
+   2026020558,
+   2026020588
   ],
   "pregame_early": {
    "2026020195": {
@@ -7432,6 +7438,10 @@
     "at": "2026-11-06T07:52:31.165476+00:00",
     "game": "MTL 5, UTA 4 (2026-11-05)"
    },
+   "Mikhail Sergachev is 3 points away from 400 career @NHL points #TusksUp": {
+    "at": "2026-12-22T00:21:00.991993+00:00",
+    "game": "Pregame, UTA at VAN (2026-12-21)"
+   },
    "Mikhail Sergachev passes Barrett Hayton on the franchise PIM leaderboard and is now 4th all time #TusksUp": {
     "at": "2026-11-24T11:32:51.070912+00:00",
     "game": "WPG 4, UTA 2 (2026-11-23)"
@@ -7776,7 +7786,7 @@
  },
  "meta": {
   "franchise": 40,
-  "last_check": "2026-12-21T16:09:00.218295+00:00",
+  "last_check": "2026-12-22T00:21:01.364202+00:00",
   "reconciled_at": "2026-12-21T16:08:55.922967+00:00",
   "season": 20262027,
   "seeded_at": "2026-12-21T16:08:27.405909+00:00",
