@@ -6900,8 +6900,8 @@
      "sig": "3rd"
     },
     "scorer:8475314": {
-     "at": "2026-12-04",
-     "sig": "The @utahmammoth are 5-0-0 this season when Anders Lee scores #TusksUp"
+     "at": "2026-12-23",
+     "sig": "The @utahmammoth are 5-0-1 this season when Anders Lee scores #TusksUp"
     },
     "scorer:8477951": {
      "at": "2026-11-10",
@@ -6920,8 +6920,8 @@
      "sig": "The @utahmammoth are 5-0-3 in games decided in overtime or a shootout this season #TusksUp"
     },
     "split:first": {
-     "at": "2026-12-06",
-     "sig": "The @utahmammoth are 10-1-2 this season when scoring first #TusksUp"
+     "at": "2026-12-23",
+     "sig": "The @utahmammoth are 12-1-2 this season when scoring first #TusksUp"
     },
     "split:lead2": {
      "at": "2026-12-22",
@@ -6932,7 +6932,7 @@
      "sig": "The @utahmammoth are 10-1-3 in one-goal games this season #TusksUp"
     }
    },
-   "last": "2026-12-22"
+   "last": "2026-12-23"
   },
   "final_seen": {
    "2026020195": "2026-10-28T04:08:52.552314+00:00",
@@ -7957,6 +7957,10 @@
     "at": "2026-11-27T19:42:53.981539+00:00",
     "game": "Live, UTA at NSH (2026-11-27)"
    },
+   "The @utahmammoth are 12-1-2 this season when scoring first #TusksUp": {
+    "at": "2026-12-23T20:44:32.471298+00:00",
+    "game": "Off day (2026-12-23)"
+   },
    "The @utahmammoth are 13-0-2 this season when leading after two periods #TusksUp": {
     "at": "2026-11-29T21:22:22.502318+00:00",
     "game": "Off day (2026-11-29)"
@@ -8000,6 +8004,10 @@
    "The @utahmammoth are 5-0-1 in one-goal games this season #TusksUp": {
     "at": "2026-11-10T00:24:10.765132+00:00",
     "game": "Off day (2026-11-09)"
+   },
+   "The @utahmammoth are 5-0-1 this season when Anders Lee scores #TusksUp": {
+    "at": "2026-12-23T20:44:32.670797+00:00",
+    "game": "Off day (2026-12-23)"
    },
    "The @utahmammoth are 5-0-2 in one-goal games this season #TusksUp": {
     "at": "2026-11-13T17:20:38.048260+00:00",
@@ -8241,7 +8249,7 @@
  },
  "meta": {
   "franchise": 40,
-  "last_check": "2026-12-22T20:45:36.832728+00:00",
+  "last_check": "2026-12-23T20:44:32.847019+00:00",
   "reconciled_at": "2026-12-22T14:55:31.855877+00:00",
   "season": 20262027,
   "seeded_at": "2026-12-22T14:55:15.795833+00:00",
