@@ -6912,8 +6912,8 @@
      "sig": "The @utahmammoth are 5-1-0 this season when Clayton Keller scores #TusksUp"
     },
     "scorer:8482699": {
-     "at": "2026-12-16",
-     "sig": "The @utahmammoth are 9-0-0 this season when Dylan Guenther scores #TusksUp"
+     "at": "2026-12-24",
+     "sig": "The @utahmammoth are 9-1-0 this season when Dylan Guenther scores #TusksUp"
     },
     "split:extra": {
      "at": "2026-12-08",
@@ -6928,11 +6928,11 @@
      "sig": "The @utahmammoth are 18-0-3 this season when leading after two periods #TusksUp"
     },
     "split:onegoal": {
-     "at": "2026-12-07",
-     "sig": "The @utahmammoth are 10-1-3 in one-goal games this season #TusksUp"
+     "at": "2026-12-24",
+     "sig": "The @utahmammoth are 12-1-5 in one-goal games this season #TusksUp"
     }
    },
-   "last": "2026-12-23"
+   "last": "2026-12-24"
   },
   "final_seen": {
    "2026020195": "2026-10-28T04:08:52.552314+00:00",
@@ -7961,6 +7961,10 @@
     "at": "2026-12-23T20:44:32.471298+00:00",
     "game": "Off day (2026-12-23)"
    },
+   "The @utahmammoth are 12-1-5 in one-goal games this season #TusksUp": {
+    "at": "2026-12-24T20:41:11.015559+00:00",
+    "game": "Off day (2026-12-24)"
+   },
    "The @utahmammoth are 13-0-2 this season when leading after two periods #TusksUp": {
     "at": "2026-11-29T21:22:22.502318+00:00",
     "game": "Off day (2026-11-29)"
@@ -8092,6 +8096,10 @@
    "The @utahmammoth are 9-0-2 this season when scoring first #TusksUp": {
     "at": "2026-11-26T23:59:44.576438+00:00",
     "game": "Off day (2026-11-26)"
+   },
+   "The @utahmammoth are 9-1-0 this season when Dylan Guenther scores #TusksUp": {
+    "at": "2026-12-24T20:41:10.816112+00:00",
+    "game": "Off day (2026-12-24)"
    },
    "The @utahmammoth are on pace for 92 points. The franchise record is 54 #TusksUp": {
     "at": "2026-11-22T17:43:56.989216+00:00",
@@ -8249,7 +8257,7 @@
  },
  "meta": {
   "franchise": 40,
-  "last_check": "2026-12-23T20:44:32.847019+00:00",
+  "last_check": "2026-12-24T20:41:11.188625+00:00",
   "reconciled_at": "2026-12-22T14:55:31.855877+00:00",
   "season": 20262027,
   "seeded_at": "2026-12-22T14:55:15.795833+00:00",
