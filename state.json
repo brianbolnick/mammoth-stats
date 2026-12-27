@@ -6899,6 +6899,10 @@
      "at": "2026-12-16",
      "sig": "15"
     },
+    "leaders:goals": {
+     "at": "2026-12-27",
+     "sig": "Dylan Guenther:78|Logan Cooley:67|Nick Schmaltz:64|Clayton Keller:64|Lawson Crouse:43"
+    },
     "pace": {
      "at": "2026-12-22",
      "sig": "95"
@@ -6928,8 +6932,8 @@
      "sig": "The @utahmammoth are 5-0-1 this season when Anders Lee scores #TusksUp"
     },
     "scorer:8477951": {
-     "at": "2026-11-10",
-     "sig": "The @utahmammoth are 6-1-1 this season when Nick Schmaltz scores #TusksUp"
+     "at": "2026-12-27",
+     "sig": "The @utahmammoth are 7-1-2 this season when Nick Schmaltz scores #TusksUp"
     },
     "scorer:8479343": {
      "at": "2026-12-06",
@@ -6956,7 +6960,7 @@
      "sig": "The @utahmammoth are 12-1-5 in one-goal games this season #TusksUp"
     }
    },
-   "last": "2026-12-25"
+   "last": "2026-12-27"
   },
   "final_seen": {
    "2026020195": "2026-10-28T04:08:52.552314+00:00",
@@ -6988,7 +6992,18 @@
    "2026020588": "2026-12-22T06:58:20.245784+00:00",
    "2026020610": "2026-12-27T08:38:51.945157+00:00"
   },
-  "leaders": {},
+  "leaders": {
+   "goals": {
+    "at": "2026-12-27",
+    "order": [
+     "Dylan Guenther",
+     "Logan Cooley",
+     "Nick Schmaltz",
+     "Clayton Keller",
+     "Lawson Crouse"
+    ]
+   }
+  },
   "live": {
    "2026020195": {
     "1031": {
@@ -7681,6 +7696,10 @@
     "at": "2026-11-29T13:13:38.528788+00:00",
     "game": "DAL 7, UTA 4 (2026-11-28)"
    },
+   "Franchise goals leaders:\nDylan Guenther - 78\nLogan Cooley - 67\nNick Schmaltz - 64\nClayton Keller - 64\nLawson Crouse - 43\n#TusksUp": {
+    "at": "2026-12-27T20:09:54.438230+00:00",
+    "game": "Off day (2026-12-27)"
+   },
    "Gregor Biber makes his @NHL debut #TusksUp": {
     "at": "2026-11-28T01:39:10.280435+00:00",
     "game": "UTA 6, NSH 5 (2026-11-27)"
@@ -8105,6 +8124,10 @@
     "at": "2026-11-15T20:36:15.137536+00:00",
     "game": "Off day (2026-11-15)"
    },
+   "The @utahmammoth are 7-1-2 this season when Nick Schmaltz scores #TusksUp": {
+    "at": "2026-12-27T20:09:54.299251+00:00",
+    "game": "Off day (2026-12-27)"
+   },
    "The @utahmammoth are 8-0-0 this season when leading after two periods #TusksUp": {
     "at": "2026-10-30T16:39:05.655565+00:00",
     "game": "Off day (2026-10-30)"
@@ -8293,7 +8316,7 @@
  },
  "meta": {
   "franchise": 40,
-  "last_check": "2026-12-27T15:42:36.389955+00:00",
+  "last_check": "2026-12-27T20:09:54.537164+00:00",
   "reconciled_at": "2026-12-27T15:42:36.387220+00:00",
   "season": 20262027,
   "seeded_at": "2026-12-27T15:42:08.899845+00:00",
