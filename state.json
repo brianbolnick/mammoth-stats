@@ -6235,6 +6235,39 @@
     4
    ],
    "scorers": {}
+  },
+  "2026020634": {
+   "final": [
+    5,
+    2
+   ],
+   "first": "them",
+   "home": true,
+   "maxdef": 1,
+   "opp": "NJD",
+   "p1": [
+    1,
+    1
+   ],
+   "p2": [
+    1,
+    2
+   ],
+   "pgoals": {
+    "1": 1,
+    "3": 4
+   },
+   "reg": [
+    5,
+    2
+   ],
+   "scorers": {
+    "8475314": 1,
+    "8477951": 1,
+    "8482699": 1,
+    "8483431": 1,
+    "8485594": 1
+   }
   }
  },
  "goalies": {
@@ -6249,21 +6282,21 @@
   },
   "8478872": {
    "career": {
-    "gamesPlayed": 290,
+    "gamesPlayed": 291,
     "shutouts": 12,
-    "wins": 122
+    "wins": 123
    },
    "fr": {
-    "gamesPlayed": 150,
+    "gamesPlayed": 151,
     "shutouts": 7,
-    "wins": 78
+    "wins": 79
    },
    "name": "Karel Vejmelka",
    "on_roster": true,
    "season": {
-    "gamesPlayed": 28,
+    "gamesPlayed": 29,
     "shutouts": 4,
-    "wins": 14
+    "wins": 15
    },
    "seasons": [
     {
@@ -7514,12 +7547,17 @@
    2026020558,
    2026020569,
    2026020588,
-   2026020610
+   2026020610,
+   2026020634
   ],
   "surfaced": {
    "35 points through 30 games, the best start in franchise history #TusksUp": {
     "at": "2026-12-03T19:27:45.547562+00:00",
     "game": "UTA 6, WPG 5 (2026-12-02)"
+   },
+   "47 points through 41 games, the best start in franchise history #TusksUp": {
+    "at": "2026-12-30T10:32:08.871397+00:00",
+    "game": "UTA 5, NJD 2 (2026-12-29)"
    },
    "Anders Lee passes Petr Nedved in goals and is now 233rd in @NHL history #TusksUp": {
     "at": "2026-10-25T04:07:57.686082+00:00",
@@ -8357,7 +8395,7 @@
  },
  "meta": {
   "franchise": 40,
-  "last_check": "2026-12-30T04:52:10.796957+00:00",
+  "last_check": "2026-12-30T10:32:09.037393+00:00",
   "reconciled_at": "2026-12-27T15:42:36.387220+00:00",
   "season": 20262027,
   "seeded_at": "2026-12-27T15:42:08.899845+00:00",
@@ -68243,30 +68281,30 @@
   },
   "8475314": {
    "career": {
-    "assists": 254,
-    "gamesPlayed": 963,
-    "goals": 315,
-    "points": 569
+    "assists": 255,
+    "gamesPlayed": 964,
+    "goals": 316,
+    "points": 571
    },
    "fr": {
-    "assists": 13,
+    "assists": 14,
     "g2": 1,
-    "gamesPlayed": 40,
-    "goals": 7,
-    "p2": 3,
+    "gamesPlayed": 41,
+    "goals": 8,
+    "p2": 4,
     "p3": 0,
     "penaltyMinutes": 14,
-    "points": 20,
+    "points": 22,
     "ppGoals": 0
    },
    "name": "Anders Lee",
    "on_roster": true,
    "pos": "L",
    "season": {
-    "assists": 13,
-    "gamesPlayed": 40,
-    "goals": 7,
-    "points": 20
+    "assists": 14,
+    "gamesPlayed": 41,
+    "goals": 8,
+    "points": 22
    },
    "seasons": [
     {
@@ -68454,30 +68492,30 @@
   },
   "8476389": {
    "career": {
-    "assists": 404,
-    "gamesPlayed": 908,
+    "assists": 407,
+    "gamesPlayed": 909,
     "goals": 249,
-    "points": 653
+    "points": 656
    },
    "fr": {
-    "assists": 12,
+    "assists": 15,
     "g2": 1,
-    "gamesPlayed": 40,
+    "gamesPlayed": 41,
     "goals": 10,
-    "p2": 3,
-    "p3": 1,
+    "p2": 4,
+    "p3": 2,
     "penaltyMinutes": 19,
-    "points": 22,
+    "points": 25,
     "ppGoals": 3
    },
    "name": "Vincent Trocheck",
    "on_roster": true,
    "pos": "C",
    "season": {
-    "assists": 12,
-    "gamesPlayed": 40,
+    "assists": 15,
+    "gamesPlayed": 41,
     "goals": 10,
-    "points": 22
+    "points": 25
    },
    "seasons": [
     {
@@ -68785,30 +68823,30 @@
   },
   "8477220": {
    "career": {
-    "assists": 208,
-    "gamesPlayed": 848,
+    "assists": 209,
+    "gamesPlayed": 849,
     "goals": 58,
-    "points": 266
+    "points": 267
    },
    "fr": {
-    "assists": 21,
+    "assists": 22,
     "g2": 1,
-    "gamesPlayed": 107,
+    "gamesPlayed": 108,
     "goals": 6,
     "p2": 3,
     "p3": 1,
     "penaltyMinutes": 22,
-    "points": 27,
+    "points": 28,
     "ppGoals": 0
    },
    "name": "Nate Schmidt",
    "on_roster": true,
    "pos": "D",
    "season": {
-    "assists": 4,
-    "gamesPlayed": 25,
+    "assists": 5,
+    "gamesPlayed": 26,
     "goals": 1,
-    "points": 5
+    "points": 6
    },
    "seasons": [
     {
@@ -68941,30 +68979,30 @@
   },
   "8477346": {
    "career": {
-    "assists": 226,
-    "gamesPlayed": 669,
+    "assists": 227,
+    "gamesPlayed": 670,
     "goals": 65,
-    "points": 291
+    "points": 292
    },
    "fr": {
-    "assists": 16,
+    "assists": 17,
     "g2": 0,
-    "gamesPlayed": 59,
+    "gamesPlayed": 60,
     "goals": 3,
     "p2": 2,
     "p3": 1,
     "penaltyMinutes": 53,
-    "points": 19,
+    "points": 20,
     "ppGoals": 0
    },
    "name": "MacKenzie Weegar",
    "on_roster": true,
    "pos": "D",
    "season": {
-    "assists": 10,
-    "gamesPlayed": 40,
+    "assists": 11,
+    "gamesPlayed": 41,
     "goals": 2,
-    "points": 12
+    "points": 13
    },
    "seasons": [
     {
@@ -69103,19 +69141,19 @@
   "8477951": {
    "career": {
     "assists": 335,
-    "gamesPlayed": 697,
-    "goals": 186,
-    "points": 521
+    "gamesPlayed": 698,
+    "goals": 187,
+    "points": 522
    },
    "fr": {
     "assists": 97,
     "g2": 10,
-    "gamesPlayed": 191,
-    "goals": 64,
+    "gamesPlayed": 192,
+    "goals": 65,
     "p2": 41,
     "p3": 10,
     "penaltyMinutes": 48,
-    "points": 161,
+    "points": 162,
     "ppGoals": 28
    },
    "name": "Nick Schmaltz",
@@ -69123,9 +69161,9 @@
    "pos": "C",
    "season": {
     "assists": 13,
-    "gamesPlayed": 27,
-    "goals": 11,
-    "points": 24
+    "gamesPlayed": 28,
+    "goals": 12,
+    "points": 25
    },
    "seasons": [
     {
@@ -69241,14 +69279,14 @@
   "8478474": {
    "career": {
     "assists": 125,
-    "gamesPlayed": 706,
+    "gamesPlayed": 707,
     "goals": 146,
     "points": 271
    },
    "fr": {
     "assists": 31,
     "g2": 5,
-    "gamesPlayed": 202,
+    "gamesPlayed": 203,
     "goals": 43,
     "p2": 12,
     "p3": 2,
@@ -69261,7 +69299,7 @@
    "pos": "L",
    "season": {
     "assists": 5,
-    "gamesPlayed": 40,
+    "gamesPlayed": 41,
     "goals": 7,
     "points": 12
    },
@@ -69370,14 +69408,14 @@
   "8478507": {
    "career": {
     "assists": 138,
-    "gamesPlayed": 460,
+    "gamesPlayed": 461,
     "goals": 27,
     "points": 165
    },
    "fr": {
     "assists": 49,
     "g2": 1,
-    "gamesPlayed": 132,
+    "gamesPlayed": 133,
     "goals": 9,
     "p2": 10,
     "p3": 2,
@@ -69390,7 +69428,7 @@
    "pos": "D",
    "season": {
     "assists": 4,
-    "gamesPlayed": 17,
+    "gamesPlayed": 18,
     "goals": 4,
     "points": 8
    },
@@ -69472,14 +69510,14 @@
   "8478831": {
    "career": {
     "assists": 52,
-    "gamesPlayed": 408,
+    "gamesPlayed": 409,
     "goals": 49,
     "points": 101
    },
    "fr": {
     "assists": 36,
     "g2": 0,
-    "gamesPlayed": 202,
+    "gamesPlayed": 203,
     "goals": 21,
     "p2": 9,
     "p3": 1,
@@ -69492,7 +69530,7 @@
    "pos": "C",
    "season": {
     "assists": 8,
-    "gamesPlayed": 40,
+    "gamesPlayed": 41,
     "goals": 3,
     "points": 11
    },
@@ -69628,30 +69666,30 @@
   },
   "8479343": {
    "career": {
-    "assists": 405,
-    "gamesPlayed": 722,
+    "assists": 406,
+    "gamesPlayed": 723,
     "goals": 230,
-    "points": 635
+    "points": 636
    },
    "fr": {
-    "assists": 153,
+    "assists": 154,
     "g2": 11,
-    "gamesPlayed": 202,
+    "gamesPlayed": 203,
     "goals": 64,
     "p2": 61,
     "p3": 17,
     "penaltyMinutes": 92,
-    "points": 217,
+    "points": 218,
     "ppGoals": 15
    },
    "name": "Clayton Keller",
    "on_roster": true,
    "pos": "R",
    "season": {
-    "assists": 31,
-    "gamesPlayed": 39,
+    "assists": 32,
+    "gamesPlayed": 40,
     "goals": 8,
-    "points": 39
+    "points": 40
    },
    "seasons": [
     {
@@ -69757,30 +69795,30 @@
   },
   "8479369": {
    "career": {
-    "assists": 67,
-    "gamesPlayed": 426,
+    "assists": 68,
+    "gamesPlayed": 427,
     "goals": 20,
-    "points": 87
+    "points": 88
    },
    "fr": {
-    "assists": 8,
+    "assists": 9,
     "g2": 0,
-    "gamesPlayed": 40,
+    "gamesPlayed": 41,
     "goals": 4,
     "p2": 1,
     "p3": 0,
-    "penaltyMinutes": 35,
-    "points": 12,
+    "penaltyMinutes": 37,
+    "points": 13,
     "ppGoals": 0
    },
    "name": "Andrew Peeke",
    "on_roster": true,
    "pos": "D",
    "season": {
-    "assists": 8,
-    "gamesPlayed": 40,
+    "assists": 9,
+    "gamesPlayed": 41,
     "goals": 4,
-    "points": 12
+    "points": 13
    },
    "seasons": [
     {
@@ -69869,18 +69907,18 @@
   "8479410": {
    "career": {
     "assists": 316,
-    "gamesPlayed": 662,
+    "gamesPlayed": 663,
     "goals": 80,
     "points": 396
    },
    "fr": {
     "assists": 107,
     "g2": 1,
-    "gamesPlayed": 187,
+    "gamesPlayed": 188,
     "goals": 32,
     "p2": 28,
     "p3": 9,
-    "penaltyMinutes": 112,
+    "penaltyMinutes": 114,
     "points": 139,
     "ppGoals": 11
    },
@@ -69889,7 +69927,7 @@
    "pos": "D",
    "season": {
     "assists": 20,
-    "gamesPlayed": 32,
+    "gamesPlayed": 33,
     "goals": 7,
     "points": 27
    },
@@ -70105,14 +70143,14 @@
   "8479977": {
    "career": {
     "assists": 98,
-    "gamesPlayed": 403,
+    "gamesPlayed": 404,
     "goals": 76,
     "points": 174
    },
    "fr": {
     "assists": 22,
     "g2": 2,
-    "gamesPlayed": 100,
+    "gamesPlayed": 101,
     "goals": 18,
     "p2": 6,
     "p3": 2,
@@ -70125,7 +70163,7 @@
    "pos": "R",
    "season": {
     "assists": 11,
-    "gamesPlayed": 29,
+    "gamesPlayed": 30,
     "goals": 3,
     "points": 14
    },
@@ -70332,14 +70370,14 @@
   "8480849": {
    "career": {
     "assists": 102,
-    "gamesPlayed": 398,
+    "gamesPlayed": 399,
     "goals": 70,
     "points": 172
    },
    "fr": {
     "assists": 53,
     "g2": 2,
-    "gamesPlayed": 189,
+    "gamesPlayed": 190,
     "goals": 35,
     "p2": 17,
     "p3": 2,
@@ -70352,7 +70390,7 @@
    "pos": "C",
    "season": {
     "assists": 12,
-    "gamesPlayed": 40,
+    "gamesPlayed": 41,
     "goals": 5,
     "points": 17
    },
@@ -70434,18 +70472,18 @@
   "8480855": {
    "career": {
     "assists": 73,
-    "gamesPlayed": 356,
+    "gamesPlayed": 357,
     "goals": 48,
     "points": 121
    },
    "fr": {
     "assists": 40,
     "g2": 0,
-    "gamesPlayed": 197,
+    "gamesPlayed": 198,
     "goals": 26,
     "p2": 11,
     "p3": 2,
-    "penaltyMinutes": 204,
+    "penaltyMinutes": 211,
     "points": 66,
     "ppGoals": 1
    },
@@ -70454,7 +70492,7 @@
    "pos": "C",
    "season": {
     "assists": 10,
-    "gamesPlayed": 40,
+    "gamesPlayed": 41,
     "goals": 4,
     "points": 14
    },
@@ -70740,19 +70778,19 @@
   "8482699": {
    "career": {
     "assists": 105,
-    "gamesPlayed": 261,
-    "goals": 102,
-    "points": 207
+    "gamesPlayed": 262,
+    "goals": 103,
+    "points": 208
    },
    "fr": {
     "assists": 79,
     "g2": 13,
-    "gamesPlayed": 183,
-    "goals": 78,
+    "gamesPlayed": 184,
+    "goals": 79,
     "p2": 39,
     "p3": 9,
     "penaltyMinutes": 74,
-    "points": 157,
+    "points": 158,
     "ppGoals": 26
    },
    "name": "Dylan Guenther",
@@ -70760,9 +70798,9 @@
    "pos": "R",
    "season": {
     "assists": 13,
-    "gamesPlayed": 34,
-    "goals": 11,
-    "points": 24
+    "gamesPlayed": 35,
+    "goals": 12,
+    "points": 25
    },
    "seasons": [
     {
@@ -70814,30 +70852,30 @@
   },
   "8483431": {
    "career": {
-    "assists": 104,
-    "gamesPlayed": 246,
-    "goals": 87,
-    "points": 191
+    "assists": 105,
+    "gamesPlayed": 247,
+    "goals": 88,
+    "points": 193
    },
    "fr": {
-    "assists": 80,
+    "assists": 81,
     "g2": 11,
-    "gamesPlayed": 164,
-    "goals": 67,
-    "p2": 34,
+    "gamesPlayed": 165,
+    "goals": 68,
+    "p2": 35,
     "p3": 11,
     "penaltyMinutes": 86,
-    "points": 147,
+    "points": 149,
     "ppGoals": 19
    },
    "name": "Logan Cooley",
    "on_roster": true,
    "pos": "C",
    "season": {
-    "assists": 21,
-    "gamesPlayed": 35,
-    "goals": 18,
-    "points": 39
+    "assists": 22,
+    "gamesPlayed": 36,
+    "goals": 19,
+    "points": 41
    },
    "seasons": [
     {
@@ -70952,14 +70990,14 @@
   "8484386": {
    "career": {
     "assists": 5,
-    "gamesPlayed": 68,
+    "gamesPlayed": 69,
     "goals": 9,
     "points": 14
    },
    "fr": {
     "assists": 5,
     "g2": 2,
-    "gamesPlayed": 68,
+    "gamesPlayed": 69,
     "goals": 9,
     "p2": 2,
     "p3": 0,
@@ -70972,7 +71010,7 @@
    "pos": "D",
    "season": {
     "assists": 4,
-    "gamesPlayed": 40,
+    "gamesPlayed": 41,
     "goals": 9,
     "points": 13
    },
@@ -71069,19 +71107,19 @@
   "8485594": {
    "career": {
     "assists": 0,
-    "gamesPlayed": 13,
-    "goals": 1,
-    "points": 1
+    "gamesPlayed": 14,
+    "goals": 2,
+    "points": 2
    },
    "fr": {
     "assists": 0,
     "g2": 0,
-    "gamesPlayed": 13,
-    "goals": 1,
+    "gamesPlayed": 14,
+    "goals": 2,
     "p2": 0,
     "p3": 0,
     "penaltyMinutes": 0,
-    "points": 1,
+    "points": 2,
     "ppGoals": 0
    },
    "name": "Yegor Borikov",
@@ -71089,9 +71127,9 @@
    "pos": "R",
    "season": {
     "assists": 0,
-    "gamesPlayed": 13,
-    "goals": 1,
-    "points": 1
+    "gamesPlayed": 14,
+    "goals": 2,
+    "points": 2
    },
    "seasons": [
     {
@@ -73592,6 +73630,15 @@
    "pts": 0,
    "season": 20262027,
    "win": false
+  },
+  {
+   "date": "2026-12-29",
+   "gameId": 2026020634,
+   "home": true,
+   "otl": false,
+   "pts": 2,
+   "season": 20262027,
+   "win": true
   }
  ]
 }
