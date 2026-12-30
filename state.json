@@ -6346,12 +6346,12 @@
     },
     {
      "assists": 1,
-     "gamesPlayed": 28,
+     "gamesPlayed": 29,
      "goals": 0,
      "points": 0,
      "season": 20262027,
      "shutouts": 4,
-     "wins": 14
+     "wins": 15
     }
    ]
   },
@@ -6961,8 +6961,8 @@
      "sig": "3rd"
     },
     "scorer:8475314": {
-     "at": "2026-12-23",
-     "sig": "The @utahmammoth are 5-0-1 this season when Anders Lee scores #TusksUp"
+     "at": "2026-12-30",
+     "sig": "The @utahmammoth are 6-0-1 this season when Anders Lee scores #TusksUp"
     },
     "scorer:8477951": {
      "at": "2026-12-27",
@@ -6993,7 +6993,7 @@
      "sig": "The @utahmammoth are 12-1-5 in one-goal games this season #TusksUp"
     }
    },
-   "last": "2026-12-28"
+   "last": "2026-12-30"
   },
   "final_seen": {
    "2026020195": "2026-10-28T04:08:52.552314+00:00",
@@ -8167,6 +8167,10 @@
     "at": "2026-10-31T17:57:29.498959+00:00",
     "game": "Off day (2026-10-31)"
    },
+   "The @utahmammoth are 6-0-1 this season when Anders Lee scores #TusksUp": {
+    "at": "2026-12-30T18:07:36.594716+00:00",
+    "game": "Off day (2026-12-30)"
+   },
    "The @utahmammoth are 6-0-5 in games decided in overtime or a shootout this season #TusksUp": {
     "at": "2026-12-25T20:40:33.506839+00:00",
     "game": "Off day (2026-12-25)"
@@ -8395,14 +8399,14 @@
  },
  "meta": {
   "franchise": 40,
-  "last_check": "2026-12-30T10:32:09.037393+00:00",
-  "reconciled_at": "2026-12-27T15:42:36.387220+00:00",
+  "last_check": "2026-12-30T18:07:36.830573+00:00",
+  "reconciled_at": "2026-12-30T18:07:32.895016+00:00",
   "season": 20262027,
-  "seeded_at": "2026-12-27T15:42:08.899845+00:00",
+  "seeded_at": "2026-12-30T18:07:08.613592+00:00",
   "team": "UTA"
  },
  "nhl": {
-  "at": "2026-12-30T02:57:24.671285+00:00",
+  "at": "2026-12-30T18:07:32.855045+00:00",
   "d_lists": {
    "assists": [
     [
@@ -8473,7 +8477,7 @@
     [
      "8470613",
      "Brent Burns",
-     682
+     683
     ],
     [
      "8450070",
@@ -8481,13 +8485,13 @@
      645
     ],
     [
-     "8471724",
-     "Kris Letang",
-     642
-    ],
-    [
      "8475167",
      "Victor Hedman",
+     643
+    ],
+    [
+     "8471724",
+     "Kris Letang",
      642
     ],
     [
@@ -8808,7 +8812,7 @@
     [
      "8475171",
      "Oliver Ekman-Larsson",
-     386
+     387
     ],
     [
      "8479323",
@@ -8866,14 +8870,14 @@
      361
     ],
     [
-     "8475753",
-     "Justin Faulk",
+     "8474151",
+     "Ryan McDonagh",
      361
     ],
     [
-     "8474151",
-     "Ryan McDonagh",
-     360
+     "8475753",
+     "Justin Faulk",
+     361
     ],
     [
      "8446238",
@@ -9271,6 +9275,11 @@
      275
     ],
     [
+     "8478469",
+     "Thomas Chabot",
+     275
+    ],
+    [
      "8445713",
      "Keith Brown",
      274
@@ -9278,11 +9287,6 @@
     [
      "8452156",
      "John Van Boxmeer",
-     274
-    ],
-    [
-     "8478469",
-     "Thomas Chabot",
      274
     ],
     [
@@ -9638,6 +9642,11 @@
      153
     ],
     [
+     "8475753",
+     "Justin Faulk",
+     153
+    ],
+    [
      "8448124",
      "Al Iafrate",
      152
@@ -9645,11 +9654,6 @@
     [
      "8458494",
      "Sergei Zubov",
-     152
-    ],
-    [
-     "8475753",
-     "Justin Faulk",
      152
     ],
     [
@@ -9688,13 +9692,13 @@
      145
     ],
     [
-     "8478460",
-     "Zach Werenski",
-     144
-    ],
-    [
      "8480069",
      "Cale Makar",
+     145
+    ],
+    [
+     "8478460",
+     "Zach Werenski",
      144
     ],
     [
@@ -10173,6 +10177,11 @@
      90
     ],
     [
+     "8478500",
+     "Ivan Provorov",
+     90
+    ],
+    [
      "8448951",
      "Earl Seibert",
      89
@@ -10205,11 +10214,6 @@
     [
      "8477498",
      "Darnell Nurse",
-     89
-    ],
-    [
-     "8478500",
-     "Ivan Provorov",
      89
     ],
     [
@@ -10462,7 +10466,7 @@
     [
      "8470613",
      "Brent Burns",
-     956
+     957
     ],
     [
      "8446053",
@@ -10507,7 +10511,7 @@
     [
      "8475167",
      "Victor Hedman",
-     820
+     821
     ],
     [
      "8474600",
@@ -10732,12 +10736,12 @@
     [
      "8480069",
      "Cale Makar",
-     547
+     548
     ],
     [
      "8475171",
      "Oliver Ekman-Larsson",
-     542
+     543
     ],
     [
      "8446728",
@@ -10797,7 +10801,7 @@
     [
      "8475753",
      "Justin Faulk",
-     513
+     514
     ],
     [
      "8477495",
@@ -10935,14 +10939,14 @@
      453
     ],
     [
-     "8474716",
-     "Jared Spurgeon",
+     "8474151",
+     "Ryan McDonagh",
      450
     ],
     [
-     "8474151",
-     "Ryan McDonagh",
-     449
+     "8474716",
+     "Jared Spurgeon",
+     450
     ],
     [
      "8450737",
@@ -11290,19 +11294,19 @@
      355
     ],
     [
+     "8478469",
+     "Thomas Chabot",
+     355
+    ],
+    [
      "8447187",
      "Todd Gill",
      354
     ],
     [
-     "8478469",
-     "Thomas Chabot",
-     354
-    ],
-    [
      "8477986",
      "Brandon Montour",
-     353
+     354
     ],
     [
      "8478407",
@@ -11519,13 +11523,13 @@
      901
     ],
     [
-     "8447989",
-     "Phil Housley",
-     894
-    ],
-    [
      "8471215",
      "Evgeni Malkin",
+     895
+    ],
+    [
+     "8447989",
+     "Phil Housley",
      894
     ],
     [
@@ -11596,7 +11600,7 @@
     [
      "8473512",
      "Claude Giroux",
-     799
+     800
     ],
     [
      "8448569",
@@ -11666,7 +11670,7 @@
     [
      "8476453",
      "Nikita Kucherov",
-     751
+     752
     ],
     [
      "8450936",
@@ -11679,13 +11683,13 @@
      748
     ],
     [
-     "8450505",
-     "Denis Potvin",
-     742
-    ],
-    [
      "8477492",
      "Nathan MacKinnon",
+     743
+    ],
+    [
+     "8450505",
+     "Denis Potvin",
      742
     ],
     [
@@ -11766,7 +11770,7 @@
     [
      "8470613",
      "Brent Burns",
-     682
+     683
     ],
     [
      "8451476",
@@ -11819,6 +11823,11 @@
      645
     ],
     [
+     "8475167",
+     "Victor Hedman",
+     643
+    ],
+    [
      "8466378",
      "Martin St. Louis",
      642
@@ -11826,11 +11835,6 @@
     [
      "8471724",
      "Kris Letang",
-     642
-    ],
-    [
-     "8475167",
-     "Victor Hedman",
      642
     ],
     [
@@ -11924,13 +11928,13 @@
      615
     ],
     [
-     "8470638",
-     "Patrice Bergeron",
-     613
-    ],
-    [
      "8478483",
      "Mitch Marner",
+     614
+    ],
+    [
+     "8470638",
+     "Patrice Bergeron",
      613
     ],
     [
@@ -11976,7 +11980,7 @@
     [
      "8475158",
      "Ryan O'Reilly",
-     594
+     595
     ],
     [
      "8446063",
@@ -12156,7 +12160,7 @@
     [
      "8476456",
      "Jonathan Huberdeau",
-     546
+     548
     ],
     [
      "8448002",
@@ -12299,13 +12303,13 @@
      511
     ],
     [
-     "8459492",
-     "Vinny Prospal",
-     510
-    ],
-    [
      "8476468",
      "J.T. Miller",
+     511
+    ],
+    [
+     "8459492",
+     "Vinny Prospal",
      510
     ],
     [
@@ -12369,13 +12373,13 @@
      493
     ],
     [
-     "8448825",
-     "Trevor Linden",
-     492
-    ],
-    [
      "8476459",
      "Mika Zibanejad",
+     493
+    ],
+    [
+     "8448825",
+     "Trevor Linden",
      492
     ],
     [
@@ -12544,6 +12548,11 @@
      465
     ],
     [
+     "8478403",
+     "Jack Eichel",
+     465
+    ],
+    [
      "8459648",
      "Pavol Demitra",
      464
@@ -12551,11 +12560,6 @@
     [
      "8474586",
      "Jordan Eberle",
-     464
-    ],
-    [
-     "8478403",
-     "Jack Eichel",
      464
     ],
     [
@@ -12734,6 +12738,11 @@
      435
     ],
     [
+     "8473533",
+     "Jordan Staal",
+     435
+    ],
+    [
      "8449971",
      "Fredrik Olausson",
      434
@@ -12741,11 +12750,6 @@
     [
      "8469506",
      "Jason Pominville",
-     434
-    ],
-    [
-     "8473533",
-     "Jordan Staal",
      434
     ],
     [
@@ -12759,6 +12763,11 @@
      433
     ],
     [
+     "8478427",
+     "Sebastian Aho",
+     433
+    ],
+    [
      "8446205",
      "Geoff Courtnall",
      432
@@ -12766,11 +12775,6 @@
     [
      "8447409",
      "Ron Greschner",
-     431
-    ],
-    [
-     "8478427",
-     "Sebastian Aho",
      431
     ],
     [
@@ -12814,13 +12818,13 @@
      427
     ],
     [
-     "8450795",
-     "Paul Reinhart",
-     426
-    ],
-    [
      "8476887",
      "Filip Forsberg",
+     427
+    ],
+    [
+     "8450795",
+     "Paul Reinhart",
      426
     ],
     [
@@ -12884,6 +12888,11 @@
      420
     ],
     [
+     "8477939",
+     "William Nylander",
+     420
+    ],
+    [
      "8448001",
      "Bob Nevin",
      419
@@ -12936,11 +12945,6 @@
     [
      "8466285",
      "Brian Campbell",
-     417
-    ],
-    [
-     "8477939",
-     "William Nylander",
      417
     ],
     [
@@ -13034,6 +13038,16 @@
      407
     ],
     [
+     "8476389",
+     "Vincent Trocheck",
+     407
+    ],
+    [
+     "8479343",
+     "Clayton Keller",
+     406
+    ],
+    [
      "8446423",
      "Kevin Dineen",
      405
@@ -13042,16 +13056,6 @@
      "8449149",
      "Fred Stanfield",
      405
-    ],
-    [
-     "8479343",
-     "Clayton Keller",
-     405
-    ],
-    [
-     "8476389",
-     "Vincent Trocheck",
-     404
     ],
     [
      "8446036",
@@ -13229,19 +13233,19 @@
      387
     ],
     [
+     "8475171",
+     "Oliver Ekman-Larsson",
+     387
+    ],
+    [
      "8451905",
      "Esa Tikkanen",
      386
     ],
     [
-     "8475171",
-     "Oliver Ekman-Larsson",
-     386
-    ],
-    [
      "8475765",
      "Vladimir Tarasenko",
-     385
+     386
     ],
     [
      "8479323",
@@ -13264,6 +13268,11 @@
      384
     ],
     [
+     "8474150",
+     "Mikael Backlund",
+     384
+    ],
+    [
      "8449796",
      "Mats Naslund",
      383
@@ -13276,11 +13285,6 @@
     [
      "8459462",
      "Bryan McCabe",
-     383
-    ],
-    [
-     "8474150",
-     "Mikael Backlund",
      383
     ],
     [
@@ -13469,13 +13473,13 @@
      365
     ],
     [
-     "8473422",
-     "Nick Foligno",
-     364
-    ],
-    [
      "8477497",
      "Sean Monahan",
+     365
+    ],
+    [
+     "8473422",
+     "Nick Foligno",
      364
     ],
     [
@@ -13524,8 +13528,18 @@
      361
     ],
     [
+     "8474151",
+     "Ryan McDonagh",
+     361
+    ],
+    [
      "8475753",
      "Justin Faulk",
+     361
+    ],
+    [
+     "8477940",
+     "Nikolaj Ehlers",
      361
     ],
     [
@@ -13549,11 +13563,6 @@
      360
     ],
     [
-     "8474151",
-     "Ryan McDonagh",
-     360
-    ],
-    [
      "8446238",
      "Doug Crossman",
      359
@@ -13566,11 +13575,6 @@
     [
      "8450905",
      "Gordie Roberts",
-     359
-    ],
-    [
-     "8477940",
-     "Nikolaj Ehlers",
      359
     ],
     [
@@ -13723,7 +13727,7 @@
     [
      "8470613",
      "Brent Burns",
-     1616
+     1617
     ],
     [
      "8449745",
@@ -13823,7 +13827,7 @@
     [
      "8471675",
      "Sidney Crosby",
-     1458
+     1459
     ],
     [
      "8452371",
@@ -13858,7 +13862,7 @@
     [
      "8473533",
      "Jordan Staal",
-     1427
+     1428
     ],
     [
      "8452216",
@@ -13916,13 +13920,13 @@
      1391
     ],
     [
-     "8450936",
-     "Larry Robinson",
-     1384
-    ],
-    [
      "8473512",
      "Claude Giroux",
+     1385
+    ],
+    [
+     "8450936",
+     "Larry Robinson",
      1384
     ],
     [
@@ -14058,7 +14062,12 @@
     [
      "8471215",
      "Evgeni Malkin",
-     1300
+     1301
+    ],
+    [
+     "8475166",
+     "John Tavares",
+     1297
     ],
     [
      "8448468",
@@ -14068,11 +14077,6 @@
     [
      "8470606",
      "Dustin Brown",
-     1296
-    ],
-    [
-     "8475166",
-     "John Tavares",
      1296
     ],
     [
@@ -14101,13 +14105,13 @@
      1291
     ],
     [
-     "8451224",
-     "Mathieu Schneider",
-     1289
-    ],
-    [
      "8473994",
      "Jamie Benn",
+     1290
+    ],
+    [
+     "8451224",
+     "Mathieu Schneider",
      1289
     ],
     [
@@ -14118,7 +14122,7 @@
     [
      "8474564",
      "Steven Stamkos",
-     1285
+     1286
     ],
     [
      "8446309",
@@ -14146,19 +14150,19 @@
      1279
     ],
     [
+     "8471724",
+     "Kris Letang",
+     1274
+    ],
+    [
      "8447091",
      "Martin Gelinas",
      1273
     ],
     [
-     "8471724",
-     "Kris Letang",
-     1273
-    ],
-    [
      "8475158",
      "Ryan O'Reilly",
-     1272
+     1273
     ],
     [
      "8445550",
@@ -14191,13 +14195,13 @@
      1263
     ],
     [
-     "8462041",
-     "Radek Dvorak",
-     1260
-    ],
-    [
      "8474102",
      "David Perron",
+     1261
+    ],
+    [
+     "8462041",
+     "Radek Dvorak",
      1260
     ],
     [
@@ -14378,17 +14382,17 @@
     [
      "8474590",
      "John Carlson",
-     1198
+     1199
     ],
     [
      "8475167",
      "Victor Hedman",
-     1198
+     1199
     ],
     [
      "8474578",
      "Erik Karlsson",
-     1197
+     1198
     ],
     [
      "8451146",
@@ -14448,7 +14452,7 @@
     [
      "8474150",
      "Mikael Backlund",
-     1185
+     1186
     ],
     [
      "8445733",
@@ -14486,13 +14490,13 @@
      1177
     ],
     [
-     "8447620",
-     "Donnie Marshall",
-     1176
-    ],
-    [
      "8474586",
      "Jordan Eberle",
+     1177
+    ],
+    [
+     "8447620",
+     "Donnie Marshall",
      1176
     ],
     [
@@ -14501,13 +14505,13 @@
      1174
     ],
     [
-     "8471218",
-     "Blake Wheeler",
-     1172
-    ],
-    [
      "8475171",
      "Oliver Ekman-Larsson",
+     1173
+    ],
+    [
+     "8471218",
+     "Blake Wheeler",
      1172
     ],
     [
@@ -14516,13 +14520,13 @@
      1171
     ],
     [
-     "8473419",
-     "Brad Marchand",
-     1169
-    ],
-    [
      "8474574",
      "Tyler Myers",
+     1170
+    ],
+    [
+     "8473419",
+     "Brad Marchand",
      1169
     ],
     [
@@ -14533,7 +14537,7 @@
     [
      "8475764",
      "Cam Fowler",
-     1164
+     1165
     ],
     [
      "8448415",
@@ -14886,6 +14890,11 @@
      1101
     ],
     [
+     "8475172",
+     "Nazem Kadri",
+     1100
+    ],
+    [
      "8445724",
      "Neal Broten",
      1099
@@ -14896,13 +14905,18 @@
      1099
     ],
     [
-     "8475172",
-     "Nazem Kadri",
-     1099
-    ],
-    [
      "8452366",
      "Jay Wells",
+     1098
+    ],
+    [
+     "8474151",
+     "Ryan McDonagh",
+     1098
+    ],
+    [
+     "8475753",
+     "Justin Faulk",
      1098
     ],
     [
@@ -14913,16 +14927,6 @@
     [
      "8450905",
      "Gordie Roberts",
-     1097
-    ],
-    [
-     "8474151",
-     "Ryan McDonagh",
-     1097
-    ],
-    [
-     "8475753",
-     "Justin Faulk",
      1097
     ],
     [
@@ -15001,13 +15005,13 @@
      1084
     ],
     [
-     "8459094",
-     "Ian Laperriere",
-     1083
-    ],
-    [
      "8475455",
      "Brenden Dillon",
+     1084
+    ],
+    [
+     "8459094",
+     "Ian Laperriere",
      1083
     ],
     [
@@ -15066,13 +15070,13 @@
      1074
     ],
     [
-     "8459001",
-     "Kirk Maltby",
-     1072
-    ],
-    [
      "8473986",
      "Alex Killorn",
+     1073
+    ],
+    [
+     "8459001",
+     "Kirk Maltby",
      1072
     ],
     [
@@ -15086,6 +15090,11 @@
      1071
     ],
     [
+     "8475745",
+     "Charlie Coyle",
+     1071
+    ],
+    [
      "8450640",
      "Craig Ramsay",
      1070
@@ -15096,8 +15105,8 @@
      1070
     ],
     [
-     "8475745",
-     "Charlie Coyle",
+     "8474600",
+     "Roman Josi",
      1070
     ],
     [
@@ -15108,11 +15117,6 @@
     [
      "8468513",
      "Nick Schultz",
-     1069
-    ],
-    [
-     "8474600",
-     "Roman Josi",
      1069
     ],
     [
@@ -15296,6 +15300,11 @@
      1050
     ],
     [
+     "8476459",
+     "Mika Zibanejad",
+     1050
+    ],
+    [
      "8451359",
      "Mike Sillinger",
      1049
@@ -15306,8 +15315,13 @@
      1049
     ],
     [
-     "8476459",
-     "Mika Zibanejad",
+     "8475799",
+     "Nino Niederreiter",
+     1049
+    ],
+    [
+     "8476457",
+     "Adam Larsson",
      1049
     ],
     [
@@ -15323,16 +15337,6 @@
     [
      "8473507",
      "Jeff Petry",
-     1048
-    ],
-    [
-     "8475799",
-     "Nino Niederreiter",
-     1048
-    ],
-    [
-     "8476457",
-     "Adam Larsson",
      1048
     ],
     [
@@ -15386,13 +15390,13 @@
      1039
     ],
     [
-     "8470642",
-     "Shea Weber",
-     1038
-    ],
-    [
      "8475754",
      "Brock Nelson",
+     1039
+    ],
+    [
+     "8470642",
+     "Shea Weber",
      1038
     ],
     [
@@ -15501,13 +15505,13 @@
      1028
     ],
     [
-     "8446002",
-     "Wayne Cashman",
-     1027
-    ],
-    [
      "8474013",
      "Ian Cole",
+     1028
+    ],
+    [
+     "8446002",
+     "Wayne Cashman",
      1027
     ],
     [
@@ -15586,6 +15590,11 @@
      1020
     ],
     [
+     "8475791",
+     "Taylor Hall",
+     1019
+    ],
+    [
      "8446876",
      "Mike Foligno",
      1018
@@ -15598,11 +15607,6 @@
     [
      "8470257",
      "Alexander Steen",
-     1018
-    ],
-    [
-     "8475791",
-     "Taylor Hall",
      1018
     ],
     [
@@ -15651,13 +15655,13 @@
      1011
     ],
     [
-     "8471698",
-     "T.J. Oshie",
-     1010
-    ],
-    [
      "8475726",
      "Tyler Toffoli",
+     1011
+    ],
+    [
+     "8471698",
+     "T.J. Oshie",
      1010
     ],
     [
@@ -15808,7 +15812,7 @@
     [
      "8475798",
      "Mikael Granlund",
-     999
+     1000
     ],
     [
      "8445118",
@@ -15843,6 +15847,11 @@
     [
      "8476461",
      "Sean Couturier",
+     993
+    ],
+    [
+     "8475200",
+     "Dmitry Orlov",
      992
     ],
     [
@@ -15863,11 +15872,6 @@
     [
      "8467334",
      "Manny Malhotra",
-     991
-    ],
-    [
-     "8475200",
-     "Dmitry Orlov",
      991
     ],
     [
@@ -15906,13 +15910,13 @@
      988
     ],
     [
-     "8445067",
-     "Red Berenson",
-     987
+     "8476853",
+     "Morgan Rielly",
+     988
     ],
     [
-     "8474709",
-     "Matt Martin",
+     "8445067",
+     "Red Berenson",
      987
     ]
    ],
@@ -15985,7 +15989,7 @@
     [
      "8471675",
      "Sidney Crosby",
-     665
+     667
     ],
     [
      "8451302",
@@ -15995,7 +15999,7 @@
     [
      "8474564",
      "Steven Stamkos",
-     643
+     644
     ],
     [
      "8445000",
@@ -16333,13 +16337,13 @@
      437
     ],
     [
-     "8470610",
-     "Zach Parise",
-     434
-    ],
-    [
      "8477492",
      "Nathan MacKinnon",
+     435
+    ],
+    [
+     "8470610",
+     "Zach Parise",
      434
     ],
     [
@@ -16553,6 +16557,11 @@
      391
     ],
     [
+     "8473512",
+     "Claude Giroux",
+     387
+    ],
+    [
      "8475168",
      "Matt Duchene",
      387
@@ -16560,11 +16569,6 @@
     [
      "8460496",
      "Ryan Smyth",
-     386
-    ],
-    [
-     "8473512",
-     "Claude Giroux",
      386
     ],
     [
@@ -16628,6 +16632,11 @@
      373
     ],
     [
+     "8476887",
+     "Filip Forsberg",
+     373
+    ],
+    [
      "8458515",
      "Eric Lindros",
      372
@@ -16640,11 +16649,6 @@
     [
      "8475794",
      "Tyler Seguin",
-     372
-    ],
-    [
-     "8476887",
-     "Filip Forsberg",
      372
     ],
     [
@@ -16778,6 +16782,11 @@
      351
     ],
     [
+     "8474586",
+     "Jordan Eberle",
+     350
+    ],
+    [
      "8478398",
      "Kyle Connor",
      350
@@ -16790,11 +16799,6 @@
     [
      "8448982",
      "Rick MacLeish",
-     349
-    ],
-    [
-     "8474586",
-     "Jordan Eberle",
      349
     ],
     [
@@ -16888,13 +16892,13 @@
      335
     ],
     [
-     "8474102",
-     "David Perron",
-     333
-    ],
-    [
      "8475172",
      "Nazem Kadri",
+     334
+    ],
+    [
+     "8474102",
+     "David Perron",
      333
     ],
     [
@@ -16910,6 +16914,11 @@
     [
      "8478010",
      "Brayden Point",
+     332
+    ],
+    [
+     "8475765",
+     "Vladimir Tarasenko",
      331
     ],
     [
@@ -16940,11 +16949,6 @@
     [
      "8458540",
      "Ziggy Palffy",
-     329
-    ],
-    [
-     "8475765",
-     "Vladimir Tarasenko",
      329
     ],
     [
@@ -17060,7 +17064,7 @@
     [
      "8475314",
      "Anders Lee",
-     315
+     316
     ],
     [
      "8459444",
@@ -17105,12 +17109,12 @@
     [
      "8475791",
      "Taylor Hall",
-     308
+     309
     ],
     [
      "8479337",
      "Alex DeBrincat",
-     308
+     309
     ],
     [
      "8448001",
@@ -17393,6 +17397,11 @@
      275
     ],
     [
+     "8475913",
+     "Mark Stone",
+     275
+    ],
+    [
      "8446531",
      "Ron Duguay",
      274
@@ -17410,11 +17419,6 @@
     [
      "8470613",
      "Brent Burns",
-     274
-    ],
-    [
-     "8475913",
-     "Mark Stone",
      274
     ],
     [
@@ -18197,7 +18201,7 @@
     [
      "8471675",
      "Sidney Crosby",
-     1786
+     1788
     ],
     [
      "8446430",
@@ -18262,7 +18266,7 @@
     [
      "8471215",
      "Evgeni Malkin",
-     1438
+     1439
     ],
     [
      "8451965",
@@ -18372,7 +18376,7 @@
     [
      "8474564",
      "Steven Stamkos",
-     1297
+     1298
     ],
     [
      "8445865",
@@ -18452,7 +18456,7 @@
     [
      "8473512",
      "Claude Giroux",
-     1185
+     1187
     ],
     [
      "8445735",
@@ -18467,7 +18471,7 @@
     [
      "8477492",
      "Nathan MacKinnon",
-     1176
+     1178
     ],
     [
      "8448108",
@@ -18477,7 +18481,7 @@
     [
      "8476453",
      "Nikita Kucherov",
-     1165
+     1166
     ],
     [
      "8460621",
@@ -18767,7 +18771,7 @@
     [
      "8470613",
      "Brent Burns",
-     956
+     957
     ],
     [
      "8451925",
@@ -18800,14 +18804,14 @@
      938
     ],
     [
-     "8475168",
-     "Matt Duchene",
+     "8475158",
+     "Ryan O'Reilly",
      936
     ],
     [
-     "8475158",
-     "Ryan O'Reilly",
-     935
+     "8475168",
+     "Matt Duchene",
+     936
     ],
     [
      "8451898",
@@ -18915,13 +18919,13 @@
      869
     ],
     [
-     "8448825",
-     "Trevor Linden",
-     867
-    ],
-    [
      "8478483",
      "Mitch Marner",
+     868
+    ],
+    [
+     "8448825",
+     "Trevor Linden",
      867
     ],
     [
@@ -18960,13 +18964,13 @@
      856
     ],
     [
-     "8456887",
-     "Vyacheslav Kozlov",
-     853
-    ],
-    [
      "8476459",
      "Mika Zibanejad",
+     854
+    ],
+    [
+     "8456887",
+     "Vyacheslav Kozlov",
      853
     ],
     [
@@ -19070,14 +19074,14 @@
      822
     ],
     [
-     "8479318",
-     "Auston Matthews",
+     "8475167",
+     "Victor Hedman",
      821
     ],
     [
-     "8475167",
-     "Victor Hedman",
-     820
+     "8479318",
+     "Auston Matthews",
+     821
     ],
     [
      "8476454",
@@ -19130,13 +19134,13 @@
      814
     ],
     [
-     "8449525",
-     "Peter McNab",
-     813
-    ],
-    [
      "8474586",
      "Jordan Eberle",
+     814
+    ],
+    [
+     "8449525",
+     "Peter McNab",
      813
     ],
     [
@@ -19145,18 +19149,18 @@
      811
     ],
     [
-     "8447627",
-     "Pit Martin",
-     809
+     "8476456",
+     "Jonathan Huberdeau",
+     811
     ],
     [
      "8475791",
      "Taylor Hall",
-     809
+     810
     ],
     [
-     "8476456",
-     "Jonathan Huberdeau",
+     "8447627",
+     "Pit Martin",
      809
     ],
     [
@@ -19190,23 +19194,23 @@
      800
     ],
     [
+     "8476887",
+     "Filip Forsberg",
+     800
+    ],
+    [
      "8446205",
      "Geoff Courtnall",
      799
     ],
     [
-     "8476887",
-     "Filip Forsberg",
+     "8476468",
+     "J.T. Miller",
      798
     ],
     [
      "8468508",
      "Justin Williams",
-     797
-    ],
-    [
-     "8476468",
-     "J.T. Miller",
      797
     ],
     [
@@ -19245,13 +19249,13 @@
      788
     ],
     [
-     "8451102",
-     "Borje Salming",
-     787
-    ],
-    [
      "8475172",
      "Nazem Kadri",
+     788
+    ],
+    [
+     "8451102",
+     "Borje Salming",
      787
     ],
     [
@@ -19320,13 +19324,13 @@
      765
     ],
     [
-     "8458525",
-     "Brian Rolston",
-     761
-    ],
-    [
      "8478427",
      "Sebastian Aho",
+     763
+    ],
+    [
+     "8458525",
+     "Brian Rolston",
      761
     ],
     [
@@ -19360,14 +19364,14 @@
      756
     ],
     [
-     "8475692",
-     "Mats Zuccarello",
+     "8473533",
+     "Jordan Staal",
      756
     ],
     [
-     "8473533",
-     "Jordan Staal",
-     755
+     "8475692",
+     "Mats Zuccarello",
+     756
     ],
     [
      "8446494",
@@ -19400,13 +19404,13 @@
      746
     ],
     [
-     "8446208",
-     "Russ Courtnall",
-     744
-    ],
-    [
      "8478403",
      "Jack Eichel",
+     745
+    ],
+    [
+     "8446208",
+     "Russ Courtnall",
      744
     ],
     [
@@ -19430,13 +19434,13 @@
      742
     ],
     [
-     "8458517",
-     "Scott Niedermayer",
-     740
-    ],
-    [
      "8475913",
      "Mark Stone",
+     741
+    ],
+    [
+     "8458517",
+     "Scott Niedermayer",
      740
     ],
     [
@@ -19495,6 +19499,11 @@
      726
     ],
     [
+     "8477939",
+     "William Nylander",
+     724
+    ],
+    [
      "8445208",
      "Dave Babych",
      723
@@ -19512,11 +19521,6 @@
     [
      "8460465",
      "Petr Sykora",
-     721
-    ],
-    [
-     "8477939",
-     "William Nylander",
      721
     ],
     [
@@ -19540,6 +19544,11 @@
      717
     ],
     [
+     "8475765",
+     "Vladimir Tarasenko",
+     717
+    ],
+    [
      "8477933",
      "Sam Reinhart",
      717
@@ -19548,11 +19557,6 @@
      "8479314",
      "Matthew Tkachuk",
      717
-    ],
-    [
-     "8475765",
-     "Vladimir Tarasenko",
-     714
     ],
     [
      "8444971",
@@ -19580,6 +19584,11 @@
      712
     ],
     [
+     "8478010",
+     "Brayden Point",
+     712
+    ],
+    [
      "8451365",
      "Charlie Simmer",
      711
@@ -19587,11 +19596,6 @@
     [
      "8469459",
      "Mikko Koivu",
-     711
-    ],
-    [
-     "8478010",
-     "Brayden Point",
      711
     ],
     [
@@ -19835,6 +19839,11 @@
      657
     ],
     [
+     "8476389",
+     "Vincent Trocheck",
+     656
+    ],
+    [
      "8446295",
      "Ulf Dahlen",
      655
@@ -19848,11 +19857,6 @@
      "8450271",
      "Barry Pederson",
      654
-    ],
-    [
-     "8476389",
-     "Vincent Trocheck",
-     653
     ],
     [
      "8458069",
@@ -19905,18 +19909,18 @@
      643
     ],
     [
-     "8469500",
-     "Michael Cammalleri",
-     642
-    ],
-    [
      "8475184",
      "Chris Kreider",
-     642
+     643
     ],
     [
      "8477497",
      "Sean Monahan",
+     643
+    ],
+    [
+     "8469500",
+     "Michael Cammalleri",
      642
     ],
     [
@@ -19972,7 +19976,7 @@
     [
      "8479343",
      "Clayton Keller",
-     635
+     636
     ],
     [
      "8449796",
@@ -20005,13 +20009,13 @@
      629
     ],
     [
-     "8449384",
-     "Ed Westfall",
-     625
-    ],
-    [
      "8479337",
      "Alex DeBrincat",
+     626
+    ],
+    [
+     "8449384",
+     "Ed Westfall",
      625
     ],
     [
@@ -20040,6 +20044,11 @@
      622
     ],
     [
+     "8474150",
+     "Mikael Backlund",
+     621
+    ],
+    [
      "8446531",
      "Ron Duguay",
      620
@@ -20050,8 +20059,8 @@
      620
     ],
     [
-     "8474150",
-     "Mikael Backlund",
+     "8477940",
+     "Nikolaj Ehlers",
      620
     ],
     [
@@ -20072,11 +20081,6 @@
     [
      "8467330",
      "David Legwand",
-     618
-    ],
-    [
-     "8477940",
-     "Nikolaj Ehlers",
      618
     ],
     [
@@ -52655,10 +52659,10 @@
     "points": 1019
    },
    "8470613": {
-    "assists": 682,
-    "gamesPlayed": 1616,
+    "assists": 683,
+    "gamesPlayed": 1617,
     "goals": 274,
-    "points": 956
+    "points": 957
    },
    "8470614": {
     "assists": 67,
@@ -53375,10 +53379,10 @@
     "points": 1700
    },
    "8471215": {
-    "assists": 894,
-    "gamesPlayed": 1300,
+    "assists": 895,
+    "gamesPlayed": 1301,
     "goals": 544,
-    "points": 1438
+    "points": 1439
    },
    "8471216": {
     "assists": 75,
@@ -54120,9 +54124,9 @@
    },
    "8471675": {
     "assists": 1121,
-    "gamesPlayed": 1458,
-    "goals": 665,
-    "points": 1786
+    "gamesPlayed": 1459,
+    "goals": 667,
+    "points": 1788
    },
    "8471676": {
     "assists": 308,
@@ -54342,7 +54346,7 @@
    },
    "8471724": {
     "assists": 642,
-    "gamesPlayed": 1273,
+    "gamesPlayed": 1274,
     "goals": 181,
     "points": 823
    },
@@ -55091,10 +55095,10 @@
     "points": 2
    },
    "8473512": {
-    "assists": 799,
-    "gamesPlayed": 1384,
-    "goals": 386,
-    "points": 1185
+    "assists": 800,
+    "gamesPlayed": 1385,
+    "goals": 387,
+    "points": 1187
    },
    "8473514": {
     "assists": 11,
@@ -55115,10 +55119,10 @@
     "points": 160
    },
    "8473533": {
-    "assists": 434,
-    "gamesPlayed": 1427,
+    "assists": 435,
+    "gamesPlayed": 1428,
     "goals": 321,
-    "points": 755
+    "points": 756
    },
    "8473534": {
     "assists": 156,
@@ -55554,7 +55558,7 @@
    },
    "8473986": {
     "assists": 331,
-    "gamesPlayed": 1072,
+    "gamesPlayed": 1073,
     "goals": 257,
     "points": 588
    },
@@ -55578,7 +55582,7 @@
    },
    "8473994": {
     "assists": 586,
-    "gamesPlayed": 1289,
+    "gamesPlayed": 1290,
     "goals": 423,
     "points": 1009
    },
@@ -55638,7 +55642,7 @@
    },
    "8474013": {
     "assists": 197,
-    "gamesPlayed": 1027,
+    "gamesPlayed": 1028,
     "goals": 38,
     "points": 235
    },
@@ -55890,7 +55894,7 @@
    },
    "8474102": {
     "assists": 481,
-    "gamesPlayed": 1260,
+    "gamesPlayed": 1261,
     "goals": 333,
     "points": 814
    },
@@ -55997,16 +56001,16 @@
     "points": 362
    },
    "8474150": {
-    "assists": 383,
-    "gamesPlayed": 1185,
+    "assists": 384,
+    "gamesPlayed": 1186,
     "goals": 237,
-    "points": 620
+    "points": 621
    },
    "8474151": {
-    "assists": 360,
-    "gamesPlayed": 1097,
+    "assists": 361,
+    "gamesPlayed": 1098,
     "goals": 89,
-    "points": 449
+    "points": 450
    },
    "8474153": {
     "assists": 11,
@@ -56268,9 +56272,9 @@
    },
    "8474564": {
     "assists": 654,
-    "gamesPlayed": 1285,
-    "goals": 643,
-    "points": 1297
+    "gamesPlayed": 1286,
+    "goals": 644,
+    "points": 1298
    },
    "8474565": {
     "assists": 489,
@@ -56322,7 +56326,7 @@
    },
    "8474574": {
     "assists": 309,
-    "gamesPlayed": 1169,
+    "gamesPlayed": 1170,
     "goals": 101,
     "points": 410
    },
@@ -56346,7 +56350,7 @@
    },
    "8474578": {
     "assists": 748,
-    "gamesPlayed": 1197,
+    "gamesPlayed": 1198,
     "goals": 221,
     "points": 969
    },
@@ -56382,9 +56386,9 @@
    },
    "8474586": {
     "assists": 464,
-    "gamesPlayed": 1176,
-    "goals": 349,
-    "points": 813
+    "gamesPlayed": 1177,
+    "goals": 350,
+    "points": 814
    },
    "8474587": {
     "assists": 1,
@@ -56406,7 +56410,7 @@
    },
    "8474590": {
     "assists": 636,
-    "gamesPlayed": 1198,
+    "gamesPlayed": 1199,
     "goals": 179,
     "points": 815
    },
@@ -56436,7 +56440,7 @@
    },
    "8474600": {
     "assists": 606,
-    "gamesPlayed": 1069,
+    "gamesPlayed": 1070,
     "goals": 212,
     "points": 818
    },
@@ -57035,10 +57039,10 @@
     "points": 12
    },
    "8475158": {
-    "assists": 594,
-    "gamesPlayed": 1272,
+    "assists": 595,
+    "gamesPlayed": 1273,
     "goals": 341,
-    "points": 935
+    "points": 936
    },
    "8475159": {
     "assists": 0,
@@ -57084,15 +57088,15 @@
    },
    "8475166": {
     "assists": 671,
-    "gamesPlayed": 1296,
+    "gamesPlayed": 1297,
     "goals": 533,
     "points": 1204
    },
    "8475167": {
-    "assists": 642,
-    "gamesPlayed": 1198,
+    "assists": 643,
+    "gamesPlayed": 1199,
     "goals": 178,
-    "points": 820
+    "points": 821
    },
    "8475168": {
     "assists": 549,
@@ -57113,16 +57117,16 @@
     "points": 746
    },
    "8475171": {
-    "assists": 386,
-    "gamesPlayed": 1172,
+    "assists": 387,
+    "gamesPlayed": 1173,
     "goals": 156,
-    "points": 542
+    "points": 543
    },
    "8475172": {
     "assists": 454,
-    "gamesPlayed": 1099,
-    "goals": 333,
-    "points": 787
+    "gamesPlayed": 1100,
+    "goals": 334,
+    "points": 788
    },
    "8475173": {
     "assists": 0,
@@ -57191,10 +57195,10 @@
     "points": 10
    },
    "8475184": {
-    "assists": 291,
-    "gamesPlayed": 980,
+    "assists": 292,
+    "gamesPlayed": 981,
     "goals": 351,
-    "points": 642
+    "points": 643
    },
    "8475185": {
     "assists": 44,
@@ -57210,9 +57214,9 @@
    },
    "8475188": {
     "assists": 165,
-    "gamesPlayed": 925,
-    "goals": 39,
-    "points": 204
+    "gamesPlayed": 926,
+    "goals": 40,
+    "points": 205
    },
    "8475190": {
     "assists": 0,
@@ -57270,7 +57274,7 @@
    },
    "8475200": {
     "assists": 306,
-    "gamesPlayed": 991,
+    "gamesPlayed": 992,
     "goals": 83,
     "points": 389
    },
@@ -57492,9 +57496,9 @@
    },
    "8475279": {
     "assists": 140,
-    "gamesPlayed": 841,
-    "goals": 51,
-    "points": 191
+    "gamesPlayed": 842,
+    "goals": 52,
+    "points": 192
    },
    "8475283": {
     "assists": 2,
@@ -57557,10 +57561,10 @@
     "points": 23
    },
    "8475314": {
-    "assists": 254,
-    "gamesPlayed": 963,
-    "goals": 315,
-    "points": 569
+    "assists": 255,
+    "gamesPlayed": 964,
+    "goals": 316,
+    "points": 571
    },
    "8475321": {
     "assists": 9,
@@ -57606,7 +57610,7 @@
    },
    "8475343": {
     "assists": 113,
-    "gamesPlayed": 696,
+    "gamesPlayed": 697,
     "goals": 91,
     "points": 204
    },
@@ -57660,7 +57664,7 @@
    },
    "8475455": {
     "assists": 187,
-    "gamesPlayed": 1083,
+    "gamesPlayed": 1084,
     "goals": 43,
     "points": 230
    },
@@ -57785,10 +57789,10 @@
     "points": 1
    },
    "8475690": {
-    "assists": 175,
-    "gamesPlayed": 895,
+    "assists": 176,
+    "gamesPlayed": 896,
     "goals": 37,
-    "points": 212
+    "points": 213
    },
    "8475692": {
     "assists": 518,
@@ -57834,7 +57838,7 @@
    },
    "8475726": {
     "assists": 326,
-    "gamesPlayed": 1010,
+    "gamesPlayed": 1011,
     "goals": 321,
     "points": 647
    },
@@ -57912,9 +57916,9 @@
    },
    "8475745": {
     "assists": 349,
-    "gamesPlayed": 1070,
-    "goals": 220,
-    "points": 569
+    "gamesPlayed": 1071,
+    "goals": 221,
+    "points": 570
    },
    "8475747": {
     "assists": 60,
@@ -57948,13 +57952,13 @@
    },
    "8475753": {
     "assists": 361,
-    "gamesPlayed": 1097,
-    "goals": 152,
-    "points": 513
+    "gamesPlayed": 1098,
+    "goals": 153,
+    "points": 514
    },
    "8475754": {
     "assists": 335,
-    "gamesPlayed": 1038,
+    "gamesPlayed": 1039,
     "goals": 348,
     "points": 683
    },
@@ -58014,15 +58018,15 @@
    },
    "8475764": {
     "assists": 424,
-    "gamesPlayed": 1164,
+    "gamesPlayed": 1165,
     "goals": 109,
     "points": 533
    },
    "8475765": {
-    "assists": 385,
-    "gamesPlayed": 916,
-    "goals": 329,
-    "points": 714
+    "assists": 386,
+    "gamesPlayed": 917,
+    "goals": 331,
+    "points": 717
    },
    "8475766": {
     "assists": 58,
@@ -58038,7 +58042,7 @@
    },
    "8475768": {
     "assists": 329,
-    "gamesPlayed": 898,
+    "gamesPlayed": 899,
     "goals": 242,
     "points": 571
    },
@@ -58104,15 +58108,15 @@
    },
    "8475790": {
     "assists": 106,
-    "gamesPlayed": 868,
+    "gamesPlayed": 869,
     "goals": 35,
     "points": 141
    },
    "8475791": {
     "assists": 501,
-    "gamesPlayed": 1018,
-    "goals": 308,
-    "points": 809
+    "gamesPlayed": 1019,
+    "goals": 309,
+    "points": 810
    },
    "8475792": {
     "assists": 94,
@@ -58152,15 +58156,15 @@
    },
    "8475798": {
     "assists": 481,
-    "gamesPlayed": 999,
+    "gamesPlayed": 1000,
     "goals": 209,
     "points": 690
    },
    "8475799": {
-    "assists": 251,
-    "gamesPlayed": 1048,
+    "assists": 252,
+    "gamesPlayed": 1049,
     "goals": 249,
-    "points": 500
+    "points": 501
    },
    "8475800": {
     "assists": 9,
@@ -58182,7 +58186,7 @@
    },
    "8475810": {
     "assists": 275,
-    "gamesPlayed": 729,
+    "gamesPlayed": 730,
     "goals": 236,
     "points": 511
    },
@@ -58344,9 +58348,9 @@
    },
    "8475913": {
     "assists": 466,
-    "gamesPlayed": 802,
-    "goals": 274,
-    "points": 740
+    "gamesPlayed": 803,
+    "goals": 275,
+    "points": 741
    },
    "8475917": {
     "assists": 1,
@@ -58565,10 +58569,10 @@
     "points": 49
    },
    "8476278": {
-    "assists": 63,
-    "gamesPlayed": 390,
+    "assists": 64,
+    "gamesPlayed": 391,
     "goals": 46,
-    "points": 109
+    "points": 110
    },
    "8476279": {
     "assists": 25,
@@ -58644,7 +58648,7 @@
    },
    "8476312": {
     "assists": 160,
-    "gamesPlayed": 718,
+    "gamesPlayed": 719,
     "goals": 45,
     "points": 205
    },
@@ -58787,10 +58791,10 @@
     "points": 0
    },
    "8476389": {
-    "assists": 404,
-    "gamesPlayed": 908,
+    "assists": 407,
+    "gamesPlayed": 909,
     "goals": 249,
-    "points": 653
+    "points": 656
    },
    "8476390": {
     "assists": 8,
@@ -58812,7 +58816,7 @@
    },
    "8476393": {
     "assists": 135,
-    "gamesPlayed": 758,
+    "gamesPlayed": 759,
     "goals": 90,
     "points": 225
    },
@@ -59052,9 +59056,9 @@
    },
    "8476448": {
     "assists": 278,
-    "gamesPlayed": 792,
-    "goals": 197,
-    "points": 475
+    "gamesPlayed": 793,
+    "goals": 198,
+    "points": 476
    },
    "8476449": {
     "assists": 38,
@@ -59081,10 +59085,10 @@
     "points": 5
    },
    "8476453": {
-    "assists": 751,
-    "gamesPlayed": 911,
+    "assists": 752,
+    "gamesPlayed": 912,
     "goals": 414,
-    "points": 1165
+    "points": 1166
    },
    "8476454": {
     "assists": 524,
@@ -59094,33 +59098,33 @@
    },
    "8476455": {
     "assists": 357,
-    "gamesPlayed": 835,
+    "gamesPlayed": 836,
     "goals": 272,
     "points": 629
    },
    "8476456": {
-    "assists": 546,
-    "gamesPlayed": 967,
+    "assists": 548,
+    "gamesPlayed": 968,
     "goals": 263,
-    "points": 809
+    "points": 811
    },
    "8476457": {
     "assists": 211,
-    "gamesPlayed": 1048,
+    "gamesPlayed": 1049,
     "goals": 60,
     "points": 271
    },
    "8476458": {
     "assists": 338,
-    "gamesPlayed": 955,
+    "gamesPlayed": 956,
     "goals": 179,
     "points": 517
    },
    "8476459": {
-    "assists": 492,
-    "gamesPlayed": 1049,
+    "assists": 493,
+    "gamesPlayed": 1050,
     "goals": 361,
-    "points": 853
+    "points": 854
    },
    "8476460": {
     "assists": 565,
@@ -59130,13 +59134,13 @@
    },
    "8476461": {
     "assists": 371,
-    "gamesPlayed": 992,
+    "gamesPlayed": 993,
     "goals": 221,
     "points": 592
    },
    "8476462": {
     "assists": 392,
-    "gamesPlayed": 952,
+    "gamesPlayed": 953,
     "goals": 166,
     "points": 558
    },
@@ -59171,10 +59175,10 @@
     "points": 171
    },
    "8476468": {
-    "assists": 510,
-    "gamesPlayed": 978,
+    "assists": 511,
+    "gamesPlayed": 979,
     "goals": 287,
-    "points": 797
+    "points": 798
    },
    "8476469": {
     "assists": 123,
@@ -59208,7 +59212,7 @@
    },
    "8476474": {
     "assists": 94,
-    "gamesPlayed": 502,
+    "gamesPlayed": 503,
     "goals": 86,
     "points": 180
    },
@@ -59231,10 +59235,10 @@
     "points": 3
    },
    "8476479": {
-    "assists": 287,
-    "gamesPlayed": 826,
+    "assists": 288,
+    "gamesPlayed": 827,
     "goals": 135,
-    "points": 422
+    "points": 423
    },
    "8476480": {
     "assists": 207,
@@ -59298,7 +59302,7 @@
    },
    "8476539": {
     "assists": 316,
-    "gamesPlayed": 810,
+    "gamesPlayed": 811,
     "goals": 273,
     "points": 589
    },
@@ -59328,7 +59332,7 @@
    },
    "8476624": {
     "assists": 121,
-    "gamesPlayed": 772,
+    "gamesPlayed": 773,
     "goals": 71,
     "points": 192
    },
@@ -59412,7 +59416,7 @@
    },
    "8476822": {
     "assists": 90,
-    "gamesPlayed": 951,
+    "gamesPlayed": 952,
     "goals": 85,
     "points": 175
    },
@@ -59466,7 +59470,7 @@
    },
    "8476853": {
     "assists": 466,
-    "gamesPlayed": 987,
+    "gamesPlayed": 988,
     "goals": 101,
     "points": 567
    },
@@ -59519,10 +59523,10 @@
     "points": 0
    },
    "8476869": {
-    "assists": 240,
-    "gamesPlayed": 812,
+    "assists": 241,
+    "gamesPlayed": 813,
     "goals": 82,
-    "points": 322
+    "points": 323
    },
    "8476870": {
     "assists": 5,
@@ -59544,7 +59548,7 @@
    },
    "8476873": {
     "assists": 70,
-    "gamesPlayed": 516,
+    "gamesPlayed": 517,
     "goals": 90,
     "points": 160
    },
@@ -59555,10 +59559,10 @@
     "points": 216
    },
    "8476875": {
-    "assists": 226,
-    "gamesPlayed": 722,
+    "assists": 227,
+    "gamesPlayed": 723,
     "goals": 83,
-    "points": 309
+    "points": 310
    },
    "8476877": {
     "assists": 5,
@@ -59568,7 +59572,7 @@
    },
    "8476878": {
     "assists": 120,
-    "gamesPlayed": 878,
+    "gamesPlayed": 879,
     "goals": 102,
     "points": 222
    },
@@ -59586,13 +59590,13 @@
    },
    "8476881": {
     "assists": 347,
-    "gamesPlayed": 913,
+    "gamesPlayed": 914,
     "goals": 290,
     "points": 637
    },
    "8476882": {
     "assists": 378,
-    "gamesPlayed": 860,
+    "gamesPlayed": 861,
     "goals": 190,
     "points": 568
    },
@@ -59604,7 +59608,7 @@
    },
    "8476885": {
     "assists": 286,
-    "gamesPlayed": 944,
+    "gamesPlayed": 945,
     "goals": 89,
     "points": 375
    },
@@ -59615,10 +59619,10 @@
     "points": 34
    },
    "8476887": {
-    "assists": 426,
-    "gamesPlayed": 901,
-    "goals": 372,
-    "points": 798
+    "assists": 427,
+    "gamesPlayed": 902,
+    "goals": 373,
+    "points": 800
    },
    "8476888": {
     "assists": 50,
@@ -59646,7 +59650,7 @@
    },
    "8476892": {
     "assists": 241,
-    "gamesPlayed": 838,
+    "gamesPlayed": 839,
     "goals": 86,
     "points": 327
    },
@@ -59664,19 +59668,19 @@
    },
    "8476902": {
     "assists": 193,
-    "gamesPlayed": 798,
+    "gamesPlayed": 799,
     "goals": 61,
     "points": 254
    },
    "8476905": {
-    "assists": 268,
-    "gamesPlayed": 689,
+    "assists": 269,
+    "gamesPlayed": 690,
     "goals": 122,
-    "points": 390
+    "points": 391
    },
    "8476906": {
     "assists": 368,
-    "gamesPlayed": 782,
+    "gamesPlayed": 783,
     "goals": 123,
     "points": 491
    },
@@ -59729,10 +59733,10 @@
     "points": 248
    },
    "8476921": {
-    "assists": 165,
-    "gamesPlayed": 835,
+    "assists": 166,
+    "gamesPlayed": 836,
     "goals": 115,
-    "points": 280
+    "points": 281
    },
    "8476922": {
     "assists": 14,
@@ -59742,7 +59746,7 @@
    },
    "8476923": {
     "assists": 280,
-    "gamesPlayed": 891,
+    "gamesPlayed": 892,
     "goals": 87,
     "points": 367
    },
@@ -59753,20 +59757,20 @@
     "points": 41
    },
    "8476925": {
-    "assists": 136,
-    "gamesPlayed": 789,
+    "assists": 137,
+    "gamesPlayed": 790,
     "goals": 106,
-    "points": 242
+    "points": 243
    },
    "8476927": {
     "assists": 115,
-    "gamesPlayed": 493,
+    "gamesPlayed": 494,
     "goals": 62,
     "points": 177
    },
    "8476931": {
     "assists": 167,
-    "gamesPlayed": 763,
+    "gamesPlayed": 764,
     "goals": 41,
     "points": 208
    },
@@ -59820,7 +59824,7 @@
    },
    "8476958": {
     "assists": 258,
-    "gamesPlayed": 822,
+    "gamesPlayed": 823,
     "goals": 59,
     "points": 317
    },
@@ -59837,10 +59841,10 @@
     "points": 25
    },
    "8476967": {
-    "assists": 115,
-    "gamesPlayed": 700,
+    "assists": 116,
+    "gamesPlayed": 701,
     "goals": 29,
-    "points": 144
+    "points": 145
    },
    "8476971": {
     "assists": 1,
@@ -59868,7 +59872,7 @@
    },
    "8476981": {
     "assists": 117,
-    "gamesPlayed": 719,
+    "gamesPlayed": 720,
     "goals": 169,
     "points": 286
    },
@@ -59934,7 +59938,7 @@
    },
    "8477015": {
     "assists": 187,
-    "gamesPlayed": 708,
+    "gamesPlayed": 709,
     "goals": 139,
     "points": 326
    },
@@ -59946,9 +59950,9 @@
    },
    "8477021": {
     "assists": 212,
-    "gamesPlayed": 678,
-    "goals": 109,
-    "points": 321
+    "gamesPlayed": 679,
+    "goals": 110,
+    "points": 322
    },
    "8477033": {
     "assists": 2,
@@ -60041,10 +60045,10 @@
     "points": 0
    },
    "8477149": {
-    "assists": 12,
-    "gamesPlayed": 96,
-    "goals": 4,
-    "points": 16
+    "assists": 13,
+    "gamesPlayed": 97,
+    "goals": 5,
+    "points": 18
    },
    "8477201": {
     "assists": 0,
@@ -60083,10 +60087,10 @@
     "points": 146
    },
    "8477220": {
-    "assists": 208,
-    "gamesPlayed": 848,
+    "assists": 209,
+    "gamesPlayed": 849,
     "goals": 58,
-    "points": 266
+    "points": 267
    },
    "8477227": {
     "assists": 0,
@@ -60191,10 +60195,10 @@
     "points": 3
    },
    "8477346": {
-    "assists": 226,
-    "gamesPlayed": 669,
+    "assists": 227,
+    "gamesPlayed": 670,
     "goals": 65,
-    "points": 291
+    "points": 292
    },
    "8477353": {
     "assists": 46,
@@ -60276,7 +60280,7 @@
    },
    "8477402": {
     "assists": 317,
-    "gamesPlayed": 709,
+    "gamesPlayed": 710,
     "goals": 210,
     "points": 527
    },
@@ -60348,9 +60352,9 @@
    },
    "8477426": {
     "assists": 118,
-    "gamesPlayed": 577,
-    "goals": 108,
-    "points": 226
+    "gamesPlayed": 578,
+    "goals": 109,
+    "points": 227
    },
    "8477427": {
     "assists": 2,
@@ -60366,7 +60370,7 @@
    },
    "8477429": {
     "assists": 232,
-    "gamesPlayed": 818,
+    "gamesPlayed": 819,
     "goals": 132,
     "points": 364
    },
@@ -60384,9 +60388,9 @@
    },
    "8477444": {
     "assists": 258,
-    "gamesPlayed": 791,
-    "goals": 167,
-    "points": 425
+    "gamesPlayed": 792,
+    "goals": 168,
+    "points": 426
    },
    "8477445": {
     "assists": 2,
@@ -60402,7 +60406,7 @@
    },
    "8477447": {
     "assists": 323,
-    "gamesPlayed": 674,
+    "gamesPlayed": 675,
     "goals": 94,
     "points": 417
    },
@@ -60456,7 +60460,7 @@
    },
    "8477456": {
     "assists": 182,
-    "gamesPlayed": 690,
+    "gamesPlayed": 691,
     "goals": 137,
     "points": 319
    },
@@ -60533,20 +60537,20 @@
     "points": 40
    },
    "8477476": {
-    "assists": 184,
-    "gamesPlayed": 697,
+    "assists": 185,
+    "gamesPlayed": 698,
     "goals": 186,
-    "points": 370
+    "points": 371
    },
    "8477478": {
     "assists": 81,
-    "gamesPlayed": 564,
-    "goals": 72,
-    "points": 153
+    "gamesPlayed": 565,
+    "goals": 73,
+    "points": 154
    },
    "8477479": {
     "assists": 205,
-    "gamesPlayed": 600,
+    "gamesPlayed": 601,
     "goals": 177,
     "points": 382
    },
@@ -60575,10 +60579,10 @@
     "points": 10
    },
    "8477492": {
-    "assists": 742,
-    "gamesPlayed": 972,
-    "goals": 434,
-    "points": 1176
+    "assists": 743,
+    "gamesPlayed": 973,
+    "goals": 435,
+    "points": 1178
    },
    "8477493": {
     "assists": 506,
@@ -60605,20 +60609,20 @@
     "points": 674
    },
    "8477497": {
-    "assists": 364,
-    "gamesPlayed": 929,
+    "assists": 365,
+    "gamesPlayed": 930,
     "goals": 278,
-    "points": 642
+    "points": 643
    },
    "8477498": {
     "assists": 244,
-    "gamesPlayed": 839,
+    "gamesPlayed": 840,
     "goals": 89,
     "points": 333
    },
    "8477499": {
     "assists": 265,
-    "gamesPlayed": 844,
+    "gamesPlayed": 845,
     "goals": 60,
     "points": 325
    },
@@ -60629,10 +60633,10 @@
     "points": 647
    },
    "8477501": {
-    "assists": 222,
-    "gamesPlayed": 665,
+    "assists": 223,
+    "gamesPlayed": 666,
     "goals": 158,
-    "points": 380
+    "points": 381
    },
    "8477502": {
     "assists": 0,
@@ -60654,7 +60658,7 @@
    },
    "8477505": {
     "assists": 319,
-    "gamesPlayed": 899,
+    "gamesPlayed": 900,
     "goals": 123,
     "points": 442
    },
@@ -60690,7 +60694,7 @@
    },
    "8477511": {
     "assists": 193,
-    "gamesPlayed": 613,
+    "gamesPlayed": 614,
     "goals": 185,
     "points": 378
    },
@@ -60798,7 +60802,7 @@
    },
    "8477810": {
     "assists": 41,
-    "gamesPlayed": 335,
+    "gamesPlayed": 336,
     "goals": 7,
     "points": 48
    },
@@ -60834,7 +60838,7 @@
    },
    "8477845": {
     "assists": 135,
-    "gamesPlayed": 768,
+    "gamesPlayed": 769,
     "goals": 28,
     "points": 163
    },
@@ -60912,7 +60916,7 @@
    },
    "8477919": {
     "assists": 118,
-    "gamesPlayed": 514,
+    "gamesPlayed": 515,
     "goals": 76,
     "points": 194
    },
@@ -60989,16 +60993,16 @@
     "points": 51
    },
    "8477939": {
-    "assists": 417,
-    "gamesPlayed": 790,
+    "assists": 420,
+    "gamesPlayed": 791,
     "goals": 304,
-    "points": 721
+    "points": 724
    },
    "8477940": {
-    "assists": 359,
-    "gamesPlayed": 786,
+    "assists": 361,
+    "gamesPlayed": 787,
     "goals": 259,
-    "points": 618
+    "points": 620
    },
    "8477941": {
     "assists": 102,
@@ -61044,7 +61048,7 @@
    },
    "8477948": {
     "assists": 194,
-    "gamesPlayed": 700,
+    "gamesPlayed": 701,
     "goals": 69,
     "points": 263
    },
@@ -61062,9 +61066,9 @@
    },
    "8477951": {
     "assists": 335,
-    "gamesPlayed": 697,
-    "goals": 186,
-    "points": 521
+    "gamesPlayed": 698,
+    "goals": 187,
+    "points": 522
    },
    "8477952": {
     "assists": 113,
@@ -61080,9 +61084,9 @@
    },
    "8477955": {
     "assists": 240,
-    "gamesPlayed": 734,
-    "goals": 208,
-    "points": 448
+    "gamesPlayed": 735,
+    "goals": 209,
+    "points": 449
    },
    "8477956": {
     "assists": 540,
@@ -61133,14 +61137,14 @@
     "points": 27
    },
    "8477964": {
-    "assists": 220,
-    "gamesPlayed": 707,
+    "assists": 221,
+    "gamesPlayed": 708,
     "goals": 156,
-    "points": 376
+    "points": 377
    },
    "8477969": {
     "assists": 166,
-    "gamesPlayed": 643,
+    "gamesPlayed": 644,
     "goals": 22,
     "points": 188
    },
@@ -61187,22 +61191,22 @@
     "points": 1
    },
    "8477986": {
-    "assists": 249,
-    "gamesPlayed": 700,
+    "assists": 250,
+    "gamesPlayed": 701,
     "goals": 104,
-    "points": 353
+    "points": 354
    },
    "8477987": {
     "assists": 141,
-    "gamesPlayed": 602,
-    "goals": 127,
-    "points": 268
+    "gamesPlayed": 603,
+    "goals": 129,
+    "points": 270
    },
    "8477989": {
     "assists": 192,
-    "gamesPlayed": 654,
-    "goals": 132,
-    "points": 324
+    "gamesPlayed": 655,
+    "goals": 133,
+    "points": 325
    },
    "8477993": {
     "assists": 7,
@@ -61242,9 +61246,9 @@
    },
    "8478010": {
     "assists": 380,
-    "gamesPlayed": 756,
-    "goals": 331,
-    "points": 711
+    "gamesPlayed": 757,
+    "goals": 332,
+    "points": 712
    },
    "8478011": {
     "assists": 4,
@@ -61266,7 +61270,7 @@
    },
    "8478020": {
     "assists": 102,
-    "gamesPlayed": 561,
+    "gamesPlayed": 562,
     "goals": 96,
     "points": 198
    },
@@ -61308,7 +61312,7 @@
    },
    "8478038": {
     "assists": 251,
-    "gamesPlayed": 578,
+    "gamesPlayed": 579,
     "goals": 77,
     "points": 328
    },
@@ -61338,7 +61342,7 @@
    },
    "8478047": {
     "assists": 147,
-    "gamesPlayed": 442,
+    "gamesPlayed": 443,
     "goals": 112,
     "points": 259
    },
@@ -61368,7 +61372,7 @@
    },
    "8478057": {
     "assists": 48,
-    "gamesPlayed": 318,
+    "gamesPlayed": 319,
     "goals": 52,
     "points": 100
    },
@@ -61464,15 +61468,15 @@
    },
    "8478133": {
     "assists": 107,
-    "gamesPlayed": 458,
+    "gamesPlayed": 459,
     "goals": 57,
     "points": 164
    },
    "8478136": {
-    "assists": 75,
-    "gamesPlayed": 420,
+    "assists": 76,
+    "gamesPlayed": 421,
     "goals": 29,
-    "points": 104
+    "points": 105
    },
    "8478137": {
     "assists": 19,
@@ -61494,9 +61498,9 @@
    },
    "8478173": {
     "assists": 4,
-    "gamesPlayed": 37,
-    "goals": 2,
-    "points": 6
+    "gamesPlayed": 38,
+    "goals": 3,
+    "points": 7
    },
    "8478176": {
     "assists": 5,
@@ -61506,7 +61510,7 @@
    },
    "8478178": {
     "assists": 131,
-    "gamesPlayed": 289,
+    "gamesPlayed": 290,
     "goals": 38,
     "points": 169
    },
@@ -61524,7 +61528,7 @@
    },
    "8478233": {
     "assists": 131,
-    "gamesPlayed": 583,
+    "gamesPlayed": 584,
     "goals": 135,
     "points": 266
    },
@@ -61584,7 +61588,7 @@
    },
    "8478396": {
     "assists": 282,
-    "gamesPlayed": 857,
+    "gamesPlayed": 858,
     "goals": 78,
     "points": 360
    },
@@ -61602,7 +61606,7 @@
    },
    "8478399": {
     "assists": 85,
-    "gamesPlayed": 489,
+    "gamesPlayed": 490,
     "goals": 11,
     "points": 96
    },
@@ -61625,14 +61629,14 @@
     "points": 1307
    },
    "8478403": {
-    "assists": 464,
-    "gamesPlayed": 730,
+    "assists": 465,
+    "gamesPlayed": 731,
     "goals": 280,
-    "points": 744
+    "points": 745
    },
    "8478407": {
     "assists": 257,
-    "gamesPlayed": 659,
+    "gamesPlayed": 660,
     "goals": 94,
     "points": 351
    },
@@ -61650,13 +61654,13 @@
    },
    "8478413": {
     "assists": 112,
-    "gamesPlayed": 504,
+    "gamesPlayed": 505,
     "goals": 57,
     "points": 169
    },
    "8478414": {
     "assists": 251,
-    "gamesPlayed": 738,
+    "gamesPlayed": 739,
     "goals": 257,
     "points": 508
    },
@@ -61668,7 +61672,7 @@
    },
    "8478416": {
     "assists": 106,
-    "gamesPlayed": 532,
+    "gamesPlayed": 533,
     "goals": 26,
     "points": 132
    },
@@ -61686,7 +61690,7 @@
    },
    "8478421": {
     "assists": 48,
-    "gamesPlayed": 349,
+    "gamesPlayed": 350,
     "goals": 40,
     "points": 88
    },
@@ -61703,10 +61707,10 @@
     "points": 14
    },
    "8478427": {
-    "assists": 431,
-    "gamesPlayed": 794,
+    "assists": 433,
+    "gamesPlayed": 795,
     "goals": 330,
-    "points": 761
+    "points": 763
    },
    "8478430": {
     "assists": 42,
@@ -61727,10 +61731,10 @@
     "points": 137
    },
    "8478434": {
-    "assists": 78,
-    "gamesPlayed": 478,
+    "assists": 79,
+    "gamesPlayed": 479,
     "goals": 47,
-    "points": 125
+    "points": 126
    },
    "8478436": {
     "assists": 0,
@@ -61740,13 +61744,13 @@
    },
    "8478438": {
     "assists": 105,
-    "gamesPlayed": 323,
-    "goals": 78,
-    "points": 183
+    "gamesPlayed": 324,
+    "goals": 79,
+    "points": 184
    },
    "8478439": {
     "assists": 330,
-    "gamesPlayed": 753,
+    "gamesPlayed": 754,
     "goals": 233,
     "points": 563
    },
@@ -61764,7 +61768,7 @@
    },
    "8478443": {
     "assists": 95,
-    "gamesPlayed": 729,
+    "gamesPlayed": 730,
     "goals": 31,
     "points": 126
    },
@@ -61794,13 +61798,13 @@
    },
    "8478449": {
     "assists": 250,
-    "gamesPlayed": 558,
+    "gamesPlayed": 559,
     "goals": 200,
     "points": 450
    },
    "8478450": {
     "assists": 44,
-    "gamesPlayed": 215,
+    "gamesPlayed": 216,
     "goals": 4,
     "points": 48
    },
@@ -61830,21 +61834,21 @@
    },
    "8478458": {
     "assists": 188,
-    "gamesPlayed": 632,
+    "gamesPlayed": 633,
     "goals": 135,
     "points": 323
    },
    "8478460": {
     "assists": 356,
-    "gamesPlayed": 680,
+    "gamesPlayed": 681,
     "goals": 144,
     "points": 500
    },
    "8478462": {
     "assists": 123,
-    "gamesPlayed": 474,
-    "goals": 83,
-    "points": 206
+    "gamesPlayed": 475,
+    "goals": 84,
+    "points": 207
    },
    "8478463": {
     "assists": 160,
@@ -61871,16 +61875,16 @@
     "points": 8
    },
    "8478468": {
-    "assists": 46,
-    "gamesPlayed": 424,
+    "assists": 47,
+    "gamesPlayed": 425,
     "goals": 18,
-    "points": 64
+    "points": 65
    },
    "8478469": {
-    "assists": 274,
-    "gamesPlayed": 604,
+    "assists": 275,
+    "gamesPlayed": 605,
     "goals": 80,
-    "points": 354
+    "points": 355
    },
    "8478472": {
     "assists": 108,
@@ -61890,13 +61894,13 @@
    },
    "8478474": {
     "assists": 125,
-    "gamesPlayed": 706,
+    "gamesPlayed": 707,
     "goals": 146,
     "points": 271
    },
    "8478476": {
     "assists": 13,
-    "gamesPlayed": 118,
+    "gamesPlayed": 119,
     "goals": 7,
     "points": 20
    },
@@ -61913,10 +61917,10 @@
     "points": 0
    },
    "8478483": {
-    "assists": 613,
-    "gamesPlayed": 776,
+    "assists": 614,
+    "gamesPlayed": 777,
     "goals": 254,
-    "points": 867
+    "points": 868
    },
    "8478485": {
     "assists": 2,
@@ -61962,9 +61966,9 @@
    },
    "8478500": {
     "assists": 231,
-    "gamesPlayed": 805,
-    "goals": 89,
-    "points": 320
+    "gamesPlayed": 806,
+    "goals": 90,
+    "points": 321
    },
    "8478502": {
     "assists": 19,
@@ -61980,7 +61984,7 @@
    },
    "8478507": {
     "assists": 138,
-    "gamesPlayed": 460,
+    "gamesPlayed": 461,
     "goals": 27,
     "points": 165
    },
@@ -61998,7 +62002,7 @@
    },
    "8478519": {
     "assists": 208,
-    "gamesPlayed": 613,
+    "gamesPlayed": 614,
     "goals": 156,
     "points": 364
    },
@@ -62016,7 +62020,7 @@
    },
    "8478542": {
     "assists": 170,
-    "gamesPlayed": 654,
+    "gamesPlayed": 655,
     "goals": 115,
     "points": 285
    },
@@ -62082,7 +62086,7 @@
    },
    "8478831": {
     "assists": 52,
-    "gamesPlayed": 408,
+    "gamesPlayed": 409,
     "goals": 49,
     "points": 101
    },
@@ -62142,9 +62146,9 @@
    },
    "8478851": {
     "assists": 98,
-    "gamesPlayed": 409,
-    "goals": 21,
-    "points": 119
+    "gamesPlayed": 410,
+    "goals": 22,
+    "points": 120
    },
    "8478854": {
     "assists": 41,
@@ -62154,7 +62158,7 @@
    },
    "8478856": {
     "assists": 195,
-    "gamesPlayed": 580,
+    "gamesPlayed": 581,
     "goals": 135,
     "points": 330
    },
@@ -62202,7 +62206,7 @@
    },
    "8478874": {
     "assists": 60,
-    "gamesPlayed": 389,
+    "gamesPlayed": 390,
     "goals": 66,
     "points": 126
    },
@@ -62214,9 +62218,9 @@
    },
    "8478882": {
     "assists": 138,
-    "gamesPlayed": 556,
-    "goals": 46,
-    "points": 184
+    "gamesPlayed": 557,
+    "goals": 47,
+    "points": 185
    },
    "8478888": {
     "assists": 0,
@@ -62286,13 +62290,13 @@
    },
    "8478970": {
     "assists": 60,
-    "gamesPlayed": 373,
+    "gamesPlayed": 374,
     "goals": 27,
     "points": 87
    },
    "8478975": {
     "assists": 148,
-    "gamesPlayed": 410,
+    "gamesPlayed": 411,
     "goals": 105,
     "points": 253
    },
@@ -62400,7 +62404,7 @@
    },
    "8479318": {
     "assists": 375,
-    "gamesPlayed": 729,
+    "gamesPlayed": 730,
     "goals": 446,
     "points": 821
    },
@@ -62424,15 +62428,15 @@
    },
    "8479323": {
     "assists": 385,
-    "gamesPlayed": 524,
+    "gamesPlayed": 525,
     "goals": 75,
     "points": 460
    },
    "8479324": {
-    "assists": 96,
-    "gamesPlayed": 504,
+    "assists": 97,
+    "gamesPlayed": 505,
     "goals": 17,
-    "points": 113
+    "points": 114
    },
    "8479325": {
     "assists": 310,
@@ -62478,9 +62482,9 @@
    },
    "8479337": {
     "assists": 317,
-    "gamesPlayed": 735,
-    "goals": 308,
-    "points": 625
+    "gamesPlayed": 736,
+    "goals": 309,
+    "points": 626
    },
    "8479338": {
     "assists": 1,
@@ -62501,10 +62505,10 @@
     "points": 7
    },
    "8479343": {
-    "assists": 405,
-    "gamesPlayed": 722,
+    "assists": 406,
+    "gamesPlayed": 723,
     "goals": 230,
-    "points": 635
+    "points": 636
    },
    "8479344": {
     "assists": 70,
@@ -62538,7 +62542,7 @@
    },
    "8479351": {
     "assists": 118,
-    "gamesPlayed": 525,
+    "gamesPlayed": 526,
     "goals": 63,
     "points": 181
    },
@@ -62609,10 +62613,10 @@
     "points": 69
    },
    "8479369": {
-    "assists": 67,
-    "gamesPlayed": 426,
+    "assists": 68,
+    "gamesPlayed": 427,
     "goals": 20,
-    "points": 87
+    "points": 88
    },
    "8479370": {
     "assists": 96,
@@ -62622,13 +62626,13 @@
    },
    "8479371": {
     "assists": 81,
-    "gamesPlayed": 477,
+    "gamesPlayed": 478,
     "goals": 30,
     "points": 111
    },
    "8479372": {
     "assists": 51,
-    "gamesPlayed": 310,
+    "gamesPlayed": 311,
     "goals": 12,
     "points": 63
    },
@@ -62742,13 +62746,13 @@
    },
    "8479407": {
     "assists": 368,
-    "gamesPlayed": 669,
+    "gamesPlayed": 670,
     "goals": 176,
     "points": 544
    },
    "8479410": {
     "assists": 316,
-    "gamesPlayed": 662,
+    "gamesPlayed": 663,
     "goals": 80,
     "points": 396
    },
@@ -62826,7 +62830,7 @@
    },
    "8479442": {
     "assists": 114,
-    "gamesPlayed": 664,
+    "gamesPlayed": 665,
     "goals": 27,
     "points": 141
    },
@@ -62910,9 +62914,9 @@
    },
    "8479520": {
     "assists": 41,
-    "gamesPlayed": 415,
-    "goals": 36,
-    "points": 77
+    "gamesPlayed": 416,
+    "goals": 37,
+    "points": 78
    },
    "8479522": {
     "assists": 1,
@@ -63084,7 +63088,7 @@
    },
    "8479639": {
     "assists": 20,
-    "gamesPlayed": 141,
+    "gamesPlayed": 142,
     "goals": 6,
     "points": 26
    },
@@ -63131,10 +63135,10 @@
     "points": 258
    },
    "8479705": {
-    "assists": 13,
-    "gamesPlayed": 135,
+    "assists": 16,
+    "gamesPlayed": 136,
     "goals": 7,
-    "points": 20
+    "points": 23
    },
    "8479718": {
     "assists": 7,
@@ -63246,13 +63250,13 @@
    },
    "8479977": {
     "assists": 98,
-    "gamesPlayed": 403,
+    "gamesPlayed": 404,
     "goals": 76,
     "points": 174
    },
    "8479980": {
     "assists": 82,
-    "gamesPlayed": 457,
+    "gamesPlayed": 458,
     "goals": 24,
     "points": 106
    },
@@ -63282,7 +63286,7 @@
    },
    "8479985": {
     "assists": 5,
-    "gamesPlayed": 108,
+    "gamesPlayed": 109,
     "goals": 2,
     "points": 7
    },
@@ -63318,7 +63322,7 @@
    },
    "8479996": {
     "assists": 71,
-    "gamesPlayed": 355,
+    "gamesPlayed": 356,
     "goals": 57,
     "points": 128
    },
@@ -63342,13 +63346,13 @@
    },
    "8480002": {
     "assists": 305,
-    "gamesPlayed": 649,
-    "goals": 218,
-    "points": 523
+    "gamesPlayed": 650,
+    "goals": 219,
+    "points": 524
    },
    "8480003": {
     "assists": 63,
-    "gamesPlayed": 425,
+    "gamesPlayed": 426,
     "goals": 58,
     "points": 121
    },
@@ -63360,9 +63364,9 @@
    },
    "8480007": {
     "assists": 9,
-    "gamesPlayed": 88,
-    "goals": 3,
-    "points": 12
+    "gamesPlayed": 89,
+    "goals": 5,
+    "points": 14
    },
    "8480008": {
     "assists": 26,
@@ -63401,10 +63405,10 @@
     "points": 248
    },
    "8480018": {
-    "assists": 331,
-    "gamesPlayed": 571,
+    "assists": 332,
+    "gamesPlayed": 572,
     "goals": 182,
-    "points": 513
+    "points": 514
    },
    "8480019": {
     "assists": 3,
@@ -63420,9 +63424,9 @@
    },
    "8480023": {
     "assists": 361,
-    "gamesPlayed": 568,
-    "goals": 140,
-    "points": 501
+    "gamesPlayed": 569,
+    "goals": 141,
+    "points": 502
    },
    "8480025": {
     "assists": 20,
@@ -63437,10 +63441,10 @@
     "points": 535
    },
    "8480028": {
-    "assists": 127,
-    "gamesPlayed": 430,
+    "assists": 128,
+    "gamesPlayed": 431,
     "goals": 81,
-    "points": 208
+    "points": 209
    },
    "8480029": {
     "assists": 21,
@@ -63474,7 +63478,7 @@
    },
    "8480036": {
     "assists": 294,
-    "gamesPlayed": 584,
+    "gamesPlayed": 585,
     "goals": 74,
     "points": 368
    },
@@ -63485,10 +63489,10 @@
     "points": 6
    },
    "8480039": {
-    "assists": 286,
-    "gamesPlayed": 552,
-    "goals": 174,
-    "points": 460
+    "assists": 287,
+    "gamesPlayed": 553,
+    "goals": 175,
+    "points": 462
    },
    "8480041": {
     "assists": 0,
@@ -63551,16 +63555,16 @@
     "points": 208
    },
    "8480068": {
-    "assists": 81,
-    "gamesPlayed": 376,
+    "assists": 82,
+    "gamesPlayed": 377,
     "goals": 59,
-    "points": 140
+    "points": 141
    },
    "8480069": {
     "assists": 403,
-    "gamesPlayed": 503,
-    "goals": 144,
-    "points": 547
+    "gamesPlayed": 504,
+    "goals": 145,
+    "points": 548
    },
    "8480070": {
     "assists": 15,
@@ -63588,7 +63592,7 @@
    },
    "8480074": {
     "assists": 68,
-    "gamesPlayed": 322,
+    "gamesPlayed": 323,
     "goals": 50,
     "points": 118
    },
@@ -63731,16 +63735,16 @@
     "points": 14
    },
    "8480188": {
-    "assists": 94,
-    "gamesPlayed": 368,
+    "assists": 95,
+    "gamesPlayed": 369,
     "goals": 72,
-    "points": 166
+    "points": 167
    },
    "8480192": {
-    "assists": 45,
-    "gamesPlayed": 271,
+    "assists": 46,
+    "gamesPlayed": 272,
     "goals": 10,
-    "points": 55
+    "points": 56
    },
    "8480196": {
     "assists": 45,
@@ -63762,7 +63766,7 @@
    },
    "8480208": {
     "assists": 229,
-    "gamesPlayed": 509,
+    "gamesPlayed": 510,
     "goals": 164,
     "points": 393
    },
@@ -63774,7 +63778,7 @@
    },
    "8480220": {
     "assists": 100,
-    "gamesPlayed": 357,
+    "gamesPlayed": 358,
     "goals": 65,
     "points": 165
    },
@@ -63815,10 +63819,10 @@
     "points": 13
    },
    "8480246": {
-    "assists": 63,
-    "gamesPlayed": 332,
+    "assists": 64,
+    "gamesPlayed": 333,
     "goals": 18,
-    "points": 81
+    "points": 82
    },
    "8480247": {
     "assists": 1,
@@ -63864,9 +63868,9 @@
    },
    "8480281": {
     "assists": 43,
-    "gamesPlayed": 354,
-    "goals": 36,
-    "points": 79
+    "gamesPlayed": 355,
+    "goals": 37,
+    "points": 80
    },
    "8480289": {
     "assists": 51,
@@ -63929,10 +63933,10 @@
     "points": 2
    },
    "8480336": {
-    "assists": 112,
-    "gamesPlayed": 514,
+    "assists": 114,
+    "gamesPlayed": 515,
     "goals": 48,
-    "points": 160
+    "points": 162
    },
    "8480341": {
     "assists": 3,
@@ -63959,10 +63963,10 @@
     "points": 47
    },
    "8480434": {
-    "assists": 120,
-    "gamesPlayed": 333,
+    "assists": 121,
+    "gamesPlayed": 334,
     "goals": 32,
-    "points": 152
+    "points": 153
    },
    "8480439": {
     "assists": 2,
@@ -63984,15 +63988,15 @@
    },
    "8480448": {
     "assists": 51,
-    "gamesPlayed": 376,
+    "gamesPlayed": 377,
     "goals": 53,
     "points": 104
    },
    "8480459": {
-    "assists": 105,
-    "gamesPlayed": 468,
+    "assists": 106,
+    "gamesPlayed": 469,
     "goals": 104,
-    "points": 209
+    "points": 210
    },
    "8480466": {
     "assists": 0,
@@ -64014,13 +64018,13 @@
    },
    "8480727": {
     "assists": 70,
-    "gamesPlayed": 438,
+    "gamesPlayed": 439,
     "goals": 26,
     "points": 96
    },
    "8480748": {
     "assists": 76,
-    "gamesPlayed": 371,
+    "gamesPlayed": 372,
     "goals": 73,
     "points": 149
    },
@@ -64032,7 +64036,7 @@
    },
    "8480762": {
     "assists": 84,
-    "gamesPlayed": 491,
+    "gamesPlayed": 492,
     "goals": 73,
     "points": 157
    },
@@ -64073,10 +64077,10 @@
     "points": 111
    },
    "8480797": {
-    "assists": 148,
-    "gamesPlayed": 536,
+    "assists": 149,
+    "gamesPlayed": 537,
     "goals": 126,
-    "points": 274
+    "points": 275
    },
    "8480798": {
     "assists": 95,
@@ -64097,10 +64101,10 @@
     "points": 500
    },
    "8480802": {
-    "assists": 122,
-    "gamesPlayed": 414,
+    "assists": 125,
+    "gamesPlayed": 415,
     "goals": 68,
-    "points": 190
+    "points": 193
    },
    "8480803": {
     "assists": 301,
@@ -64109,10 +64113,10 @@
     "points": 392
    },
    "8480806": {
-    "assists": 59,
-    "gamesPlayed": 423,
+    "assists": 60,
+    "gamesPlayed": 424,
     "goals": 41,
-    "points": 100
+    "points": 101
    },
    "8480807": {
     "assists": 75,
@@ -64134,9 +64138,9 @@
    },
    "8480817": {
     "assists": 137,
-    "gamesPlayed": 477,
-    "goals": 47,
-    "points": 184
+    "gamesPlayed": 478,
+    "goals": 48,
+    "points": 185
    },
    "8480820": {
     "assists": 0,
@@ -64164,7 +64168,7 @@
    },
    "8480825": {
     "assists": 1,
-    "gamesPlayed": 20,
+    "gamesPlayed": 21,
     "goals": 1,
     "points": 2
    },
@@ -64181,10 +64185,10 @@
     "points": 215
    },
    "8480830": {
-    "assists": 267,
-    "gamesPlayed": 593,
-    "goals": 198,
-    "points": 465
+    "assists": 268,
+    "gamesPlayed": 594,
+    "goals": 199,
+    "points": 467
    },
    "8480831": {
     "assists": 3,
@@ -64206,7 +64210,7 @@
    },
    "8480835": {
     "assists": 58,
-    "gamesPlayed": 307,
+    "gamesPlayed": 308,
     "goals": 35,
     "points": 93
    },
@@ -64224,7 +64228,7 @@
    },
    "8480840": {
     "assists": 22,
-    "gamesPlayed": 164,
+    "gamesPlayed": 165,
     "goals": 10,
     "points": 32
    },
@@ -64260,13 +64264,13 @@
    },
    "8480848": {
     "assists": 47,
-    "gamesPlayed": 293,
+    "gamesPlayed": 294,
     "goals": 17,
     "points": 64
    },
    "8480849": {
     "assists": 102,
-    "gamesPlayed": 398,
+    "gamesPlayed": 399,
     "goals": 70,
     "points": 172
    },
@@ -64284,7 +64288,7 @@
    },
    "8480855": {
     "assists": 73,
-    "gamesPlayed": 356,
+    "gamesPlayed": 357,
     "goals": 48,
     "points": 121
    },
@@ -64308,7 +64312,7 @@
    },
    "8480865": {
     "assists": 224,
-    "gamesPlayed": 508,
+    "gamesPlayed": 509,
     "goals": 64,
     "points": 288
    },
@@ -64344,7 +64348,7 @@
    },
    "8480878": {
     "assists": 56,
-    "gamesPlayed": 272,
+    "gamesPlayed": 273,
     "goals": 14,
     "points": 70
    },
@@ -64386,15 +64390,15 @@
    },
    "8480891": {
     "assists": 53,
-    "gamesPlayed": 231,
+    "gamesPlayed": 232,
     "goals": 12,
     "points": 65
    },
    "8480893": {
-    "assists": 118,
-    "gamesPlayed": 320,
+    "assists": 119,
+    "gamesPlayed": 321,
     "goals": 109,
-    "points": 227
+    "points": 228
    },
    "8480901": {
     "assists": 18,
@@ -64487,10 +64491,10 @@
     "points": 4
    },
    "8480980": {
-    "assists": 55,
-    "gamesPlayed": 354,
+    "assists": 56,
+    "gamesPlayed": 355,
     "goals": 40,
-    "points": 95
+    "points": 96
    },
    "8480988": {
     "assists": 1,
@@ -64500,7 +64504,7 @@
    },
    "8480990": {
     "assists": 26,
-    "gamesPlayed": 162,
+    "gamesPlayed": 163,
     "goals": 10,
     "points": 36
    },
@@ -64535,10 +64539,10 @@
     "points": 30
    },
    "8481013": {
-    "assists": 53,
-    "gamesPlayed": 242,
+    "assists": 54,
+    "gamesPlayed": 243,
     "goals": 43,
-    "points": 96
+    "points": 97
    },
    "8481014": {
     "assists": 67,
@@ -64565,10 +64569,10 @@
     "points": 57
    },
    "8481028": {
-    "assists": 47,
-    "gamesPlayed": 202,
+    "assists": 48,
+    "gamesPlayed": 203,
     "goals": 20,
-    "points": 67
+    "points": 68
    },
    "8481030": {
     "assists": 16,
@@ -64596,7 +64600,7 @@
    },
    "8481056": {
     "assists": 19,
-    "gamesPlayed": 143,
+    "gamesPlayed": 144,
     "goals": 5,
     "points": 24
    },
@@ -64626,7 +64630,7 @@
    },
    "8481068": {
     "assists": 119,
-    "gamesPlayed": 477,
+    "gamesPlayed": 478,
     "goals": 124,
     "points": 243
    },
@@ -64668,7 +64672,7 @@
    },
    "8481122": {
     "assists": 35,
-    "gamesPlayed": 376,
+    "gamesPlayed": 377,
     "goals": 7,
     "points": 42
    },
@@ -64709,10 +64713,10 @@
     "points": 43
    },
    "8481186": {
-    "assists": 64,
-    "gamesPlayed": 378,
+    "assists": 65,
+    "gamesPlayed": 379,
     "goals": 47,
-    "points": 111
+    "points": 112
    },
    "8481206": {
     "assists": 4,
@@ -64859,10 +64863,10 @@
     "points": 148
    },
    "8481523": {
-    "assists": 98,
-    "gamesPlayed": 344,
+    "assists": 99,
+    "gamesPlayed": 345,
     "goals": 54,
-    "points": 152
+    "points": 153
    },
    "8481524": {
     "assists": 109,
@@ -64872,19 +64876,19 @@
    },
    "8481525": {
     "assists": 13,
-    "gamesPlayed": 89,
+    "gamesPlayed": 90,
     "goals": 6,
     "points": 19
    },
    "8481527": {
     "assists": 48,
-    "gamesPlayed": 193,
+    "gamesPlayed": 194,
     "goals": 4,
     "points": 52
    },
    "8481528": {
     "assists": 175,
-    "gamesPlayed": 483,
+    "gamesPlayed": 484,
     "goals": 121,
     "points": 296
    },
@@ -64902,19 +64906,19 @@
    },
    "8481533": {
     "assists": 173,
-    "gamesPlayed": 389,
+    "gamesPlayed": 390,
     "goals": 100,
     "points": 273
    },
    "8481534": {
     "assists": 5,
-    "gamesPlayed": 42,
+    "gamesPlayed": 43,
     "goals": 3,
     "points": 8
    },
    "8481535": {
     "assists": 66,
-    "gamesPlayed": 370,
+    "gamesPlayed": 371,
     "goals": 67,
     "points": 133
    },
@@ -64932,15 +64936,15 @@
    },
    "8481538": {
     "assists": 9,
-    "gamesPlayed": 38,
-    "goals": 8,
-    "points": 17
+    "gamesPlayed": 39,
+    "goals": 9,
+    "points": 18
    },
    "8481540": {
-    "assists": 152,
-    "gamesPlayed": 408,
-    "goals": 184,
-    "points": 336
+    "assists": 153,
+    "gamesPlayed": 409,
+    "goals": 185,
+    "points": 338
    },
    "8481541": {
     "assists": 4,
@@ -64949,10 +64953,10 @@
     "points": 8
    },
    "8481542": {
-    "assists": 223,
-    "gamesPlayed": 449,
+    "assists": 224,
+    "gamesPlayed": 450,
     "goals": 40,
-    "points": 263
+    "points": 264
    },
    "8481543": {
     "assists": 6,
@@ -64962,7 +64966,7 @@
    },
    "8481546": {
     "assists": 84,
-    "gamesPlayed": 341,
+    "gamesPlayed": 342,
     "goals": 26,
     "points": 110
    },
@@ -64992,9 +64996,9 @@
    },
    "8481554": {
     "assists": 135,
-    "gamesPlayed": 480,
-    "goals": 91,
-    "points": 226
+    "gamesPlayed": 481,
+    "goals": 92,
+    "points": 227
    },
    "8481555": {
     "assists": 1,
@@ -65021,10 +65025,10 @@
     "points": 1
    },
    "8481559": {
-    "assists": 293,
-    "gamesPlayed": 469,
+    "assists": 294,
+    "gamesPlayed": 470,
     "goals": 186,
-    "points": 479
+    "points": 480
    },
    "8481560": {
     "assists": 38,
@@ -65040,7 +65044,7 @@
    },
    "8481563": {
     "assists": 30,
-    "gamesPlayed": 151,
+    "gamesPlayed": 152,
     "goals": 8,
     "points": 38
    },
@@ -65057,10 +65061,10 @@
     "points": 25
    },
    "8481568": {
-    "assists": 70,
-    "gamesPlayed": 297,
+    "assists": 71,
+    "gamesPlayed": 298,
     "goals": 9,
-    "points": 79
+    "points": 80
    },
    "8481569": {
     "assists": 3,
@@ -65099,20 +65103,20 @@
     "points": 0
    },
    "8481580": {
-    "assists": 98,
-    "gamesPlayed": 350,
+    "assists": 99,
+    "gamesPlayed": 351,
     "goals": 72,
-    "points": 170
+    "points": 171
    },
    "8481581": {
     "assists": 120,
-    "gamesPlayed": 304,
+    "gamesPlayed": 305,
     "goals": 41,
     "points": 161
    },
    "8481582": {
     "assists": 45,
-    "gamesPlayed": 261,
+    "gamesPlayed": 262,
     "goals": 55,
     "points": 100
    },
@@ -65130,15 +65134,15 @@
    },
    "8481592": {
     "assists": 18,
-    "gamesPlayed": 97,
+    "gamesPlayed": 98,
     "goals": 12,
     "points": 30
    },
    "8481593": {
     "assists": 32,
-    "gamesPlayed": 209,
-    "goals": 12,
-    "points": 44
+    "gamesPlayed": 210,
+    "goals": 13,
+    "points": 45
    },
    "8481594": {
     "assists": 0,
@@ -65147,14 +65151,14 @@
     "points": 0
    },
    "8481596": {
-    "assists": 91,
-    "gamesPlayed": 321,
-    "goals": 88,
-    "points": 179
+    "assists": 92,
+    "gamesPlayed": 322,
+    "goals": 89,
+    "points": 181
    },
    "8481598": {
     "assists": 79,
-    "gamesPlayed": 270,
+    "gamesPlayed": 271,
     "goals": 24,
     "points": 103
    },
@@ -65178,25 +65182,25 @@
    },
    "8481604": {
     "assists": 64,
-    "gamesPlayed": 256,
-    "goals": 100,
-    "points": 164
+    "gamesPlayed": 257,
+    "goals": 101,
+    "points": 165
    },
    "8481605": {
     "assists": 129,
-    "gamesPlayed": 270,
-    "goals": 28,
-    "points": 157
+    "gamesPlayed": 271,
+    "goals": 29,
+    "points": 158
    },
    "8481606": {
     "assists": 84,
-    "gamesPlayed": 292,
+    "gamesPlayed": 293,
     "goals": 17,
     "points": 101
    },
    "8481607": {
     "assists": 19,
-    "gamesPlayed": 171,
+    "gamesPlayed": 172,
     "goals": 8,
     "points": 27
    },
@@ -65214,13 +65218,13 @@
    },
    "8481618": {
     "assists": 90,
-    "gamesPlayed": 378,
+    "gamesPlayed": 379,
     "goals": 78,
     "points": 168
    },
    "8481624": {
     "assists": 111,
-    "gamesPlayed": 466,
+    "gamesPlayed": 467,
     "goals": 105,
     "points": 216
    },
@@ -65262,7 +65266,7 @@
    },
    "8481641": {
     "assists": 32,
-    "gamesPlayed": 378,
+    "gamesPlayed": 379,
     "goals": 42,
     "points": 74
    },
@@ -65376,31 +65380,31 @@
    },
    "8481719": {
     "assists": 17,
-    "gamesPlayed": 81,
+    "gamesPlayed": 82,
     "goals": 1,
     "points": 18
    },
    "8481720": {
     "assists": 2,
-    "gamesPlayed": 12,
+    "gamesPlayed": 13,
     "goals": 1,
     "points": 3
    },
    "8481721": {
-    "assists": 39,
-    "gamesPlayed": 106,
+    "assists": 40,
+    "gamesPlayed": 107,
     "goals": 29,
-    "points": 68
+    "points": 69
    },
    "8481725": {
     "assists": 18,
-    "gamesPlayed": 115,
+    "gamesPlayed": 116,
     "goals": 18,
     "points": 36
    },
    "8481726": {
     "assists": 9,
-    "gamesPlayed": 136,
+    "gamesPlayed": 137,
     "goals": 16,
     "points": 25
    },
@@ -65436,13 +65440,13 @@
    },
    "8481754": {
     "assists": 14,
-    "gamesPlayed": 99,
+    "gamesPlayed": 100,
     "goals": 14,
     "points": 28
    },
    "8481789": {
     "assists": 40,
-    "gamesPlayed": 243,
+    "gamesPlayed": 244,
     "goals": 35,
     "points": 75
    },
@@ -65502,7 +65506,7 @@
    },
    "8482062": {
     "assists": 45,
-    "gamesPlayed": 329,
+    "gamesPlayed": 330,
     "goals": 28,
     "points": 73
    },
@@ -65544,15 +65548,15 @@
    },
    "8482077": {
     "assists": 92,
-    "gamesPlayed": 265,
+    "gamesPlayed": 266,
     "goals": 70,
     "points": 162
    },
    "8482078": {
-    "assists": 230,
-    "gamesPlayed": 439,
+    "assists": 231,
+    "gamesPlayed": 440,
     "goals": 139,
-    "points": 369
+    "points": 370
    },
    "8482079": {
     "assists": 91,
@@ -65580,7 +65584,7 @@
    },
    "8482089": {
     "assists": 78,
-    "gamesPlayed": 320,
+    "gamesPlayed": 321,
     "goals": 81,
     "points": 159
    },
@@ -65591,16 +65595,16 @@
     "points": 5
    },
    "8482092": {
-    "assists": 71,
-    "gamesPlayed": 282,
+    "assists": 72,
+    "gamesPlayed": 283,
     "goals": 45,
-    "points": 116
+    "points": 117
    },
    "8482093": {
     "assists": 169,
-    "gamesPlayed": 402,
-    "goals": 136,
-    "points": 305
+    "gamesPlayed": 403,
+    "goals": 138,
+    "points": 307
    },
    "8482094": {
     "assists": 8,
@@ -65610,7 +65614,7 @@
    },
    "8482095": {
     "assists": 34,
-    "gamesPlayed": 204,
+    "gamesPlayed": 205,
     "goals": 10,
     "points": 44
    },
@@ -65622,9 +65626,9 @@
    },
    "8482100": {
     "assists": 26,
-    "gamesPlayed": 100,
-    "goals": 14,
-    "points": 40
+    "gamesPlayed": 101,
+    "goals": 15,
+    "points": 41
    },
    "8482101": {
     "assists": 3,
@@ -65646,7 +65650,7 @@
    },
    "8482105": {
     "assists": 158,
-    "gamesPlayed": 334,
+    "gamesPlayed": 335,
     "goals": 42,
     "points": 200
    },
@@ -65658,9 +65662,9 @@
    },
    "8482109": {
     "assists": 157,
-    "gamesPlayed": 501,
-    "goals": 133,
-    "points": 290
+    "gamesPlayed": 502,
+    "goals": 134,
+    "points": 291
    },
    "8482110": {
     "assists": 118,
@@ -65670,7 +65674,7 @@
    },
    "8482111": {
     "assists": 48,
-    "gamesPlayed": 245,
+    "gamesPlayed": 246,
     "goals": 24,
     "points": 72
    },
@@ -65682,9 +65686,9 @@
    },
    "8482116": {
     "assists": 283,
-    "gamesPlayed": 486,
-    "goals": 169,
-    "points": 452
+    "gamesPlayed": 487,
+    "goals": 170,
+    "points": 453
    },
    "8482117": {
     "assists": 39,
@@ -65694,7 +65698,7 @@
    },
    "8482118": {
     "assists": 8,
-    "gamesPlayed": 70,
+    "gamesPlayed": 71,
     "goals": 14,
     "points": 22
    },
@@ -65754,7 +65758,7 @@
    },
    "8482142": {
     "assists": 96,
-    "gamesPlayed": 335,
+    "gamesPlayed": 336,
     "goals": 28,
     "points": 124
    },
@@ -65771,10 +65775,10 @@
     "points": 85
    },
    "8482146": {
-    "assists": 116,
-    "gamesPlayed": 290,
-    "goals": 53,
-    "points": 169
+    "assists": 117,
+    "gamesPlayed": 291,
+    "goals": 54,
+    "points": 171
    },
    "8482147": {
     "assists": 0,
@@ -65813,14 +65817,14 @@
     "points": 146
    },
    "8482157": {
-    "assists": 60,
-    "gamesPlayed": 288,
+    "assists": 63,
+    "gamesPlayed": 289,
     "goals": 66,
-    "points": 126
+    "points": 129
    },
    "8482159": {
     "assists": 49,
-    "gamesPlayed": 234,
+    "gamesPlayed": 235,
     "goals": 71,
     "points": 120
    },
@@ -65838,7 +65842,7 @@
    },
    "8482165": {
     "assists": 14,
-    "gamesPlayed": 96,
+    "gamesPlayed": 97,
     "goals": 4,
     "points": 18
    },
@@ -65892,7 +65896,7 @@
    },
    "8482176": {
     "assists": 34,
-    "gamesPlayed": 209,
+    "gamesPlayed": 210,
     "goals": 14,
     "points": 48
    },
@@ -65903,10 +65907,10 @@
     "points": 62
    },
    "8482178": {
-    "assists": 13,
-    "gamesPlayed": 90,
+    "assists": 14,
+    "gamesPlayed": 91,
     "goals": 7,
-    "points": 20
+    "points": 21
    },
    "8482179": {
     "assists": 2,
@@ -65940,7 +65944,7 @@
    },
    "8482201": {
     "assists": 39,
-    "gamesPlayed": 172,
+    "gamesPlayed": 173,
     "goals": 23,
     "points": 62
    },
@@ -65994,7 +65998,7 @@
    },
    "8482245": {
     "assists": 99,
-    "gamesPlayed": 418,
+    "gamesPlayed": 419,
     "goals": 25,
     "points": 124
    },
@@ -66018,7 +66022,7 @@
    },
    "8482259": {
     "assists": 48,
-    "gamesPlayed": 250,
+    "gamesPlayed": 251,
     "goals": 69,
     "points": 117
    },
@@ -66048,7 +66052,7 @@
    },
    "8482451": {
     "assists": 8,
-    "gamesPlayed": 87,
+    "gamesPlayed": 88,
     "goals": 6,
     "points": 14
    },
@@ -66095,10 +66099,10 @@
     "points": 0
    },
    "8482482": {
-    "assists": 32,
-    "gamesPlayed": 120,
+    "assists": 33,
+    "gamesPlayed": 121,
     "goals": 5,
-    "points": 37
+    "points": 38
    },
    "8482496": {
     "assists": 21,
@@ -66126,9 +66130,9 @@
    },
    "8482518": {
     "assists": 0,
-    "gamesPlayed": 11,
-    "goals": 2,
-    "points": 2
+    "gamesPlayed": 12,
+    "goals": 4,
+    "points": 4
    },
    "8482525": {
     "assists": 0,
@@ -66179,10 +66183,10 @@
     "points": 2
    },
    "8482655": {
-    "assists": 93,
-    "gamesPlayed": 377,
+    "assists": 94,
+    "gamesPlayed": 378,
     "goals": 25,
-    "points": 118
+    "points": 119
    },
    "8482659": {
     "assists": 53,
@@ -66192,9 +66196,9 @@
    },
    "8482660": {
     "assists": 105,
-    "gamesPlayed": 312,
-    "goals": 66,
-    "points": 171
+    "gamesPlayed": 313,
+    "goals": 67,
+    "points": 172
    },
    "8482663": {
     "assists": 0,
@@ -66203,14 +66207,14 @@
     "points": 1
    },
    "8482665": {
-    "assists": 130,
-    "gamesPlayed": 367,
+    "assists": 131,
+    "gamesPlayed": 368,
     "goals": 95,
-    "points": 225
+    "points": 226
    },
    "8482666": {
     "assists": 14,
-    "gamesPlayed": 69,
+    "gamesPlayed": 70,
     "goals": 3,
     "points": 17
    },
@@ -66240,9 +66244,9 @@
    },
    "8482679": {
     "assists": 72,
-    "gamesPlayed": 231,
-    "goals": 53,
-    "points": 125
+    "gamesPlayed": 232,
+    "goals": 55,
+    "points": 127
    },
    "8482684": {
     "assists": 120,
@@ -66264,9 +66268,9 @@
    },
    "8482699": {
     "assists": 105,
-    "gamesPlayed": 261,
-    "goals": 102,
-    "points": 207
+    "gamesPlayed": 262,
+    "goals": 103,
+    "points": 208
    },
    "8482700": {
     "assists": 8,
@@ -66276,7 +66280,7 @@
    },
    "8482702": {
     "assists": 74,
-    "gamesPlayed": 220,
+    "gamesPlayed": 221,
     "goals": 55,
     "points": 129
    },
@@ -66287,10 +66291,10 @@
     "points": 31
    },
    "8482705": {
-    "assists": 96,
-    "gamesPlayed": 405,
+    "assists": 97,
+    "gamesPlayed": 406,
     "goals": 60,
-    "points": 156
+    "points": 157
    },
    "8482711": {
     "assists": 1,
@@ -66306,7 +66310,7 @@
    },
    "8482713": {
     "assists": 48,
-    "gamesPlayed": 184,
+    "gamesPlayed": 185,
     "goals": 34,
     "points": 82
    },
@@ -66318,7 +66322,7 @@
    },
    "8482720": {
     "assists": 108,
-    "gamesPlayed": 278,
+    "gamesPlayed": 279,
     "goals": 80,
     "points": 188
    },
@@ -66341,26 +66345,26 @@
     "points": 2
    },
    "8482733": {
-    "assists": 20,
-    "gamesPlayed": 98,
+    "assists": 21,
+    "gamesPlayed": 99,
     "goals": 9,
-    "points": 29
+    "points": 30
    },
    "8482737": {
-    "assists": 43,
-    "gamesPlayed": 208,
+    "assists": 44,
+    "gamesPlayed": 209,
     "goals": 47,
-    "points": 90
+    "points": 91
    },
    "8482740": {
     "assists": 152,
-    "gamesPlayed": 363,
-    "goals": 153,
-    "points": 305
+    "gamesPlayed": 364,
+    "goals": 155,
+    "points": 307
    },
    "8482742": {
     "assists": 12,
-    "gamesPlayed": 95,
+    "gamesPlayed": 96,
     "goals": 10,
     "points": 22
    },
@@ -66372,9 +66376,9 @@
    },
    "8482745": {
     "assists": 113,
-    "gamesPlayed": 344,
-    "goals": 89,
-    "points": 202
+    "gamesPlayed": 345,
+    "goals": 90,
+    "points": 203
    },
    "8482747": {
     "assists": 4,
@@ -66390,15 +66394,15 @@
    },
    "8482751": {
     "assists": 22,
-    "gamesPlayed": 125,
+    "gamesPlayed": 126,
     "goals": 12,
     "points": 34
    },
    "8482758": {
-    "assists": 23,
-    "gamesPlayed": 81,
-    "goals": 5,
-    "points": 28
+    "assists": 24,
+    "gamesPlayed": 82,
+    "goals": 6,
+    "points": 30
    },
    "8482759": {
     "assists": 0,
@@ -66408,7 +66412,7 @@
    },
    "8482762": {
     "assists": 46,
-    "gamesPlayed": 184,
+    "gamesPlayed": 185,
     "goals": 20,
     "points": 66
    },
@@ -66438,7 +66442,7 @@
    },
    "8482775": {
     "assists": 24,
-    "gamesPlayed": 133,
+    "gamesPlayed": 134,
     "goals": 30,
     "points": 54
    },
@@ -66468,7 +66472,7 @@
    },
    "8482802": {
     "assists": 5,
-    "gamesPlayed": 36,
+    "gamesPlayed": 37,
     "goals": 2,
     "points": 7
    },
@@ -66492,15 +66496,15 @@
    },
    "8482807": {
     "assists": 10,
-    "gamesPlayed": 71,
+    "gamesPlayed": 72,
     "goals": 2,
     "points": 12
    },
    "8482809": {
-    "assists": 72,
-    "gamesPlayed": 200,
+    "assists": 74,
+    "gamesPlayed": 201,
     "goals": 54,
-    "points": 126
+    "points": 128
    },
    "8482815": {
     "assists": 0,
@@ -66558,13 +66562,13 @@
    },
    "8482874": {
     "assists": 6,
-    "gamesPlayed": 56,
+    "gamesPlayed": 57,
     "goals": 5,
     "points": 11
    },
    "8482877": {
     "assists": 4,
-    "gamesPlayed": 59,
+    "gamesPlayed": 60,
     "goals": 6,
     "points": 10
    },
@@ -66612,7 +66616,7 @@
    },
    "8482964": {
     "assists": 27,
-    "gamesPlayed": 269,
+    "gamesPlayed": 270,
     "goals": 11,
     "points": 38
    },
@@ -66660,7 +66664,7 @@
    },
    "8483398": {
     "assists": 9,
-    "gamesPlayed": 79,
+    "gamesPlayed": 80,
     "goals": 5,
     "points": 14
    },
@@ -66684,13 +66688,13 @@
    },
    "8483424": {
     "assists": 5,
-    "gamesPlayed": 52,
+    "gamesPlayed": 53,
     "goals": 3,
     "points": 8
    },
    "8483425": {
     "assists": 12,
-    "gamesPlayed": 109,
+    "gamesPlayed": 110,
     "goals": 8,
     "points": 20
    },
@@ -66707,14 +66711,14 @@
     "points": 8
    },
    "8483431": {
-    "assists": 104,
-    "gamesPlayed": 246,
-    "goals": 87,
-    "points": 191
+    "assists": 105,
+    "gamesPlayed": 247,
+    "goals": 88,
+    "points": 193
    },
    "8483432": {
     "assists": 15,
-    "gamesPlayed": 59,
+    "gamesPlayed": 60,
     "goals": 10,
     "points": 25
    },
@@ -66744,7 +66748,7 @@
    },
    "8483442": {
     "assists": 5,
-    "gamesPlayed": 12,
+    "gamesPlayed": 13,
     "goals": 1,
     "points": 6
    },
@@ -66756,7 +66760,7 @@
    },
    "8483445": {
     "assists": 68,
-    "gamesPlayed": 198,
+    "gamesPlayed": 199,
     "goals": 93,
     "points": 161
    },
@@ -66774,7 +66778,7 @@
    },
    "8483450": {
     "assists": 23,
-    "gamesPlayed": 117,
+    "gamesPlayed": 118,
     "goals": 15,
     "points": 38
    },
@@ -66792,9 +66796,15 @@
    },
    "8483457": {
     "assists": 161,
-    "gamesPlayed": 206,
-    "goals": 24,
-    "points": 185
+    "gamesPlayed": 207,
+    "goals": 25,
+    "points": 186
+   },
+   "8483459": {
+    "assists": 0,
+    "gamesPlayed": 1,
+    "goals": 0,
+    "points": 0
    },
    "8483460": {
     "assists": 13,
@@ -66810,13 +66820,13 @@
    },
    "8483463": {
     "assists": 7,
-    "gamesPlayed": 34,
+    "gamesPlayed": 35,
     "goals": 4,
     "points": 11
    },
    "8483464": {
     "assists": 33,
-    "gamesPlayed": 181,
+    "gamesPlayed": 182,
     "goals": 33,
     "points": 66
    },
@@ -66876,21 +66886,21 @@
    },
    "8483482": {
     "assists": 19,
-    "gamesPlayed": 54,
+    "gamesPlayed": 55,
     "goals": 8,
     "points": 27
    },
    "8483485": {
-    "assists": 34,
-    "gamesPlayed": 154,
+    "assists": 35,
+    "gamesPlayed": 155,
     "goals": 22,
-    "points": 56
+    "points": 57
    },
    "8483487": {
-    "assists": 10,
-    "gamesPlayed": 54,
+    "assists": 11,
+    "gamesPlayed": 55,
     "goals": 10,
-    "points": 20
+    "points": 21
    },
    "8483489": {
     "assists": 29,
@@ -66900,7 +66910,7 @@
    },
    "8483490": {
     "assists": 61,
-    "gamesPlayed": 240,
+    "gamesPlayed": 241,
     "goals": 20,
     "points": 81
    },
@@ -66911,16 +66921,16 @@
     "points": 18
    },
    "8483493": {
-    "assists": 47,
-    "gamesPlayed": 157,
+    "assists": 49,
+    "gamesPlayed": 158,
     "goals": 43,
-    "points": 90
+    "points": 92
    },
    "8483495": {
-    "assists": 48,
-    "gamesPlayed": 194,
-    "goals": 20,
-    "points": 68
+    "assists": 49,
+    "gamesPlayed": 195,
+    "goals": 21,
+    "points": 70
    },
    "8483497": {
     "assists": 6,
@@ -66954,7 +66964,7 @@
    },
    "8483506": {
     "assists": 33,
-    "gamesPlayed": 99,
+    "gamesPlayed": 100,
     "goals": 8,
     "points": 41
    },
@@ -66972,13 +66982,13 @@
    },
    "8483513": {
     "assists": 5,
-    "gamesPlayed": 73,
+    "gamesPlayed": 74,
     "goals": 9,
     "points": 14
    },
    "8483514": {
     "assists": 0,
-    "gamesPlayed": 3,
+    "gamesPlayed": 4,
     "goals": 0,
     "points": 0
    },
@@ -66989,10 +66999,10 @@
     "points": 210
    },
    "8483516": {
-    "assists": 45,
-    "gamesPlayed": 114,
+    "assists": 46,
+    "gamesPlayed": 115,
     "goals": 43,
-    "points": 88
+    "points": 89
    },
    "8483521": {
     "assists": 6,
@@ -67002,7 +67012,7 @@
    },
    "8483524": {
     "assists": 48,
-    "gamesPlayed": 208,
+    "gamesPlayed": 209,
     "goals": 42,
     "points": 90
    },
@@ -67044,7 +67054,7 @@
    },
    "8483553": {
     "assists": 9,
-    "gamesPlayed": 125,
+    "gamesPlayed": 126,
     "goals": 12,
     "points": 21
    },
@@ -67086,7 +67096,7 @@
    },
    "8483609": {
     "assists": 24,
-    "gamesPlayed": 155,
+    "gamesPlayed": 156,
     "goals": 17,
     "points": 41
    },
@@ -67127,10 +67137,10 @@
     "points": 1
    },
    "8483676": {
-    "assists": 15,
-    "gamesPlayed": 69,
+    "assists": 17,
+    "gamesPlayed": 70,
     "goals": 10,
-    "points": 25
+    "points": 27
    },
    "8483678": {
     "assists": 11,
@@ -67140,13 +67150,13 @@
    },
    "8483679": {
     "assists": 4,
-    "gamesPlayed": 37,
+    "gamesPlayed": 38,
     "goals": 2,
     "points": 6
    },
    "8483686": {
     "assists": 2,
-    "gamesPlayed": 40,
+    "gamesPlayed": 41,
     "goals": 1,
     "points": 3
    },
@@ -67158,7 +67168,7 @@
    },
    "8483690": {
     "assists": 23,
-    "gamesPlayed": 113,
+    "gamesPlayed": 114,
     "goals": 10,
     "points": 33
    },
@@ -67200,7 +67210,7 @@
    },
    "8483731": {
     "assists": 4,
-    "gamesPlayed": 26,
+    "gamesPlayed": 27,
     "goals": 5,
     "points": 9
    },
@@ -67212,7 +67222,7 @@
    },
    "8483752": {
     "assists": 10,
-    "gamesPlayed": 53,
+    "gamesPlayed": 54,
     "goals": 7,
     "points": 17
    },
@@ -67254,7 +67264,7 @@
    },
    "8483787": {
     "assists": 6,
-    "gamesPlayed": 25,
+    "gamesPlayed": 26,
     "goals": 7,
     "points": 13
    },
@@ -67266,7 +67276,7 @@
    },
    "8483833": {
     "assists": 2,
-    "gamesPlayed": 12,
+    "gamesPlayed": 13,
     "goals": 3,
     "points": 5
    },
@@ -67277,10 +67287,10 @@
     "points": 0
    },
    "8483890": {
-    "assists": 25,
-    "gamesPlayed": 93,
+    "assists": 26,
+    "gamesPlayed": 94,
     "goals": 15,
-    "points": 40
+    "points": 41
    },
    "8483920": {
     "assists": 0,
@@ -67308,15 +67318,15 @@
    },
    "8484136": {
     "assists": 14,
-    "gamesPlayed": 135,
+    "gamesPlayed": 136,
     "goals": 22,
     "points": 36
    },
    "8484142": {
-    "assists": 28,
-    "gamesPlayed": 79,
+    "assists": 29,
+    "gamesPlayed": 80,
     "goals": 14,
-    "points": 42
+    "points": 43
    },
    "8484144": {
     "assists": 139,
@@ -67332,7 +67342,7 @@
    },
    "8484148": {
     "assists": 8,
-    "gamesPlayed": 28,
+    "gamesPlayed": 29,
     "goals": 2,
     "points": 10
    },
@@ -67350,33 +67360,33 @@
    },
    "8484152": {
     "assists": 8,
-    "gamesPlayed": 33,
+    "gamesPlayed": 34,
     "goals": 2,
     "points": 10
    },
    "8484153": {
     "assists": 109,
-    "gamesPlayed": 236,
+    "gamesPlayed": 237,
     "goals": 73,
     "points": 182
    },
    "8484154": {
     "assists": 4,
-    "gamesPlayed": 36,
-    "goals": 4,
-    "points": 8
+    "gamesPlayed": 37,
+    "goals": 5,
+    "points": 9
    },
    "8484158": {
     "assists": 31,
-    "gamesPlayed": 106,
-    "goals": 21,
-    "points": 52
+    "gamesPlayed": 107,
+    "goals": 23,
+    "points": 54
    },
    "8484160": {
     "assists": 7,
-    "gamesPlayed": 51,
-    "goals": 2,
-    "points": 9
+    "gamesPlayed": 52,
+    "goals": 3,
+    "points": 10
    },
    "8484164": {
     "assists": 11,
@@ -67386,7 +67396,7 @@
    },
    "8484166": {
     "assists": 79,
-    "gamesPlayed": 248,
+    "gamesPlayed": 249,
     "goals": 79,
     "points": 158
    },
@@ -67433,14 +67443,14 @@
     "points": 6
    },
    "8484197": {
-    "assists": 24,
-    "gamesPlayed": 95,
+    "assists": 25,
+    "gamesPlayed": 96,
     "goals": 11,
-    "points": 35
+    "points": 36
    },
    "8484201": {
     "assists": 1,
-    "gamesPlayed": 12,
+    "gamesPlayed": 13,
     "goals": 1,
     "points": 2
    },
@@ -67452,7 +67462,7 @@
    },
    "8484210": {
     "assists": 21,
-    "gamesPlayed": 81,
+    "gamesPlayed": 82,
     "goals": 20,
     "points": 41
    },
@@ -67482,25 +67492,25 @@
    },
    "8484227": {
     "assists": 79,
-    "gamesPlayed": 185,
-    "goals": 60,
-    "points": 139
+    "gamesPlayed": 186,
+    "goals": 61,
+    "points": 140
    },
    "8484230": {
-    "assists": 11,
-    "gamesPlayed": 46,
+    "assists": 12,
+    "gamesPlayed": 47,
     "goals": 4,
-    "points": 15
+    "points": 16
    },
    "8484234": {
     "assists": 7,
-    "gamesPlayed": 38,
+    "gamesPlayed": 39,
     "goals": 5,
     "points": 12
    },
    "8484238": {
     "assists": 0,
-    "gamesPlayed": 8,
+    "gamesPlayed": 9,
     "goals": 0,
     "points": 0
    },
@@ -67512,7 +67522,7 @@
    },
    "8484241": {
     "assists": 23,
-    "gamesPlayed": 113,
+    "gamesPlayed": 114,
     "goals": 24,
     "points": 47
    },
@@ -67541,10 +67551,10 @@
     "points": 1
    },
    "8484258": {
-    "assists": 66,
-    "gamesPlayed": 217,
+    "assists": 67,
+    "gamesPlayed": 218,
     "goals": 17,
-    "points": 83
+    "points": 84
    },
    "8484259": {
     "assists": 0,
@@ -67589,10 +67599,10 @@
     "points": 2
    },
    "8484321": {
-    "assists": 12,
-    "gamesPlayed": 131,
+    "assists": 14,
+    "gamesPlayed": 132,
     "goals": 2,
-    "points": 14
+    "points": 16
    },
    "8484325": {
     "assists": 0,
@@ -67614,15 +67624,15 @@
    },
    "8484386": {
     "assists": 5,
-    "gamesPlayed": 68,
+    "gamesPlayed": 69,
     "goals": 9,
     "points": 14
    },
    "8484387": {
-    "assists": 79,
-    "gamesPlayed": 198,
+    "assists": 80,
+    "gamesPlayed": 199,
     "goals": 62,
-    "points": 141
+    "points": 142
    },
    "8484388": {
     "assists": 9,
@@ -67632,7 +67642,7 @@
    },
    "8484390": {
     "assists": 12,
-    "gamesPlayed": 37,
+    "gamesPlayed": 38,
     "goals": 15,
     "points": 27
    },
@@ -67644,7 +67654,7 @@
    },
    "8484403": {
     "assists": 3,
-    "gamesPlayed": 23,
+    "gamesPlayed": 24,
     "goals": 2,
     "points": 5
    },
@@ -67673,10 +67683,10 @@
     "points": 2
    },
    "8484471": {
-    "assists": 25,
-    "gamesPlayed": 121,
+    "assists": 26,
+    "gamesPlayed": 122,
     "goals": 26,
-    "points": 51
+    "points": 52
    },
    "8484497": {
     "assists": 0,
@@ -67703,14 +67713,14 @@
     "points": 5
    },
    "8484762": {
-    "assists": 59,
-    "gamesPlayed": 118,
+    "assists": 60,
+    "gamesPlayed": 119,
     "goals": 41,
-    "points": 100
+    "points": 101
    },
    "8484768": {
     "assists": 16,
-    "gamesPlayed": 74,
+    "gamesPlayed": 75,
     "goals": 7,
     "points": 23
    },
@@ -67728,7 +67738,7 @@
    },
    "8484783": {
     "assists": 32,
-    "gamesPlayed": 122,
+    "gamesPlayed": 123,
     "goals": 4,
     "points": 36
    },
@@ -67751,10 +67761,10 @@
     "points": 2
    },
    "8484794": {
-    "assists": 11,
-    "gamesPlayed": 53,
+    "assists": 12,
+    "gamesPlayed": 54,
     "goals": 6,
-    "points": 17
+    "points": 18
    },
    "8484797": {
     "assists": 9,
@@ -67775,14 +67785,14 @@
     "points": 36
    },
    "8484801": {
-    "assists": 148,
-    "gamesPlayed": 192,
+    "assists": 149,
+    "gamesPlayed": 193,
     "goals": 87,
-    "points": 235
+    "points": 236
    },
    "8484803": {
     "assists": 16,
-    "gamesPlayed": 40,
+    "gamesPlayed": 41,
     "goals": 11,
     "points": 27
    },
@@ -67794,7 +67804,7 @@
    },
    "8484806": {
     "assists": 19,
-    "gamesPlayed": 110,
+    "gamesPlayed": 111,
     "goals": 3,
     "points": 22
    },
@@ -67805,10 +67815,10 @@
     "points": 1
    },
    "8484829": {
-    "assists": 26,
-    "gamesPlayed": 123,
+    "assists": 27,
+    "gamesPlayed": 124,
     "goals": 18,
-    "points": 44
+    "points": 45
    },
    "8484834": {
     "assists": 1,
@@ -67824,15 +67834,15 @@
    },
    "8484859": {
     "assists": 10,
-    "gamesPlayed": 18,
+    "gamesPlayed": 19,
     "goals": 4,
     "points": 14
    },
    "8484860": {
-    "assists": 28,
-    "gamesPlayed": 76,
-    "goals": 14,
-    "points": 42
+    "assists": 30,
+    "gamesPlayed": 77,
+    "goals": 15,
+    "points": 45
    },
    "8484873": {
     "assists": 27,
@@ -67854,7 +67864,7 @@
    },
    "8484911": {
     "assists": 40,
-    "gamesPlayed": 161,
+    "gamesPlayed": 162,
     "goals": 29,
     "points": 69
    },
@@ -67872,7 +67882,7 @@
    },
    "8484938": {
     "assists": 9,
-    "gamesPlayed": 62,
+    "gamesPlayed": 63,
     "goals": 10,
     "points": 19
    },
@@ -67896,7 +67906,7 @@
    },
    "8484987": {
     "assists": 2,
-    "gamesPlayed": 16,
+    "gamesPlayed": 17,
     "goals": 1,
     "points": 3
    },
@@ -67931,10 +67941,10 @@
     "points": 0
    },
    "8485351": {
-    "assists": 1,
-    "gamesPlayed": 3,
+    "assists": 2,
+    "gamesPlayed": 4,
     "goals": 0,
-    "points": 1
+    "points": 2
    },
    "8485366": {
     "assists": 59,
@@ -67956,7 +67966,7 @@
    },
    "8485391": {
     "assists": 16,
-    "gamesPlayed": 48,
+    "gamesPlayed": 49,
     "goals": 10,
     "points": 26
    },
@@ -67986,13 +67996,13 @@
    },
    "8485406": {
     "assists": 16,
-    "gamesPlayed": 46,
+    "gamesPlayed": 47,
     "goals": 8,
     "points": 24
    },
    "8485414": {
     "assists": 33,
-    "gamesPlayed": 112,
+    "gamesPlayed": 113,
     "goals": 24,
     "points": 57
    },
@@ -68010,9 +68020,9 @@
    },
    "8485469": {
     "assists": 3,
-    "gamesPlayed": 25,
-    "goals": 0,
-    "points": 3
+    "gamesPlayed": 26,
+    "goals": 1,
+    "points": 4
    },
    "8485483": {
     "assists": 0,
@@ -68046,9 +68056,9 @@
    },
    "8485594": {
     "assists": 0,
-    "gamesPlayed": 13,
-    "goals": 1,
-    "points": 1
+    "gamesPlayed": 14,
+    "goals": 2,
+    "points": 2
    },
    "8485702": {
     "assists": 24,
@@ -68081,16 +68091,16 @@
     "points": 1
    },
    "8486067": {
-    "assists": 12,
-    "gamesPlayed": 38,
-    "goals": 9,
-    "points": 21
+    "assists": 13,
+    "gamesPlayed": 39,
+    "goals": 10,
+    "points": 23
    },
    "8486103": {
-    "assists": 18,
-    "gamesPlayed": 41,
+    "assists": 19,
+    "gamesPlayed": 42,
     "goals": 15,
-    "points": 33
+    "points": 34
    },
    "8486130": {
     "assists": 0,
@@ -68123,14 +68133,14 @@
     "points": 0
    },
    "8486171": {
-    "assists": 18,
-    "gamesPlayed": 37,
+    "assists": 19,
+    "gamesPlayed": 38,
     "goals": 6,
-    "points": 24
+    "points": 25
    },
    "8486189": {
     "assists": 1,
-    "gamesPlayed": 14,
+    "gamesPlayed": 15,
     "goals": 1,
     "points": 2
    }
@@ -68155,13 +68165,13 @@
     "500": 186,
     "600": 111,
     "700": 64,
-    "800": 36,
+    "800": 37,
     "900": 21
    },
    "gamesPlayed": {
-    "100": 4246,
-    "1000": 428,
-    "1100": 244,
+    "100": 4248,
+    "1000": 429,
+    "1100": 245,
     "1200": 142,
     "1300": 79,
     "1400": 46,
@@ -68176,7 +68186,7 @@
     "600": 1507,
     "700": 1165,
     "800": 847,
-    "900": 606
+    "900": 607
    },
    "goals": {
     "100": 1296,
@@ -68184,7 +68194,7 @@
     "200": 578,
     "250": 374,
     "300": 249,
-    "350": 173,
+    "350": 174,
     "400": 116,
     "450": 71,
     "50": 2129,
@@ -68227,7 +68237,7 @@
     "500": 595,
     "600": 403,
     "700": 295,
-    "800": 204,
+    "800": 205,
     "900": 137
    }
   }
@@ -68434,10 +68444,10 @@
      "wins": 0
     },
     {
-     "assists": 13,
-     "gamesPlayed": 40,
-     "goals": 7,
-     "points": 20,
+     "assists": 14,
+     "gamesPlayed": 41,
+     "goals": 8,
+     "points": 22,
      "season": 20262027,
      "shutouts": 0,
      "wins": 0
@@ -68645,10 +68655,10 @@
      "wins": 0
     },
     {
-     "assists": 12,
-     "gamesPlayed": 40,
+     "assists": 15,
+     "gamesPlayed": 41,
      "goals": 10,
-     "points": 22,
+     "points": 25,
      "season": 20262027,
      "shutouts": 0,
      "wins": 0
@@ -68967,10 +68977,10 @@
      "wins": 0
     },
     {
-     "assists": 4,
-     "gamesPlayed": 25,
+     "assists": 5,
+     "gamesPlayed": 26,
      "goals": 1,
-     "points": 5,
+     "points": 6,
      "season": 20262027,
      "shutouts": 0,
      "wins": 0
@@ -69105,10 +69115,10 @@
      "wins": 0
     },
     {
-     "assists": 10,
-     "gamesPlayed": 40,
+     "assists": 11,
+     "gamesPlayed": 41,
      "goals": 2,
-     "points": 12,
+     "points": 13,
      "season": 20262027,
      "shutouts": 0,
      "wins": 0
@@ -69267,9 +69277,9 @@
     },
     {
      "assists": 13,
-     "gamesPlayed": 27,
-     "goals": 11,
-     "points": 24,
+     "gamesPlayed": 28,
+     "goals": 12,
+     "points": 25,
      "season": 20262027,
      "shutouts": 0,
      "wins": 0
@@ -69396,7 +69406,7 @@
     },
     {
      "assists": 5,
-     "gamesPlayed": 40,
+     "gamesPlayed": 41,
      "goals": 7,
      "points": 12,
      "season": 20262027,
@@ -69498,7 +69508,7 @@
     },
     {
      "assists": 4,
-     "gamesPlayed": 17,
+     "gamesPlayed": 18,
      "goals": 4,
      "points": 8,
      "season": 20262027,
@@ -69609,7 +69619,7 @@
     },
     {
      "assists": 8,
-     "gamesPlayed": 40,
+     "gamesPlayed": 41,
      "goals": 3,
      "points": 11,
      "season": 20262027,
@@ -69783,10 +69793,10 @@
      "wins": 0
     },
     {
-     "assists": 31,
-     "gamesPlayed": 39,
+     "assists": 32,
+     "gamesPlayed": 40,
      "goals": 8,
-     "points": 39,
+     "points": 40,
      "season": 20262027,
      "shutouts": 0,
      "wins": 0
@@ -69894,10 +69904,10 @@
      "wins": 0
     },
     {
-     "assists": 8,
-     "gamesPlayed": 40,
+     "assists": 9,
+     "gamesPlayed": 41,
      "goals": 4,
-     "points": 12,
+     "points": 13,
      "season": 20262027,
      "shutouts": 0,
      "wins": 0
@@ -70024,7 +70034,7 @@
     },
     {
      "assists": 20,
-     "gamesPlayed": 32,
+     "gamesPlayed": 33,
      "goals": 7,
      "points": 27,
      "season": 20262027,
@@ -70251,7 +70261,7 @@
     },
     {
      "assists": 11,
-     "gamesPlayed": 29,
+     "gamesPlayed": 30,
      "goals": 3,
      "points": 14,
      "season": 20262027,
@@ -70460,7 +70470,7 @@
     },
     {
      "assists": 12,
-     "gamesPlayed": 40,
+     "gamesPlayed": 41,
      "goals": 5,
      "points": 17,
      "season": 20262027,
@@ -70544,7 +70554,7 @@
     },
     {
      "assists": 10,
-     "gamesPlayed": 40,
+     "gamesPlayed": 41,
      "goals": 4,
      "points": 14,
      "season": 20262027,
@@ -70841,9 +70851,9 @@
     },
     {
      "assists": 13,
-     "gamesPlayed": 34,
-     "goals": 11,
-     "points": 24,
+     "gamesPlayed": 35,
+     "goals": 12,
+     "points": 25,
      "season": 20262027,
      "shutouts": 0,
      "wins": 0
@@ -70906,10 +70916,10 @@
      "wins": 0
     },
     {
-     "assists": 21,
-     "gamesPlayed": 35,
-     "goals": 18,
-     "points": 39,
+     "assists": 22,
+     "gamesPlayed": 36,
+     "goals": 19,
+     "points": 41,
      "season": 20262027,
      "shutouts": 0,
      "wins": 0
@@ -71026,7 +71036,7 @@
     },
     {
      "assists": 4,
-     "gamesPlayed": 40,
+     "gamesPlayed": 41,
      "goals": 9,
      "points": 13,
      "season": 20262027,
@@ -71134,9 +71144,9 @@
    "seasons": [
     {
      "assists": 0,
-     "gamesPlayed": 13,
-     "goals": 1,
-     "points": 1,
+     "gamesPlayed": 14,
+     "goals": 2,
+     "points": 2,
      "season": 20262027,
      "shutouts": 0,
      "wins": 0
@@ -71170,11 +71180,11 @@
    "season": 20242025
   },
   {
-   "assists": 13,
-   "goals": 7,
+   "assists": 14,
+   "goals": 8,
    "name": "Anders Lee",
    "pid": "8475314",
-   "points": 20,
+   "points": 22,
    "season": 20262027
   },
   {
@@ -71194,11 +71204,11 @@
    "season": 20242025
   },
   {
-   "assists": 12,
+   "assists": 15,
    "goals": 10,
    "name": "Vincent Trocheck",
    "pid": "8476389",
-   "points": 22,
+   "points": 25,
    "season": 20262027
   },
   {
@@ -71266,11 +71276,11 @@
    "season": 20252026
   },
   {
-   "assists": 4,
+   "assists": 5,
    "goals": 1,
    "name": "Nate Schmidt",
    "pid": "8477220",
-   "points": 5,
+   "points": 6,
    "season": 20262027
   },
   {
@@ -71282,11 +71292,11 @@
    "season": 20252026
   },
   {
-   "assists": 10,
+   "assists": 11,
    "goals": 2,
    "name": "MacKenzie Weegar",
    "pid": "8477346",
-   "points": 12,
+   "points": 13,
    "season": 20262027
   },
   {
@@ -71315,10 +71325,10 @@
   },
   {
    "assists": 13,
-   "goals": 11,
+   "goals": 12,
    "name": "Nick Schmaltz",
    "pid": "8477951",
-   "points": 24,
+   "points": 25,
    "season": 20262027
   },
   {
@@ -71426,19 +71436,19 @@
    "season": 20252026
   },
   {
-   "assists": 31,
+   "assists": 32,
    "goals": 8,
    "name": "Clayton Keller",
    "pid": "8479343",
-   "points": 39,
+   "points": 40,
    "season": 20262027
   },
   {
-   "assists": 8,
+   "assists": 9,
    "goals": 4,
    "name": "Andrew Peeke",
    "pid": "8479369",
-   "points": 12,
+   "points": 13,
    "season": 20262027
   },
   {
@@ -71683,10 +71693,10 @@
   },
   {
    "assists": 13,
-   "goals": 11,
+   "goals": 12,
    "name": "Dylan Guenther",
    "pid": "8482699",
-   "points": 24,
+   "points": 25,
    "season": 20262027
   },
   {
@@ -71706,11 +71716,11 @@
    "season": 20252026
   },
   {
-   "assists": 21,
-   "goals": 18,
+   "assists": 22,
+   "goals": 19,
    "name": "Logan Cooley",
    "pid": "8483431",
-   "points": 39,
+   "points": 41,
    "season": 20262027
   },
   {
@@ -71787,10 +71797,10 @@
   },
   {
    "assists": 0,
-   "goals": 1,
+   "goals": 2,
    "name": "Yegor Borikov",
    "pid": "8485594",
-   "points": 1,
+   "points": 2,
    "season": 20262027
   }
  ],
