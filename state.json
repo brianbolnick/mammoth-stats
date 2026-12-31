@@ -7505,7 +7505,10 @@
     "Vincent Trocheck is 1 goal away from 250 career @NHL goals #TusksUp": "8476389"
    },
    "2026020610": {},
-   "2026020634": {}
+   "2026020634": {},
+   "2026020647": {
+    "Barrett Hayton plays his 400th career @NHL game tonight #TusksUp": "8480849"
+   }
   },
   "processed": [
    2026020013,
@@ -7614,6 +7617,10 @@
    "Barrett Hayton passes Mikhail Sergachev on the franchise games played leaderboard and is now 6th all time #TusksUp": {
     "at": "2026-12-13T08:43:16.471989+00:00",
     "game": "UTA 7, CHI 1 (2026-12-12)"
+   },
+   "Barrett Hayton plays his 400th career @NHL game tonight #TusksUp": {
+    "at": "2026-12-31T19:55:15.849460+00:00",
+    "game": "Pregame, UTA vs COL (2026-12-31)"
    },
    "Ben McCartney passes Doug Adam in games played and is now 87th in @NHL history #TusksUp": {
     "at": "2026-11-22T09:50:47.351573+00:00",
@@ -8399,7 +8406,7 @@
  },
  "meta": {
   "franchise": 40,
-  "last_check": "2026-12-30T18:07:36.830573+00:00",
+  "last_check": "2026-12-31T19:55:16.229128+00:00",
   "reconciled_at": "2026-12-30T18:07:32.895016+00:00",
   "season": 20262027,
   "seeded_at": "2026-12-30T18:07:08.613592+00:00",
